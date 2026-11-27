@@ -15,7 +15,7 @@ from functools import cached_property
 from pathlib import Path
 
 import numpy as np
-from bosozoku import Frame
+from bosozoku import Frame, Hit, Probe
 from bosozoku.script_game import ScriptGame
 from katsuji.dialog import Window
 from katsuji.flow import Judge, Laid
@@ -29,6 +29,13 @@ from utils.dialog_layout import FONTS, NEW_WINDOW, WINDOW, DialogLayout, dialog_
 from utils.metrics import FF4_CONTROLS, NAME
 
 TEXT = Path("text")
+LOADERS = {  # the patch's loader per script bank (src/dialog/patches.s): the file, the first id it loads
+    0x00B404: ("bank1-1", 0),
+    0x00B41D: ("bank1-1", 0x100),
+    0x00B436: ("bank1-2", 0),
+}
+PAGE = (0x7E0000, 0x2000)  # the low WRAM the direct page sits in
+MESSAGE = 0xB2  # direct page: the message's number
 DIALOG = ("bank1-1", "bank1-2")  # the files laid out into dialog windows
 LINE = Window(WINDOW.width, 1)  # a battle message: one line
 SPACE = 0xFF
@@ -118,7 +125,24 @@ class Dialog:
         )
 
 
-def game() -> ScriptGame:
+class Played(ScriptGame):
+    """The script, followed in the game as it plays (`bosozoku.Playable`): a bank1 loader's message is its number
+    on the direct page. bank2's (the maps') are not edited here."""
+
+    def probe(self) -> Probe:
+        return Probe(tuple(LOADERS), ("d",), (PAGE,))
+
+    def key_at(self, hit: Hit) -> str | None:
+        file, first = LOADERS[hit.pc]
+        key = f"{file}:{first + hit.ram[0][hit.registers['d'] + MESSAGE]}"
+        return key if key in self.messages() else None
+
+    def refresh(self, key: str) -> list[tuple[int, bytes]]:
+        """Nothing: the loader reads the message out of the patched ROM each time it is said."""
+        return []
+
+
+def game() -> Played:
     """`bosozoku utils.preview:game`."""
     dialog = Dialog()
-    return ScriptGame(TEXT / "fr", dialog.frame, dialog.lay, TEXT / "jp")
+    return Played(TEXT / "fr", dialog.frame, dialog.lay, TEXT / "jp")

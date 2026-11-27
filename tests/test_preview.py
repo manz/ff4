@@ -11,10 +11,11 @@ pytest.importorskip(
     reason="Bōsōzoku, on this machine: uv run --with-editable ~/Projects/bosozoku pytest",
 )
 
+from bosozoku import Hit, Playable
 from katsuji.script.sn import Message
 
 from utils.dialog_layout import FONTS, WINDOW
-from utils.preview import LINE, Dialog, game
+from utils.preview import LINE, LOADERS, Dialog, game
 
 pytestmark = pytest.mark.skipif(
     not all(Path(font).exists() for font in FONTS), reason="fonts not built (make)"
@@ -89,3 +90,41 @@ def test_nothing_draws_as_nothing(dialog: Dialog) -> None:
 
 def test_every_line_is_as_tall_as_the_dialog_font(dialog: Dialog) -> None:
     assert dialog.draw("[book]Il était une fois", "").shape[0] == dialog.fonts[0].height
+
+
+def _hit(pc: int, number: int) -> Hit:
+    page = bytearray(0x2000)
+    page[0x600 + 0xB2] = number
+    return Hit(pc, {"d": 0x600}, [bytes(page)])
+
+
+def test_the_game_is_followed_as_it_plays() -> None:
+    assert isinstance(game(), Playable)
+
+
+def test_the_probe_watches_each_bank1_loader() -> None:
+    assert set(game().probe().pcs) == set(LOADERS)
+
+
+def test_a_loader_names_its_message_by_the_direct_page() -> None:
+    assert game().key_at(_hit(0x00B404, 3)) == "bank1-1:3"
+
+
+def test_the_high_loader_names_bank1_past_its_first_256() -> None:
+    assert game().key_at(_hit(0x00B41D, 3)) == "bank1-1:259"
+
+
+def test_the_third_loader_names_bank1_2() -> None:
+    assert game().key_at(_hit(0x00B436, 3)) == "bank1-2:3"
+
+
+def test_a_rebuild_refreshes_no_ram() -> None:
+    assert game().refresh("bank1-1:3") == []
+
+
+def test_a_message_the_script_does_not_list_is_none(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    played = game()
+    monkeypatch.setattr(played, "messages", dict)
+    assert played.key_at(_hit(0x00B404, 3)) is None
