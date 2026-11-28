@@ -11,6 +11,7 @@ Each line is drawn in the fonts the game switches through (`FE n`), a character'
 
 from __future__ import annotations
 
+import re
 from functools import cached_property
 from pathlib import Path
 
@@ -25,7 +26,14 @@ from katsuji.png import Pixels
 from katsuji.render import render
 from katsuji.script.sn import Message
 
-from utils.dialog_layout import FONTS, NEW_WINDOW, WINDOW, DialogLayout, dialog_layout
+from utils.dialog_layout import (
+    FONTS,
+    FORCE_NEW,
+    NEW_WINDOW,
+    WINDOW,
+    DialogLayout,
+    dialog_layout,
+)
 from utils.metrics import FF4_CONTROLS, NAME
 
 TEXT = Path("text")
@@ -39,6 +47,9 @@ MESSAGE = 0xB2  # direct page: the message's number
 DIALOG = ("bank1-1", "bank1-2")  # the files laid out into dialog windows
 LINE = Window(WINDOW.width, 1)  # a battle message: one line
 SPACE = 0xFF
+TURNS = re.compile(
+    f"(?:{re.escape(NEW_WINDOW)}|{re.escape(FORCE_NEW)})\n"
+)  # a window turn: the game's, an editor's
 
 
 class Dialog:
@@ -71,7 +82,7 @@ class Dialog:
             return [[text]]
         return [
             [line for line in window.split("\n") if line]
-            for window in self.layout.layout(text).split(f"{NEW_WINDOW}\n")
+            for window in TURNS.split(self.layout.layout(text))
         ]
 
     def draw(self, line: str, before: str) -> Pixels:

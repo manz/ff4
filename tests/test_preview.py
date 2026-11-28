@@ -128,3 +128,8 @@ def test_a_message_the_script_does_not_list_is_none(
     played = game()
     monkeypatch.setattr(played, "messages", dict)
     assert played.key_at(_hit(0x00B404, 3)) is None
+
+
+def test_an_editor_s_window_turn_opens_a_window() -> None:
+    laid = Dialog().lay(Message("bank1-1", "18", "", {}), "Un.[force_new]\nDeux.[end]")
+    assert laid == [["Un."], ["Deux.[end]"]]
