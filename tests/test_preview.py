@@ -15,7 +15,7 @@ from bosozoku import Hit, Playable
 from katsuji.script.sn import Message
 
 from utils.dialog_layout import FONTS, WINDOW
-from utils.preview import LINE, LOADERS, Dialog, game
+from utils.preview import BATTLE_LINE, LINE, LOADERS, MENU_FONT, Dialog, game
 
 pytestmark = pytest.mark.skipif(
     not all(Path(font).exists() for font in FONTS), reason="fonts not built (make)"
@@ -38,8 +38,35 @@ def test_a_dialog_message_is_judged_in_the_dialog_window(dialog: Dialog) -> None
     assert dialog.frame(DIALOG).judge.window == WINDOW
 
 
-def test_a_battle_message_is_judged_on_one_line(dialog: Dialog) -> None:
-    assert dialog.frame(BATTLE).judge.window == LINE
+def test_a_battle_message_is_judged_on_the_battle_window_s_line(dialog: Dialog) -> None:
+    assert dialog.frame(BATTLE).judge.window == BATTLE_LINE
+
+
+def test_a_message_outside_dialog_and_battle_is_judged_on_one_line(
+    dialog: Dialog,
+) -> None:
+    assert dialog.frame(Message("bank2", "1", "", {})).judge.window == LINE
+
+
+menu_font = pytest.mark.skipif(
+    not MENU_FONT.exists(), reason="menu font not built (make)"
+)
+
+
+@menu_font
+def test_a_battle_message_is_drawn_in_the_menu_font(dialog: Dialog) -> None:
+    assert dialog.frame(BATTLE).draw("Cecil attaque!", "").shape[0] == 8
+
+
+@menu_font
+def test_a_spliced_item_is_drawn_eight_characters_wide(dialog: Dialog) -> None:
+    draw = dialog.frame(BATTLE).draw
+    assert draw("[0x6]1", "").shape == draw("XXXXXXXX", "").shape
+
+
+@menu_font
+def test_a_battle_message_drawing_nothing_is_empty(dialog: Dialog) -> None:
+    assert dialog.frame(BATTLE).draw("[end]", "").shape[1] == 0
 
 
 def test_a_battle_message_is_its_line(dialog: Dialog) -> None:

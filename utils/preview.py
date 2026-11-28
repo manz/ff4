@@ -5,7 +5,8 @@
 
 The script side is Bōsōzoku's `ScriptGame`: the `sn:script` files of `text/fr` (originals in `text/jp`), keyed
 `file:id`; saving writes the message's file. A dialog message (bank1) is laid out by `utils.dialog_layout`, as the
-build lays it out, into windows of 4 lines (`[new]` turns one); a battle message is its line, in a window of one.
+build lays it out, into windows of 4 lines (`[new]` turns one); a battle message is its line, in the battle window's
+menu font (sumi/8); any other message its line, in a window of one.
 Each line is drawn in the fonts the game switches through (`FE n`), a character's name at its default spelling.
 """
 
@@ -24,6 +25,7 @@ from katsuji.formats import VwfFont
 from katsuji.layout import TextLayout
 from katsuji.png import Pixels
 from katsuji.render import render
+from katsuji.script import Table
 from katsuji.script.sn import Message
 
 from utils.dialog_layout import (
@@ -45,7 +47,18 @@ LOADERS = {  # the patch's loader per script bank (src/dialog/patches.s): the fi
 PAGE = (0x7E0000, 0x2000)  # the low WRAM the direct page sits in
 MESSAGE = 0xB2  # direct page: the message's number
 DIALOG = ("bank1-1", "bank1-2")  # the files laid out into dialog windows
-LINE = Window(WINDOW.width, 1)  # a battle message: one line
+LINE = Window(WINDOW.width, 1)  # a message outside the dialog banks: one line
+BATTLE = (
+    "battle_messages",
+    "battle_text",
+)  # drawn in the menu font (sumi/8), the battle window's line
+MENU_FONT = Path("build/gen/menu_font.dat")
+MENU_TABLE = Path("text/ff4_menus.tbl")
+BATTLE_LINE = Window(
+    30 * 8 - 4, 1
+)  # the battle window's inside, a glyph's spacing short of the border
+ARGUMENT = re.compile(r"\[0x6\]\d")  # an item or a number spliced in
+ARGUMENT_WIDE = "XXXXXXXX"  # as tests/test_battle_message_widths.py stands one in: a wide 8 characters
 SPACE = 0xFF
 TURNS = re.compile(
     f"(?:{re.escape(NEW_WINDOW)}|{re.escape(FORCE_NEW)})\n"
@@ -74,8 +87,18 @@ class Dialog:
         measure = TextLayout(self.layout.measure, LINE.width)
         return Frame(Judge(measure, LINE), self.fonts[0].height, self.draw)
 
+    @cached_property
+    def battle(self) -> Frame:
+        return self._battle.frame
+
     def frame(self, message: Message) -> Frame:
+        if message.file in BATTLE:
+            return self.battle
         return self.dialog if message.file in DIALOG else self.line
+
+    @cached_property
+    def _battle(self) -> Battle:
+        return Battle()
 
     def lay(self, message: Message, text: str) -> Laid:
         if message.file not in DIALOG:
@@ -133,6 +156,39 @@ class Dialog:
             return drawn[:height]
         return np.vstack(
             [drawn, np.zeros((height - drawn.shape[0], drawn.shape[1]), dtype=np.uint8)]
+        )
+
+
+class Battle:
+    """A battle message's line, measured and drawn in the menu font as the battle window shows it (character names
+    spelled out, a spliced item or number as wide as tests/test_battle_message_widths.py stands one in)."""
+
+    @cached_property
+    def font(self) -> VwfFont:
+        return VwfFont.decode(MENU_FONT.read_bytes())
+
+    @cached_property
+    def table(self) -> Table:
+        return Table(str(MENU_TABLE))
+
+    @cached_property
+    def frame(self) -> Frame:
+        return Frame(
+            Judge(TextLayout(self.measure, BATTLE_LINE.width), BATTLE_LINE),
+            self.font.height,
+            self.draw,
+        )
+
+    def measure(self, line: str) -> int:
+        return int(self.draw(line, "").shape[1])
+
+    def draw(self, line: str, before: str) -> Pixels:
+        plain = ARGUMENT.sub(ARGUMENT_WIDE, line.replace("[end]", ""))
+        codes = list(self.table.to_bytes(plain))
+        return (
+            render(self.font, codes)
+            if codes
+            else np.zeros((self.font.height, 0), dtype=np.uint8)
         )
 
 
