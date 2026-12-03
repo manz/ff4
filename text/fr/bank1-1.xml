@@ -670,7 +670,7 @@ Allons trouver Golbez![end]</sn:pointer>
 Cecil: Oui...[end]</sn:pointer>
     <sn:pointer id="212">[bold]Cecil[normal]: Edward![end]</sn:pointer>
     <sn:pointer id="213">Edward: C'est toi, Cecil... Tu es en vie... Moi aussi... je vais me battre...[new]
-Tella: Dans ton état, que veux-tu faire? Reste couché![new]
+Tella: Dans ton état, que peux-tu faire? Reste couché![new]
 Edward: Maître Tella... Vous êtes en vie... Pardonnez-moi...[new]
 C'est comme si j'avais tué Anna moi-même...[new]
 Tella: ...[new]
@@ -681,7 +681,7 @@ maintenant.[end]</sn:pointer>
 Yang: J'ai honte...[end]</sn:pointer>
     <sn:pointer id="216">[bold]Edward[normal]: Je vois... la pauvre... Vous vous battez tous, et moi, je reste là à ne servir à rien...[end]</sn:pointer>
     <sn:pointer id="217">[bold]Edward[normal]: Vous êtes Cid?
-Alors vous devez pouvoir... !![end]</sn:pointer>
+Alors l'aéronef, vous avez pu... !![end]</sn:pointer>
     <sn:pointer id="218">[bold]Edward[normal]: Elfe noir...[end]</sn:pointer>
     <sn:pointer id="219">[bold]Elfe noir[normal]: VOUS ÊTES ARRIVÉS JUSQU'ICI!
 MAIS VOUS N'AUREZ PAS LE CRISTAL.
@@ -696,7 +696,8 @@ en danger![end]</sn:pointer>
 Edward: ...Ne vous inquiétez pas... Juste jusqu'à ma harpe, là-bas... Aïe![new]
 «Vous tenez à peine debout! Ne forcez pas!»[new]
 Edward: Ça ne fait rien... Je suis le seul... qui puisse sauver... Cecil et les autres![end]</sn:pointer>
-    <sn:pointer id="222">Le Murmure porte jusqu'ici la harpe d'Edward! Yang: Oh...[new]
+    <sn:pointer id="222">Le Murmure porte jusqu'ici la harpe d'Edward![new]
+Yang: Oh...[new]
 Tella: Cette douce mélodie...[new]
 Cecil: La harpe d'Edward![new]
 Elfe noir: QUOI!? QUEL EST CE BRUIT DÉSAGRÉABLE? ARGH... [italic]GUEUH, GUEUH, GUEUH[/italic]![end]</sn:pointer>
@@ -712,7 +713,7 @@ AAARG![end]</sn:pointer>
 réussi...[new]
 [bold]Cecil[normal]: Edward!
 C'est grâce à toi![new]
-[bold]Edward[normal]: Non, pas vraiment...[new]
+[bold]Edward[normal]: Oh, ce n'est rien...[new]
 [bold]Cid[normal]: Mais pourquoi cette musique l'a
 mis dans cet état?[end]</sn:pointer>
     <sn:pointer id="227">[bold]Edward[normal]: Quand je courais le monde comme barde, j'ai entendu
@@ -731,7 +732,7 @@ Cecil: Edward, tu es... un homme courageux![new]
 Edward: Anna... j'ai l'impression de commencer à comprendre...[end]</sn:pointer>
     <sn:pointer id="229">[bold]Caïn[normal]: Où est le cristal de la Terre?[end]</sn:pointer>
     <sn:pointer id="230">Cecil: Caïn![new]
-Cid: Où te caches-tu?[new]
+Cid: Où t'étais planqué, toi?![new]
 Caïn: Du calme. Le seigneur Golbez veut vous remercier en personne.[new]
 Tella: Golbez![end]</sn:pointer>
     <sn:pointer id="231">[bold]Golbez[normal]: Je suis heureux que vous ayez
@@ -743,8 +744,8 @@ impatience, mais acceptez d'abord mes remerciements.[new]
 [bold]Golbez[normal]: Je suis avec ta chère Rosa au sommet de cette tour de Zot.[new]
 Si vous arrivez jusqu'à moi, j'échangerai la
 vie de Rosa contre le cristal.[new]
-[bold]Cecil[normal]: Golbez, espèce
-d'ordure![new]
+[bold]Cecil[normal]: Golbez...
+Misérable![new]
 [bold]Golbez[normal]: Si vous ne venez pas
 rapidement, je ne réponds plus de la vie de
 ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
@@ -1486,7 +1487,7 @@ Il paraît que tu as beaucoup aidé Cecil
 et Rosa.
 Laisse-moi faire![end]</sn:pointer>
     <sn:pointer id="444">Edward: Cecil! Où est Rosa?[new]
-Cecil: Elle doit être échangée contre le cristal de la Terre de Troia... Mais le cristal est aux mains de l'Elfe noir...[end]</sn:pointer>
+Cecil: Golbez exige le cristal de la Terre de Troia en échange... Mais le cristal est aux mains de l'Elfe noir...[end]</sn:pointer>
     <sn:pointer id="445">Edward: Cecil, prends ça...[new]
 Cecil: Qu'est-ce que c'est?[new]
 Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
