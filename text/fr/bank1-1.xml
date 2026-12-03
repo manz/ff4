@@ -38,7 +38,7 @@ menées par un certain Golbez...[new]
 [bold]Edward[normal]: Je ne sais pas...
 Il porte une étrange armure noire...
 et sa force n'a rien d'humain...[new]
-[bold]Cecil[normal]: Pourquoi les Ailes Rouges?![new]
+[bold]Cecil[normal]: Mais pourquoi les Ailes Rouges?![new]
 [bold]Edward[normal]: Ils ont volé le cristal et mis
 le feu au château...[force_new]
 Mon père... ma mère... morts...
@@ -351,12 +351,12 @@ Rydia.[new]
 [end]</sn:pointer>
     <sn:pointer id="102">La Lumière du désert éclaire Rosa![end]</sn:pointer>
     <sn:pointer id="103">[bold]Rosa[normal]: Mmh...[end]</sn:pointer>
-    <sn:pointer id="104">Rosa: Cecil! Tu es vivant! Je suis si heureuse![new]
-Cecil: Tu as fait une folie...[music][0x13][new]
-Rosa: On m'a dit que tu étais mort dans le tremblement de terre de Mist... Mais je ne voulais pas y croire...[new]
+    <sn:pointer id="104">Rosa: Cecil! Tu es vivant! Dieu merci...[new]
+Cecil: Tu es inconsciente...[music][0x13][new]
+Rosa: On m'a dit que tu étais mort dans le séisme de Mist... Mais je n'arrivais pas à y croire...[new]
 Cecil: Pardon... Mais dis-moi, qui est ce Golbez?[new]
-Rosa: Le roi de Baron l'a fait venir pour te remplacer à la tête des Ailes Rouges.[new]
-Depuis qu'il est arrivé, le roi est de plus en plus étrange... C'est sûrement Golbez qui manipule le roi pour réunir les cristaux.[new]
+Rosa: Le roi l'a fait venir pour prendre ta place à la tête des Ailes Rouges.[new]
+Depuis son arrivée, le roi est de plus en plus étrange... C'est sûrement Golbez qui le manipule pour réunir les cristaux.[new]
 Le cristal de l'eau, que tu as rapporté de Mysidia... Le cristal du feu de Damcyan... Le cristal du vent de Fabul... et le cristal de la Terre de Troia.[end]</sn:pointer>
     <sn:pointer id="105">[bold]Edward[normal]: Il a déjà pris le cristal du feu...[new]
 [bold]Cecil[normal]: C'est Edward, le prince de
@@ -366,17 +366,17 @@ soigner.[new]
 Et cette petite... c'est Rydia, de Mist.[new]
 [bold]Rydia[normal]: Tu vas bien?[new]
 [bold]Rosa[normal]: Merci, Rydia... Edward...[force_new]
-Si le cristal de Damcyan a déjà été volé...
-La prochaine cible, c'est...
+Si Damcyan a déjà été attaqué...
+le prochain, ce sera...
 Fabul![new]
 On ne peut pas rester là sans
 rien faire... [italic]kof[/italic], [italic]kof[/italic][end]</sn:pointer>
-    <sn:pointer id="106">Cecil: Rosa, ne force pas. Nous irons à Fabul, nous.[new]
-Edward: Mais le mont Hobs, sur la route de Fabul, est pris dans une glace épaisse...[end]</sn:pointer>
+    <sn:pointer id="106">Cecil: Rosa, ne te force pas. C'est nous qui irons à Fabul![new]
+Edward: Mais pour aller à Fabul, il faut passer le mont Hobs, et il est pris dans les glaces...[end]</sn:pointer>
     <sn:pointer id="107">[bold]Rosa[normal]: ...Rydia, tu sais lancer
 [force_bold]Feu[force_normal]?[new]
 [bold]Rydia[normal]: ! ...Non... je peux pas...[end]</sn:pointer>
-    <sn:pointer id="108">Rosa: Une invocatrice comme toi... incapable de lancer [force_bold]Feu[force_normal], le b.a.-ba de la magie noire...? [italic]kof[/italic][end]</sn:pointer>
+    <sn:pointer id="108">Rosa: Une invocatrice comme toi, incapable de lancer [force_bold]Feu[force_normal], la base de la magie noire? C'est impossi... Ah... [italic]kof[/italic]![end]</sn:pointer>
     <sn:pointer id="109">[bold]Cecil[normal]: Rosa!
 Tu vois bien, tu dois rester ici![end]</sn:pointer>
     <sn:pointer id="110">[bold]Edward[normal]: Anna...
@@ -387,14 +387,15 @@ pour ne plus faire qu'un avec la grande
 âme...[new]
 [bold]Edward[normal]: Anna!
 Ne me laisse pas![end]</sn:pointer>
-    <sn:pointer id="112">Anna: Edward, sois courageux, et ne laisse pas Golbez s'emparer des cristaux... Cet amour que tu m'as donné, offre-le maintenant à tous...[end]</sn:pointer>
-    <sn:pointer id="113">[bold]Edward[normal]: Oui, Anna, je me battrai...
-Mais le courage...
-Anna, que dois-je faire?[end]</sn:pointer>
+    <sn:pointer id="112">Anna: Edward, courage! Ne laisse pas Golbez s'emparer des cristaux...[new]
+Tu m'as aimée... Maintenant, cet amour, donne-le à tous...[end]</sn:pointer>
+    <sn:pointer id="113">[bold]Edward[normal]: Anna, je me battrai!
+Mais du courage... comment...?
+Anna, que dois-je faire...?[end]</sn:pointer>
     <sn:pointer id="114">Tella: Elle dort déjà. Elle devait être épuisée... Cette petite, c'est bien...[new]
 Cecil: Une invocatrice de Mist.[new]
 Tella: Elle a de grandes dispositions. Avec de l'entraînement, elle maîtrisera d'autres sorts.[force_new]
-Mais quel joli visage endormi... On dirait Anna petite.[new]
+Qu'elle est mignonne quand elle dort... On dirait Anna à son âge.[new]
 Cecil: Anna, c'est votre...[new]
 Tella: Ma fille unique. Elle s'est enfuie à Damcyan avec un barde... tout ça parce que je refusais de leur donner ma bénédiction...[end]</sn:pointer>
     <sn:pointer id="115">[bold]Tella[normal]: Et vous, pourquoi allez-vous
