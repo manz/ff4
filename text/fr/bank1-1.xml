@@ -913,8 +913,8 @@ Cid: C'est que... entre les tirs et l'atterrissage en catastrophe, il est un bri
     <sn:pointer id="274">Cecil: Il n'y a personne, ici.[new]
 Yang: Je sens une présence plus loin![end]</sn:pointer>
     <sn:pointer id="275">Caïn: Ça ne s'ouvre pas![new]
-«Kya-ho-ho-ho!»[end]</sn:pointer>
-    <sn:pointer id="276">«Nous sommes les joyeuses Calcabrina! Poupées effrayantes mais mignonnes! Bande d'idiots! Vous êtes venus vous jeter dans la gueule du loup! On va vous battre et vous offrir en cadeau au seigneur Golbez! Kya-ho-ho-ho!»[end]</sn:pointer>
+«Hiii ho ho ho!»[end]</sn:pointer>
+    <sn:pointer id="276">«Nous sommes les joyeuses Calcabrina! Poupées effrayantes mais mignonnes! Bande d'idiots! Vous êtes venus vous jeter dans la gueule du loup! On va vous battre et vous offrir en cadeau au seigneur Golbez! Hiii ho ho ho!»[end]</sn:pointer>
     <sn:pointer id="277">[bold]Cecil[normal]: Quoi!?[new]
 «Cela faisait longtemps...»[end]</sn:pointer>
     <sn:pointer id="278">Cecil: Golbez...![new]
@@ -930,7 +930,7 @@ Cecil: Mais... comment as-tu grandi comme ça?[new]
 Rydia: Léviathan m'a avalée et m'a emmenée dans le monde des Chimères.[new]
 Cecil: Le monde des Chimères?[new]
 Rydia: C'est le monde où vivent les Chimères. Là-bas, elles sont devenues mes amies.[new]
-Je ne peux plus utiliser la magie blanche, mais en contrepartie, mes pouvoirs d'invocation et de magie noire se sont développés![force_new]
+Je ne peux plus utiliser la magie blanche, mais en contrepartie, j'ai fait des progrès en invocation et en magie noire![force_new]
 Mais dans le monde des Chimères, le temps s'écoule différemment...[new]
 Rosa: C'est pour ça que tu es devenue adulte?[new]
 Caïn: Cecil, qui est cette fille?[new]
@@ -942,7 +942,8 @@ Rydia: Ne dis rien! La reine du monde des Chimères m'a dit qu'un destin bien pl
 Que nous devions l'affronter...[new]
 Cecil: Rydia...! [force_bold]L'invocatrice Rydia a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="281">«Je ne... mourrai... pas!»[end]</sn:pointer>
-    <sn:pointer id="282">[bold]Cecil[normal]: Il a pris le cristal![end]</sn:pointer>
+    <sn:pointer id="282">[bold]Cecil[normal]: Non!
+Le cristal![end]</sn:pointer>
     <sn:pointer id="283">Avez-vous l'autorisation des clercs?[end]</sn:pointer>
     <sn:pointer id="284">[bold]Edge[normal]: Ouais!
 Allez, on embarque tous ensemble, en bons copains![new]
@@ -950,7 +951,7 @@ Allez, on embarque tous ensemble, en bons copains![new]
 Edge a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="285">[bold]Cid[normal]: Maintenant, lave ou pas lave,
 vous pourrez voler tranquilles![new]
-[bold]Rosa[normal]: Tu nous as sauvés, Cid.[new]
+[bold]Rosa[normal]: Merci, Cid![new]
 [bold]Cid[normal]: ...[new]
 [bold]Caïn[normal]: Cid![music][0x2a][delay][0x28][end]</sn:pointer>
     <sn:pointer id="286">Brandis le signe qui brise le sceau...
