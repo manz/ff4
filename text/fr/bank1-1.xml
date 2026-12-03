@@ -999,8 +999,8 @@ ma parole![end]</sn:pointer>
 «Il déborde d'énergie, il doit vous épuiser, hein? Celui-là, même si on le tuait, il ne mourrait pas! Sur ce, on a du travail par-dessus la tête! Bon courage!»[end]</sn:pointer>
     <sn:pointer id="300">[bold]Homme[normal]: Je t'ai enfin trouvé, Rubicante!
 J'attendais ce jour depuis longtemps![new]
-[bold]Rubicante[normal]: Hmm... Avons-nous été
-présentés?[new]
+[bold]Rubicante[normal]: Hmm... Nous sommes-nous
+déjà rencontrés?[new]
 [bold]Homme[normal]: Je suis le prince d'Eblana! Le grand Edge![new]
 [bold]Rubicante[normal]: Eblana?
 Qu'est-ce donc?[new]
@@ -1023,7 +1023,7 @@ Tout le monde... tout le monde![new]
 Mais nous devons leur reprendre les cristaux![new]
 Edge: ...Si une aussi jolie fille pleure, j'ai pas le choix... Allez, on fait équipe, pour cette fois![new]
 Caïn: Franchement, un prince qui la ramène encore dans cet état... Ça fait peine à voir. Hé, Rosa.[end]</sn:pointer>
-    <sn:pointer id="304">[bold]Cid[normal]: Tch!
+    <sn:pointer id="304">[bold]Cid[normal]: Tss!
 Ils nous ont pris en chasse![end]</sn:pointer>
     <sn:pointer id="305">[bold]Roi Eblana[normal]: Edge...[new]
 [bold]Edge[normal]: Papa!
@@ -1049,7 +1049,9 @@ Edge: Arrête ton baratin![new]
 Rubicante: J'apprécie les braves comme toi. Mais un humain qui se laisse mener par ses émotions n'atteindra jamais la force parfaite...[new]
 Jamais...[new]
 Edge: Cette rage... d'humain...[new]
-Je vais te la montrer![music][0xb] La rage a révélé les pouvoirs cachés d'Edge! [force_bold]Edge a appris Suiton et Raijin![force_normal] Rubicante: Oh... ainsi, la rage rend les humains plus forts... Mais même la glace ne traverse pas mon manteau de flammes![end]</sn:pointer>
+Je vais te la montrer![music][0xb][new]
+La rage a révélé les pouvoirs cachés d'Edge! [force_bold]Edge a appris Suiton et Raijin![force_normal][new]
+Rubicante: Oh... ainsi, la rage rend les humains plus forts... Mais même la glace ne traverse pas mon manteau de flammes![end]</sn:pointer>
     <sn:pointer id="311">[bold]Rubicante[normal]: Je vais vous soigner!
 Ensuite, attaquez-moi de toutes vos forces![end]</sn:pointer>
     <sn:pointer id="312">[bold]Rubicante[normal]: Je vois... c'était donc ça...
@@ -1087,7 +1089,7 @@ Tout le monde, je vous confie notre jeune
 maître![new]
 Allez, on rentre![end]</sn:pointer>
     <sn:pointer id="318">[bold]Tous[normal]: Jeune maître!
-Bonne chance au combat![new]
+Bonne chance![new]
 [bold]Edge[normal]: Comptez sur moi![end]</sn:pointer>
     <sn:pointer id="319">[bold]Edge[normal]: Aïe...![new]
 [bold]Caïn[normal]: On dirait qu'on est tombés
@@ -1120,11 +1122,11 @@ Allez, on le baptise Faucon, ça vous va?[new]
 [bold]Rydia[normal]: Franchement![new]
 [bold]Cecil[normal]: Vite, partons d'ici![new]
 [bold]Edge[normal]: Faucon, décollage![end]</sn:pointer>
-    <sn:pointer id="325">Cid: Quoi, c'est l'heure de la bouffe!? La cuisine d'ici, franchement, c'est pas pour mon palais...[new]
+    <sn:pointer id="325">Cid: Quoi, c'est l'heure de la bouffe!? La cuisine d'ici, c'est pas trop mon goût...[new]
 Cecil: Cid![end]</sn:pointer>
     <sn:pointer id="326">Rosa: Tu es sain et sauf![new]
 Caïn: Après avoir joué les héros...[new]
-Cid: Wahaha...![new]
+Cid: Ha ha ha...![new]
 Edge: C'est qui, ce pépé?[end]</sn:pointer>
     <sn:pointer id="327">[bold]Nain[normal]: Le vieux, faut rester couché![new]
 [bold]Nain[normal]: Attendez d'être guéri![end]</sn:pointer>
@@ -1165,7 +1167,7 @@ Depuis la nuit des temps, c'est par le combat que je juge cet esprit... Alors, v
 le cristal, reviens à moi...»[new]
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
     <sn:pointer id="340">[bold]Cecil[normal]: Ah! On nous a pris le cristal d'Obscurité![music][0x1f][delay][0x1d][end]</sn:pointer>
-    <sn:pointer id="341">[bold]Edge[normal]: Misérable![new]
+    <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
 [bold]Rosa[normal]: Caïn!
 Que fais-tu!?[new]
 [bold]Golbez[normal]: Ne sous-estimez pas mon sortilège!
@@ -1179,7 +1181,7 @@ Réveille-toi![new]
 [bold]Rosa[normal]: Caïn![end]</sn:pointer>
     <sn:pointer id="342">[bold]Ancien[normal]: Nous vous attendions!
 Venez à la tour des Prières![end]</sn:pointer>
-    <sn:pointer id="343">[bold]Ancien[normal]: Priez, vous tous! Si la légende doit devenir vraie lumière, c'est maintenant ou jamais![end]</sn:pointer>
+    <sn:pointer id="343">[bold]Ancien[normal]: Priez, vous tous! C'est maintenant ou jamais que la légende doit devenir lumière![end]</sn:pointer>
     <sn:pointer id="344">Ancien: Oh... Regardez! Nos prières... ont été entendues![end]</sn:pointer>
     <sn:pointer id="345">[bold]Ancien[normal]: C'est bien lui...
 Le grand vaisseau éblouissant...
