@@ -431,8 +431,8 @@ Moi vivant, personne n'y touchera![end]</sn:pointer>
     <sn:pointer id="122">Les aéronefs nous pilonnent... c'est terrible...[end]</sn:pointer>
     <sn:pointer id="123">Roi Fabul: Yang, tu es de retour![new]
 Yang: Oui! Mais il y a plus urgent, Majesté![new]
-Un certain Golbez mène Baron, et il vient voler notre cristal![new]
-Roi Fabul: Vraiment!?[new]
+Un certain Golbez manipule Baron, et ils viennent s'emparer du cristal![new]
+Roi Fabul: Est-ce vrai?![new]
 Yang: Ces gens sont venus nous prévenir.[new]
 Roi Fabul: Et qui êtes-vous donc?[end]</sn:pointer>
     <sn:pointer id="124">Cecil: Il n'y a pas de temps à perdre! Renforcez vos défenses![new]
@@ -442,11 +442,11 @@ Cecil: Chaque seconde compte![new]
 Rosa: Dépêchez-vous![end]</sn:pointer>
     <sn:pointer id="125">Edward: Cela fait longtemps, Majesté.[new]
 Roi Fabul: Prince Edward![new]
-Edward: Damcyan a déjà été attaqué et notre cristal a été volé! J'ai perdu... mon père... ma mère... et celle que j'aimais...![new]
+Edward: Damcyan aussi a été attaqué, et on nous a pris notre cristal! J'ai perdu... mon père... ma mère... et celle que j'aimais...![new]
 Allez-vous laisser Fabul subir le même sort que Damcyan?![end]</sn:pointer>
     <sn:pointer id="126">[bold]Yang[normal]: Allons-y, messire Cecil![end]</sn:pointer>
     <sn:pointer id="127">Yang: Ce sont de fines lames! Ils tiendront la première ligne avec moi![new]
-Roi Fabul: Puisque tu en dis tant de bien, je vous fais confiance![new]
+Roi Fabul: Puisque tu en dis tant de bien, je m'en remets à vous![new]
 Quant à vous, mesdemoiselles, vous soignerez les blessés.[new]
 Rosa: Entendu.[new]
 Roi Fabul: Yang, je compte sur toi![new]
@@ -462,15 +462,16 @@ Prends soin de Rosa![end]</sn:pointer>
 y passer![new]
 [bold]Yang[normal]: Retraite!
 Repli dans le château![end]</sn:pointer>
-    <sn:pointer id="132">[bold]Yang[normal]: Pardonnez-moi!
-Une bataille perdue d'avance...[new]
+    <sn:pointer id="132">[bold]Yang[normal]: Pardonnez-moi de vous
+entraîner dans une bataille perdue
+d'avance![new]
 [bold]Cecil[normal]: Je te l'ai dit, c'est aussi notre
 combat!
 Et rien n'est perdu![new]
 [bold]Edward[normal]: Ils... ils arrivent![end]</sn:pointer>
     <sn:pointer id="133">Yang: Bon sang! Replions-nous![end]</sn:pointer>
     <sn:pointer id="134">Cecil: La salle du trône est juste au-dessus...!?[new]
-Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous attirons l'ennemi ici et...[end]</sn:pointer>
+Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous allons attirer l'ennemi ici pour...[end]</sn:pointer>
     <sn:pointer id="135">Yang: ...l'écraser![end]</sn:pointer>
     <sn:pointer id="136">Edward: On ne tiendra pas ici![new]
 Yang: Bon sang![end]</sn:pointer>
@@ -481,23 +482,23 @@ Il faut les arrêter ici![new]
     <sn:pointer id="138">[bold]Yang[normal]: Que fais-tu?![new]
 [bold]Edward[normal]: Ce n'est pas un humain![end]</sn:pointer>
     <sn:pointer id="139">[bold]Yang[normal]: Ils sont trop nombreux!
-Tant pis!
-Retirons-nous dans la salle du cristal![end]</sn:pointer>
+Pas le choix!
+Repli dans la salle du cristal![end]</sn:pointer>
     <sn:pointer id="140">Caïn: Ça faisait longtemps...[new]
 Cecil: Caïn! Tu es vivant![end]</sn:pointer>
     <sn:pointer id="141">Cecil: Ne me dis pas que Golbez te tient, toi aussi!?[new]
 Caïn: Je vais abréger tes souffrances![new]
-Yang: Il faudra d'abord me passer sur le corps![end]</sn:pointer>
+Yang: Je ne te laisserai pas faire![end]</sn:pointer>
     <sn:pointer id="142">«Arrêtez!»[end]</sn:pointer>
     <sn:pointer id="143">Caïn: ...Rosa...![new]
 Rosa: Caïn, toi aussi?![new]
-Caïn: Ourg... ahh...! Ne... me... regarde... pas![end]</sn:pointer>
+Caïn: Ah... Aaah...! Ne me... regarde pas![end]</sn:pointer>
     <sn:pointer id="144">«Tu perds la tête, Caïn...»[end]</sn:pointer>
     <sn:pointer id="145">[bold]Edward[normal]: Golbez![new]
-[bold]Cecil[normal]: C'est toi, Golbez...![new]
+[bold]Cecil[normal]: Alors c'est toi, Golbez...![new]
 [bold]Golbez[normal]: C'est donc toi, Cecil...
-Dommage, nous nous rencontrons à
-peine...[force_new] mais voici mes salutations![new]
+Dommage, nous venons à peine de nous
+rencontrer...[force_new] mais voici mes salutations![new]
 [bold]Edward[normal]: Cecil![new]
 [bold]Yang[normal]: Je ne vous laisserai pas faire![end]</sn:pointer>
     <sn:pointer id="146">[bold]Golbez[normal]: Je n'ai que faire de
@@ -509,8 +510,8 @@ Va prendre le cristal.[new]
     <sn:pointer id="148">Rosa: Non, Caïn![new]
 Caïn: ![new]
 Cecil: Recule, Rosa![new]
-Golbez: Tiens... Cette femme compte tant pour toi? Alors je l'emmène. Nous nous reverrons, Cecil...[force_new]
-Elle sera le gage de ce rendez-vous.[force_new] Allons-y, Caïn![end]</sn:pointer>
+Golbez: Tiens... Cette femme compte tant pour toi? Alors je l'emmène. J'aimerais beaucoup te revoir...[force_new]
+Elle sera le gage de cette promesse.[force_new] Allons-y, Caïn![end]</sn:pointer>
     <sn:pointer id="149">[bold]Caïn[normal]: Tu l'as échappé belle,
 Cecil![end]</sn:pointer>
     <sn:pointer id="150">[bold]Cecil[normal]: At...tendez![end]</sn:pointer>
@@ -518,15 +519,14 @@ Cecil![end]</sn:pointer>
     <sn:pointer id="152">[bold]Rydia[normal]: Soin![end]</sn:pointer>
     <sn:pointer id="153">[bold]Rydia[normal]: Ça va?[new]
 [bold]Edward[normal]: Merci, Rydia.
-Mais Rosa... elle a été enlevée...[new]
+Mais ils ont enlevé Rosa...[new]
 [bold]Yang[normal]: Et le cristal... nous n'avons
 pas su le protéger...[new]
 [bold]Cecil[normal]: Rosa...[end]</sn:pointer>
-    <sn:pointer id="154">[bold]Rydia[normal]: Hé!
-Laissez pas tomber comme ça!
-Rosa elle va sûrement bien...
-Et puis on peut récupérer le cristal![end]</sn:pointer>
-    <sn:pointer id="155">[bold]Edward[normal]: ...C'est vrai![end]</sn:pointer>
+    <sn:pointer id="154">[bold]Rydia[normal]: Allez, du nerf, vous tous!
+Rosa va sûrement bien.
+Et le cristal, on n'a qu'à le reprendre![end]</sn:pointer>
+    <sn:pointer id="155">[bold]Edward[normal]: ...Tu as raison![end]</sn:pointer>
     <sn:pointer id="156">«Maître Yang, vous devez être fatigué. Reposez-vous bien.»[end]</sn:pointer>
     <sn:pointer id="157">[bold]Edward[normal]: Il faut sauver Rosa![new]
 [bold]Cecil[normal]: Pour lutter contre Golbez, il
@@ -1401,7 +1401,7 @@ Cecil: ...[end]</sn:pointer>
     <sn:pointer id="400">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
     <sn:pointer id="401">[bold]Edward[normal]: Ouah![end]</sn:pointer>
     <sn:pointer id="402">[bold]Cecil[normal]: Edward![end]</sn:pointer>
-    <sn:pointer id="403">Caïn: Ouais, je crois bien...[new]
+    <sn:pointer id="403">Caïn: Oui.[new]
 Cecil: Combattons ensemble![new]
 Caïn: J'en ai bien l'intention.[force_new] Mais contre toi, Cecil![new]
 Cecil: Caïn!?[new]
@@ -1416,7 +1416,7 @@ Cecil: Merci, Yang...[end]</sn:pointer>
     <sn:pointer id="407">Veux-tu me voir danser?[close_window][end]</sn:pointer>
     <sn:pointer id="408">Méchant... Te moquer de moi comme ça![end]</sn:pointer>
     <sn:pointer id="409">Oui![delay][0x5][close_window][end]</sn:pointer>
-    <sn:pointer id="410">Roi Fabul: Pardonnez-moi! C'était donc vrai. Mais sans le gros de nos moines...[new]
+    <sn:pointer id="410">Roi Fabul: Pardonnez-moi! Vous disiez donc vrai. Mais sans le gros de nos moines...[new]
 Voulez-vous nous prêter main-forte?[close_window][end]</sn:pointer>
     <sn:pointer id="411">[bold]Roi Fabul[normal]: Je ne peux pas vous forcer...
 Voilà qui est fâcheux...[end]</sn:pointer>
