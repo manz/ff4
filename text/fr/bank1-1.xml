@@ -768,15 +768,16 @@ ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
 [bold]Cecil[normal]: Rosa n'a rien, j'espère?[new]
 [bold]Golbez[normal]: Bien sûr qu'elle n'a rien.
 À présent, donne-moi le cristal![end]</sn:pointer>
-    <sn:pointer id="237">Vous avez remis le Cristal de la Terre à Golbez! Cecil: Rends-moi Rosa![new]
+    <sn:pointer id="237">Vous avez remis le Cristal de la Terre à Golbez![new]
+Cecil: Rends-moi Rosa![new]
 Golbez: Rosa? De quoi parles-tu?[new]
 Cecil: Quoi!?[new]
-Cid: Ce n'était pas l'accord![new]
+Cid: C'est pas ce qu'on avait dit![new]
 Tella: Ignoble jusqu'au bout![new]
 Golbez: Toi, tu ne m'intéresses pas, vieillard.[new]
 Tella: Mais moi, j'ai des comptes à régler avec toi![end]</sn:pointer>
     <sn:pointer id="238">[bold]Golbez[normal]: Utiliser Météore...
-Gagh![new]
+Argh![new]
 [bold]Cecil[normal]: Tella![end]</sn:pointer>
     <sn:pointer id="239">[bold]Golbez[normal]: Qu'importe...
 J'ai le cristal.
@@ -834,7 +835,7 @@ Cecil![new]
     <sn:pointer id="255">[bold]Cid[normal]: Hé!
 C'est pas le moment de jacasser!
 On est en danger, ici![music][0x0][end]</sn:pointer>
-    <sn:pointer id="256">[bold]Namingway[normal]: Oh, bonjour!
+    <sn:pointer id="256">[bold]Namingway[normal]: Oh, tiens!
 Vous voulez changer de nom?[close_window][end]</sn:pointer>
     <sn:pointer id="257">[bold]Namingway[normal]: Très bien.
 Si jamais vous avez besoin de mes
@@ -860,7 +861,7 @@ on peut souffler![new]
 Il y a une chose que je dois te dire...[end]</sn:pointer>
     <sn:pointer id="265">Cid: Qu'est-ce qu'il y a?[new]
 Caïn: Il s'agit des cristaux...[new]
-Cecil: Le cristal de la Terre que Troia nous avait prêté a été volé aussi... Il a donc tous les cristaux.[new]
+Cecil: On nous a pris aussi le cristal de la Terre que Troia nous avait prêté... Il a donc tous les cristaux.[new]
 Caïn: Non, il n'en a que quatre![new]
 Rosa: Mais il n'en existe que quatre...[new]
 Cid: J'en ai entendu parler![new]
@@ -1495,7 +1496,8 @@ Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
     <sn:pointer id="447">Cecil: Le voilà! Où est Rosa!?[new]
 Caïn: Du calme. Suis mon aéronef.[end]</sn:pointer>
     <sn:pointer id="448">[bold]Cecil[normal]: Tiens, le voilà![end]</sn:pointer>
-    <sn:pointer id="449">[bold]Tella[normal]: Sens-la...! La douleur d'Anna!![end]</sn:pointer>
+    <sn:pointer id="449">[bold]Tella[normal]: Prends ça...!
+Pour la douleur d'Anna!![end]</sn:pointer>
     <sn:pointer id="450">[center]Pendant ce temps...[end]</sn:pointer>
     <sn:pointer id="451">[bold]Golbez[normal]: ...!?[end]</sn:pointer>
     <sn:pointer id="452">Cid: Ouvre les yeux! Allez, vieux croûton![new]
@@ -1543,9 +1545,9 @@ mais d'abord, au lit![end]</sn:pointer>
     <sn:pointer id="463">[bold]Rosa[normal]: Qu'y a-t-il?[end]</sn:pointer>
     <sn:pointer id="464">[center][force_book]Ainsi, le chevalier noir Cecil perdit sa place de capitaine des Ailes Rouges.[force_new]
 Avec Caïn, capitaine des chevaliers dragons, il quitta le château de Baron pour Mist,[force_new] un village reculé au fond d'une vallée noyée dans un épais brouillard...[force_new]
-Les aéronefs... Le vol fut longtemps un rêve inaccessible de l'humanité.[force_new]
-Ces vaisseaux donnèrent aux hommes le pouvoir de s'élever dans les cieux.[force_new]
-Mais bien plus qu'un rêve réalisé, ils devinrent un moyen d'assouvir la cupidité des hommes.[force_new]
+Les aéronefs, ces vaisseaux qui fendaient le ciel, étaient le rêve des hommes...[force_new]
+Mais leur puissance ne fit pas que réaliser ce rêve...[force_new]
+Elle devint un moyen d'assouvir la cupidité des hommes.[force_new]
 Le pays de Baron devint la plus forte puissance militaire au monde grâce à ses aéronefs, les Ailes Rouges...[force_new]
 Mais pourquoi un pays aussi puissant recherchait-il les cristaux?[force_new]
 Et pourquoi les monstres se mirent-ils à apparaître, même en plein jour?[force_new]
