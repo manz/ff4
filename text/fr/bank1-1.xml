@@ -572,11 +572,11 @@ Yang![end]</sn:pointer>
     <sn:pointer id="177">[bold]Palom[normal]: [force_bold]Glace[force_normal]![end]</sn:pointer>
     <sn:pointer id="178">[bold]Palom[normal]: Et voilà le travail![end]</sn:pointer>
     <sn:pointer id="179">[bold]Golbez[normal]: Viens, Scarmiglione![end]</sn:pointer>
-    <sn:pointer id="180">Scarmiglione: [italic]Gargl[/italic]... Scarmiglione de la Terre, à votre service...[new]
+    <sn:pointer id="180">Scarmiglione: [italic]Gargl[/italic]... Scarmiglione de la Terre... me voici...[new]
 Golbez: Ce Cecil est dangereux. Mieux vaut s'en occuper tout de suite.[new]
 Par chance, c'est un chevalier noir. Contre tes morts-vivants, son épée perdra de son tranchant. Mais il gravit en ce moment le mont de l'Épreuve.[new]
 Scarmiglione: Il veut... donc devenir... [italic]hiss[/italic]... paladin?[new]
-Golbez: À toi de l'éliminer avant. Scarmiglione: N'ayez crainte, seigneur Golbez. Admirez le spectacle d'ici...[new]
+Golbez: Ton rôle est de l'éliminer avant. Scarmiglione: N'ayez crainte, seigneur Golbez. Admirez le spectacle d'ici...[new]
 Golbez: Alors va![new]
 Scarmiglione: À vos ordres...[end]</sn:pointer>
     <sn:pointer id="181">[bold]Golbez[normal]: Voilà qui devient
@@ -592,21 +592,20 @@ Météore?[new]
 [bold]Porom[normal]: Si vous connaissez Météore...
 alors vous êtes...[new]
 [bold]Palom[normal]: Hé, le vieux! C'est toi, le fameux Tella?[end]</sn:pointer>
-    <sn:pointer id="186">[bold]Porom[normal]: Palom!
-Appelle-le maître Tella!
-Tu es d'un grossier![end]</sn:pointer>
+    <sn:pointer id="186">[bold]Porom[normal]: Dis «maître Tella»!
+Quel malpoli![end]</sn:pointer>
     <sn:pointer id="187">[bold]Porom[normal]: Nous sommes honorés de vous
 rencontrer, maître Tella.
-Nous avons été envoyés ici par l'Ancien
-de Mysidia pour...[new]
+L'Ancien de Mysidia nous a demandé
+de...[new]
 [bold]Palom[normal]: Surveiller Cecil...[end]</sn:pointer>
     <sn:pointer id="188">Paf![delay][0x8][close_window][end]</sn:pointer>
-    <sn:pointer id="189">Porom: Hi hi! Je suis Porom, je guide M. Cecil sur le mont de l'Épreuve.[new]
+    <sn:pointer id="189">Porom: Hi hi! Je suis Porom, je guide monsieur Cecil sur le mont de l'Épreuve.[new]
 Palom: Et moi, c'est Palom! Alors comme ça, tu es Tella! T'es hyper célèbre à Mysidia![end]</sn:pointer>
     <sn:pointer id="190">[bold]Tella[normal]: Des enfants de Mysidia,
 hein.
 Et Edward? Et Rydia?[new]
-[bold]Cecil[normal]: En route pour Baron, on a été attaqués par Léviathan...[new]
+[bold]Cecil[normal]: En route pour Baron, Léviathan nous a attaqués...[new]
 [bold]Tella[normal]: ...Ils sont morts!?[new]
 [bold]Cecil[normal]: Oui...
 Et Rosa est aux mains de Golbez...[end]</sn:pointer>
@@ -615,14 +614,14 @@ Et Rosa est aux mains de Golbez...[end]</sn:pointer>
 [bold]Cecil[normal]: Mais vous ne partiez pas
 affronter Golbez?[end]</sn:pointer>
     <sn:pointer id="193">Tella: Pour vaincre un adversaire de sa trempe, mes sorts ne suffiront pas.[new]
-Je cherchais Météore, la magie légendaire qu'on a scellée... et j'ai senti une aura puissante sur cette montagne.[new]
+Je cherchais Météore, la magie légendaire scellée depuis toujours... et j'ai senti une aura puissante sur cette montagne.[new]
 Météore serait-il caché ici...?[new]
 Porom: Ce sort est dangereux! Maître Tella, à votre âge...[new]
 Tella: Oui, je suis vieux! Mais même au prix de ma vie... Golbez... c'est moi qui dois l'abattre![new]
 Cecil: ...[end]</sn:pointer>
     <sn:pointer id="194">[bold]Palom[normal]: Pff!
-C'est bien les adultes, ça...
-Casse-pieds![end]</sn:pointer>
+C'est pour ça que les adultes,
+c'est casse-pieds![end]</sn:pointer>
     <sn:pointer id="195">[bold]Palom[normal]: C'est qui, ce Golbez?[new]
 [bold]Porom[normal]: Tu ne sais vraiment rien!
 C'est lui qui tire les ficelles à Baron![end]</sn:pointer>
@@ -646,10 +645,10 @@ mort... et mourez lentement!»[end]</sn:pointer>
     <sn:pointer id="201">«Romps avec ton passé sanglant... Si tu ne dépasses pas celui que tu étais, la force sacrée te rejettera. Triomphe... du chevalier noir en toi!»[end]</sn:pointer>
     <sn:pointer id="202">Tella: Deux Cecil?[new]
 Palom: Qu'est-ce qui se passe?![new]
-Porom: M. Cecil![end]</sn:pointer>
+Porom: Monsieur Cecil![end]</sn:pointer>
     <sn:pointer id="203">[bold]Cecil[normal]: Ne vous en mêlez pas!
-C'est un combat contre moi-même! Pour racheter mes fautes passées, je dois l'abattre... lui, le chevalier noir![end]</sn:pointer>
-    <sn:pointer id="204">«Bien joué... Je vais faire de mon esprit une lumière et te la confier. Reçois-la... ma... dernière lumière! Mon fils... arrête Golbez!»[new]
+C'est un combat contre moi-même! Pour racheter mes fautes passées, je vais le vaincre... lui, le chevalier noir![end]</sn:pointer>
+    <sn:pointer id="204">«Tu as réussi... Je vais faire de mon esprit une lumière et te la confier. Reçois-la... ma... dernière lumière! Mon fils... arrête Golbez!»[new]
 Cecil: A... attendez![end]</sn:pointer>
     <sn:pointer id="205">Cecil est devenu un paladin![delay][0x50][end]</sn:pointer>
     <sn:pointer id="206">Porom: Vous allez bien?[new]
@@ -662,7 +661,7 @@ Porom: Maître Tella?[end]</sn:pointer>
 [force_bold]Tella a retrouvé tous les sorts qu'il avait oubliés![force_normal][end]</sn:pointer>
     <sn:pointer id="208">Porom: Digne de maître Tella![new]
 Palom: Hé, Porom...[end]</sn:pointer>
-    <sn:pointer id="209">Porom: M. Cecil...[new]
+    <sn:pointer id="209">Porom: Monsieur Cecil...[new]
 Palom: Ben... en fait, on...[end]</sn:pointer>
     <sn:pointer id="210">[bold]Tella[normal]: Parfait!
 Je suis prêt!
@@ -1241,9 +1240,9 @@ Cid![end]</sn:pointer>
     <sn:pointer id="362">[center][force_book]Celui qui naîtra de la gueule du dragon s'élèvera haut dans les cieux,[force_new]
 portant Ténèbres et Lumière, et apportera à la terre endormie une nouvelle promesse.[force_new]
 La Lune, baignée d'une lumière infinie, comblera la Terre Mère de grâce et de clémence.[end]</sn:pointer>
-    <sn:pointer id="363">Palom: Le vieux a décroché Météore, tu sais![new]
-Ancien: Météore...! Que se passe-t-il de si grave pour que ce sort soit descellé?![new]
-Tella: Il semble bien. Je vengerai Anna avec ça![new]
+    <sn:pointer id="363">Palom: Le papy a décroché Météore, tu sais![new]
+Ancien: Météore...! Il se passe donc des choses assez graves pour que ce sort sorte de son sceau...![new]
+Tella: On dirait bien. Avec lui, je vengerai Anna![new]
 Ancien: Anna?[new]
 Tella: Golbez l'a tuée! Lui, c'est moi qui l'abattrai avec Météore![new]
 Ancien: Tella! Se battre par haine, c'est courir à sa perte! Et dans ton état, Météore est trop dangereux![new]
@@ -1323,11 +1322,11 @@ Edge: Et avec tous les cristaux réunis, impossible d'approcher la tour de Babil
 lumière sur le mont de l'Épreuve, ni ce
 que signifie la légende.[new]
 Mais depuis des générations, on nous dit,
-à nous Mysidiens, de prier pour cette
-légende.[force_new]
+à nous Mysidiens, de prier au nom de
+cette légende.[force_new]
 Et de croire en celui qui porte la Lumière
 Sacrée...[new]
-Peut-être es-tu cette personne![end]</sn:pointer>
+Tu es peut-être bien celui-là![end]</sn:pointer>
     <sn:pointer id="381">[bold]Cid[normal]: Je vais monter une foreuse sur
 la proue du Faucon et percer la roche qui
 bouche le passage vers la surface![new]
@@ -1364,8 +1363,8 @@ Au boulot![end]</sn:pointer>
     <sn:pointer id="387">[bold]Cecil[normal]: Mon cœur bat la chamade...![end]</sn:pointer>
     <sn:pointer id="388">[bold]Ancien[normal]: Prenez la Route du Démon, à droite du village, pour rejoindre Baron! Moi, je prierai dans la tour, là-haut, pour vous... non, pour tout ce qui vit! Je compte sur vous...![end]</sn:pointer>
     <sn:pointer id="389">[bold]Palom[normal]: Youhou! Voilà qui me plaît![new]
-[bold]Porom[normal]: Au lieu de faire le fou,
-en route![end]</sn:pointer>
+[bold]Porom[normal]: Arrête de faire le fou,
+on y va![end]</sn:pointer>
     <sn:pointer id="390">[bold]Edward[normal]: C'est ici que le Fourmilion pond ses œufs.[end]</sn:pointer>
     <sn:pointer id="391">Rydia: Aaah![new]
 Edward: Ne t'en fais pas. Le Fourmilion est paisible, il ne fait pas de mal aux humains. Je vais la chercher.[end]</sn:pointer>
@@ -1440,7 +1439,7 @@ Ma danse![end]</sn:pointer>
     <sn:pointer id="423">[bold]Porom[normal]: Palom!
 L'Ancien nous a pourtant dit de ne pas
 être orgueilleux![end]</sn:pointer>
-    <sn:pointer id="424">Porom: Allons-y, M. Cecil![end]</sn:pointer>
+    <sn:pointer id="424">Porom: Allons-y, monsieur Cecil![end]</sn:pointer>
     <sn:pointer id="425">Golbez: Je comprends ton respect pour ton ancien ami... C'est bien pour ça que je lui ai envoyé Scarmiglione...[new]
 C'est l'un des quatre Empereurs, après tout. Il devrait bien nous divertir. N'est-ce pas, Rosa?[end]</sn:pointer>
     <sn:pointer id="426">[bold]Caïn[normal]: Oui...![new]
@@ -1460,7 +1459,7 @@ lame maudite...![end]</sn:pointer>
 tout le mal![end]</sn:pointer>
     <sn:pointer id="431">Tella: Un paladin...? Je m'en doutais, cette montagne cache quelque chose![new]
 Faisons route ensemble... Tu ne perds rien pour attendre, Golbez! [force_bold]Le sage Tella a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="432">[bold]Scarmiglione[normal]: [italic]Gu... pwaaah[/italic]![end]</sn:pointer>
+    <sn:pointer id="432">[bold]Scarmiglione[normal]: [italic]Grr... Pfaaah[/italic]![end]</sn:pointer>
     <sn:pointer id="433">«Mon fils...»[new]
 [bold]Cecil[normal]: Fils?
 Qui êtes-vous?[end]</sn:pointer>
@@ -1471,7 +1470,7 @@ Qui êtes-vous?[end]</sn:pointer>
 Mé... ...téore?[new]
 Cette lumière me l'a donc accordée? La magie noire suprême, scellée... Météore! [force_bold]Tella a appris Météore![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="437">[bold]Palom[normal]: Hé! Attends![end]</sn:pointer>
-    <sn:pointer id="438">Porom: Allons-y, M. Cecil![new]
+    <sn:pointer id="438">Porom: Allons-y, monsieur Cecil![new]
 Cecil: Ah... oui![end]</sn:pointer>
     <sn:pointer id="439">[bold]Cecil[normal]: Et Rydia et Edward?![end]</sn:pointer>
     <sn:pointer id="440">[bold]Yang[normal]: Hm?
@@ -1565,7 +1564,7 @@ Je suis avec vous![new]
 Je compte sur vous![end]</sn:pointer>
     <sn:pointer id="469">[bold]Palom[normal]: Ce n'est pas fini!
 Tu nous as dit de l'aider![new]
-[bold]Porom[normal]: Je vous en prie, laissez-nous partir![new]
+[bold]Porom[normal]: Pardonnez-nous![new]
 [bold]Ancien[normal]: Vous deux...
 Si le mont de l'Épreuve vous a
 acceptés, c'est peut-être aussi votre
@@ -1611,15 +1610,15 @@ Cecil: Yang![new]
 Yang: Ce fut un beau voyage![new]
 Cecil: Ouvre, Yang![new]
 Yang: Aaaagh![end]</sn:pointer>
-    <sn:pointer id="483">Porom: Comme vous pouvez le voir![new]
+    <sn:pointer id="483">Porom: Voyez vous-même![new]
 Palom: J'y croyais pas, moi![new]
 Cecil: Comment ça?[new]
 Ancien: Pardonne-moi, mais j'avais chargé Palom et Porom de te surveiller.[new]
-Mais il semble que c'était inutile en fin de compte. Bon travail, Palom et Porom![end]</sn:pointer>
+Il faut croire que ce n'était pas nécessaire. Bon travail, Palom et Porom![end]</sn:pointer>
     <sn:pointer id="484">[force_bold]Rydia a appris Asura![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="485">[force_bold]Rydia a appris Léviathan![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="486">[bold]Ancien[normal]: Oh!
-Tu es...!![end]</sn:pointer>
+    <sn:pointer id="486">[bold]Ancien[normal]: Ça alors!
+Te voilà transformé!![end]</sn:pointer>
     <sn:pointer id="487">[bold]Edward[normal]: Anna![new]
 [bold]Tella[normal]: Anna!
 Anna![delay][0x2b][end]</sn:pointer>
