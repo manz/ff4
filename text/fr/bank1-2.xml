@@ -23,7 +23,7 @@ compte![new]
 là!
 Pour notre Terre Mère, nous aussi, nous
 allons nous battre![end]</sn:pointer>
-    <sn:pointer id="9">Yang: Je ne vais pas rester couché pendant que vous vous battez![end]</sn:pointer>
+    <sn:pointer id="9">Yang: Je ne pouvais tout de même pas rester couché![end]</sn:pointer>
     <sn:pointer id="10">Cecil: Vous tous...!![new]
 Rosa: Le géant... Il est désorienté![end]</sn:pointer>
     <sn:pointer id="11">[bold]Edge[normal]: Oh, je vois!
@@ -110,7 +110,7 @@ Il va là-bas pour mourir...[new]
 [bold]Cecil[normal]: ...Frère...[new]
 [bold]Rydia[normal]: Oui![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
-    <sn:pointer id="32">[bold]Edge[normal]: Ç-ça sent mauvais![new]
+    <sn:pointer id="32">[bold]Edge[normal]: Ç-ça craint![new]
 [bold]Rydia[normal]: Il faut fuir![new]
 [bold]Rosa[normal]: Cecil![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
@@ -126,8 +126,8 @@ Je ne vous demande pas de me pardonner, après tout ça, mais...[end]</sn:pointe
     <sn:pointer id="37">[bold]Rosa[normal]: Golbez est le frère de
 Cecil...[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Rosa[normal]: Un Sélénite nommé Zémus se serait
-servi du sang sélénite de Golbez.[new]
+[bold]Rosa[normal]: Il paraît qu'un Sélénite, Zémus,
+s'est servi du sang sélénite de Golbez.[new]
 [bold]Rydia[normal]: Alors Golbez est parti sur
 la Lune avec FuSoYa pour vaincre Zémus.[new]
 [bold]Caïn[normal]: Golbez est... le frère de
@@ -145,7 +145,7 @@ sagement à la maison.[new]
     <sn:pointer id="41">[bold]Cecil[normal]: Allons-y!
 Caïn!
 Edge![end]</sn:pointer>
-    <sn:pointer id="42">[bold]Edge[normal]: ...Pfff.[end]</sn:pointer>
+    <sn:pointer id="42">[bold]Edge[normal]: ...Hé.[end]</sn:pointer>
     <sn:pointer id="43">[bold]Cecil[normal]: Allons-y![end]</sn:pointer>
     <sn:pointer id="44">[bold]Rosa[normal]: ...[new]
 [bold]Cecil[normal]: Écarte-toi de mon chemin...[new]
@@ -188,7 +188,7 @@ magique![end]</sn:pointer>
     <sn:pointer id="53">[bold]Cecil[normal]: Zéromus...![new]
 Je ne peux pas...
 Je ne peux pas perdre...![end]</sn:pointer>
-    <sn:pointer id="54">«...Je... ne... périrai pas... Tant que... le mal... habitera... le cœur... des vivants... Gu... zu... Gyaaaaaaaam!!!!»[end]</sn:pointer>
+    <sn:pointer id="54">«...Je... ne... périrai pas... Tant que... le mal... habitera... le cœur... des vivants... Gr... Grr... Graaaaaaah!!!!»[end]</sn:pointer>
     <sn:pointer id="55">[bold]FuSoYa[normal]: Magnifique...![end]</sn:pointer>
     <sn:pointer id="56">[bold]FuSoYa[normal]: Dire que vous aviez autant de
 puissance...
@@ -214,9 +214,8 @@ ce que tu as à dire.[new]
 [bold]Cecil[normal]: Je combats un certain Golbez,
 qui manipule Baron.[new]
 Mais une amie a été capturée, et en
-allant la secourir, nous avons été
-attaqués par Léviathan, et mes autres
-compagnons...[new]
+allant la secourir, Léviathan nous a
+attaqués, et mes autres compagnons...[new]
 [bold]Ancien[normal]: ...Cela aussi doit être une
 épreuve qui t'est imposée.[new]
 Mais tant que tu te fieras à la lame
@@ -266,12 +265,12 @@ Il voulait réduire en cendres tout ce qui
 vit sur la Planète Bleue, pour que les
 nôtres puissent s'y installer.[new]
 [bold]Rydia[normal]: Quelle horreur...![new]
-[bold]FuSoYa[normal]: ...Je l'ai scellé.
+[bold]FuSoYa[normal]: ...Je le scellai.
 Mais durant ce long sommeil, son esprit
-n'a cessé de gagner en puissance![force_new]
-Sa pensée a rendu plus mauvais encore
+ne cessa de gagner en puissance![force_new]
+Sa pensée rendit plus mauvais encore
 les êtres malfaisants de votre planète...
-et leur a fait rassembler les cristaux.[end]</sn:pointer>
+et leur fit rassembler les cristaux.[end]</sn:pointer>
     <sn:pointer id="61">[bold]Cecil[normal]: Alors Golbez aussi était sous son emprise![new]
 [bold]Edge[normal]: Qui est ce type!?[new]
 [bold]FuSoYa[normal]: Son nom est Zémus...!
@@ -419,7 +418,7 @@ tout de même.[new]
 qu'elle reviendrait parmi nous... [delay][0x18][new]
 «Rydiaaa!»[new]
 [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="91">Rydia: N'est-ce pas... Cecil![delay][0x10][close_window][end]</sn:pointer>
+    <sn:pointer id="91">Rydia: Pas vrai... Cecil?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="92">[bold]Enfant Chimère[normal]: Hé, Rydia.
 Pourquoi est-ce que j'ai des crocs?
 Moi aussi, je voudrais être comme toi, Rydia.[delay][0x8][close_window][end]</sn:pointer>
@@ -432,7 +431,7 @@ beauté! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="95">Rydia: Ce qui compte... c'est le cœur.[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="96">«Prince!»[delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="97">«Chante-nous encore la chanson du paladin!»[new]
-[delay][0xc] Edward: D'accord. Mais seulement quand vous aurez fini le travail d'aujourd'hui. Vous voulez que le château soit vite reconstruit, n'est-ce pas? [delay][0x10][close_window][end]</sn:pointer>
+[delay][0xc] Edward: D'accord. Mais seulement quand vous aurez fini le travail d'aujourd'hui. Vous voulez que le château soit vite reconstruit, non? [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="98">«D'accord! C'est promis, hein, prince!»[new]
 [delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="99">[bold]Edward[normal]: Veille sur moi de là-haut,
@@ -459,17 +458,17 @@ Réparez ce château au plus vite! [delay][0x18][close_window][end]</sn:pointer>
 Démantelez les chars!
 Il n'y aura plus jamais de guerres! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="107">[bold]Luca[normal]: Père!
-Que deviennent M. Cecil et les autres? [delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="108">Giotto: Justement, j'ai une bonne nouvelle! [0xf3][delay][0x18] Messire Cecil et Mlle Rosa vont devenir roi et reine de Baron![new]
-Luca: Waouh![delay][0x18][new]
-Giotto: Nous avons été invités à leur couronnement![new]
+Que deviennent monsieur Cecil et les autres? [delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="108">Giotto: Justement, j'ai une bonne nouvelle! [0xf3][delay][0x18] Messire Cecil et dame Rosa vont devenir roi et reine de Baron![new]
+Luca: Oh![delay][0x18][new]
+Giotto: Ils nous invitent à leur couronnement![new]
 Luca: Super![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="109">«Majesté! Vous tirez au flanc, Lali!»[new]
 [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="110">Giotto: Bon sang! Démolissez-moi ces chars! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="111">[bold]Caïn[normal]: Cecil...
 Rosa...[delay][0x18][new]
-Tel que je suis, je ne peux pas encore venir vous féliciter...[new]
+Pour l'heure, je ne suis pas en état de vous féliciter...[new]
 Sur ce mont de l'Épreuve, je vais
 parfaire mon art...
 Et quand je serai un chevalier dragon
@@ -534,7 +533,7 @@ le monde à messire Cecil![end]</sn:pointer>
     <sn:pointer id="141">[bold]Giotto[normal]: Pour cette terre, aussi![end]</sn:pointer>
     <sn:pointer id="142">[bold]Luca[normal]: Relevez-vous![end]</sn:pointer>
     <sn:pointer id="143">«Nous prions aussi pour vous!»[end]</sn:pointer>
-    <sn:pointer id="144">«Revenez vivants!»[end]</sn:pointer>
+    <sn:pointer id="144">«Revenez sains et saufs!»[end]</sn:pointer>
     <sn:pointer id="145">[bold]Ancien[normal]: Lune...!
 Reçois nos prières...!![end]</sn:pointer>
     <sn:pointer id="146">[bold]Palom[normal]: Tiens bon, mon pote![end]</sn:pointer>
@@ -544,7 +543,7 @@ Encore apprentis, ils te seront pourtant utiles. Ils sont jeunes, mais je me por
 Palom: C'est le grand Palom, le génie de Mysidia, qui t'accompagne, alors sois reconnaissant![new]
 Ancien: Palom! Cela fait aussi partie de votre entraînement![end]</sn:pointer>
     <sn:pointer id="148">[bold]Caïn[normal]: Cecil...[end]</sn:pointer>
-    <sn:pointer id="149">[bold]Porom[normal]: M. Cecil...
+    <sn:pointer id="149">[bold]Porom[normal]: Monsieur Cecil...
 Tout le monde...![end]</sn:pointer>
     <sn:pointer id="150">[bold]Cecil[normal]: Rosa...[music][0x13][end]</sn:pointer>
     <sn:pointer id="151">[bold]Edward[normal]: ...[end]</sn:pointer>
