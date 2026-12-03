@@ -98,7 +98,7 @@ Beigan: Que dites-vous là? Venez, Sa Majesté vous attend.[end]</sn:pointer>
     <sn:pointer id="39">...[end]</sn:pointer>
     <sn:pointer id="40">Beigan: Messire Cecil, veuillez patienter un instant.[end]</sn:pointer>
     <sn:pointer id="41">Beigan: Majesté... Sauf votre respect, il semble que ce Cecil se méfie de vous...[new]
-Roi Baron: Vraiment!? Je te reconnais bien là, Beigan. Merci de m'avoir prévenu! Mais peu importe, du moment que j'ai le cristal.[new]
+Roi Baron: Vraiment?! Je te reconnais bien là, Beigan. Merci de m'avoir prévenu! Mais peu importe, du moment que j'ai le cristal.[new]
 Fais venir Cecil![new]
 Beigan: Bien, Majesté.[end]</sn:pointer>
     <sn:pointer id="42">[bold]Beigan[normal]: Messire Cecil, Sa Majesté
@@ -117,7 +117,7 @@ Oh, quel éclat!
 Tu peux disposer, Cecil![end]</sn:pointer>
     <sn:pointer id="46">[bold]Cecil[normal]: ...[end]</sn:pointer>
     <sn:pointer id="47">[bold]Cecil[normal]: Majesté![end]</sn:pointer>
-    <sn:pointer id="48">[bold]Roi Baron[normal]: H... hein!?[new]
+    <sn:pointer id="48">[bold]Roi Baron[normal]: H... hein?![new]
 [bold]Beigan[normal]: Qu... quoi?[end]</sn:pointer>
     <sn:pointer id="49">[bold]Cecil[normal]: Majesté, où voulez-vous en venir?
 Tous commencent à douter de vous![new]
@@ -228,7 +228,7 @@ Yang: Cecil! Enfin je te trouve! Chien de traître![new]
 Attaquez![new]
 Soldats: À vos ordres![end]</sn:pointer>
     <sn:pointer id="72">[bold]Cecil[normal]: Yang!
-Tu ne me reconnais pas!?[new]
+Tu ne me reconnais pas?![new]
 [bold]Yang[normal]: Je te reconnais très bien, fugitif![end]</sn:pointer>
     <sn:pointer id="73">Yang: Messire Cecil! Léviathan m'a...[new]
 Tella: Apparemment, Baron se servait de vous pendant votre amnésie.[new]
@@ -254,11 +254,11 @@ Yang, ils t'ont fait commander la
 garde... c'est pour ça que tu l'as![new]
 Avec ça, on a une chance!
 Vous avez obtenu la Clé de Baron![music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="79">L'anneau scintille...!?[end]</sn:pointer>
+    <sn:pointer id="79">L'anneau scintille...?![end]</sn:pointer>
     <sn:pointer id="80">[bold]Caïn[normal]: Quoi?![new]
 [bold]Cecil[normal]: Voilà donc pourquoi on nous
 a envoyés ici...![new]
-[bold]Caïn[normal]: Pour brûler le village!?[end]</sn:pointer>
+[bold]Caïn[normal]: Pour brûler le village?![end]</sn:pointer>
     <sn:pointer id="81">Cecil: Pourquoi?! Roi Baron!![force_new]
 «[italic]Ouiiin... Ouiiin...[/italic]»[end]</sn:pointer>
     <sn:pointer id="82">[bold]Cecil[normal]: Qui est-ce?[end]</sn:pointer>
@@ -332,7 +332,7 @@ Fille: ![new]
 Cecil: Attendez! Le roi de Baron a...[new]
 Général: Ordres du roi. Si tu nous livres la survivante de Mist, il te pardonnera.[new]
 Il paraît que les gens de Mist sont dangereux![new]
-Cecil: Quoi!?[new]
+Cecil: Quoi?![new]
 Fille: ![new]
 Général: Allez, livre-moi la fille![new]
 Cecil: Jamais![end]</sn:pointer>
@@ -426,7 +426,7 @@ Moi vivant, personne n'y touchera![end]</sn:pointer>
     <sn:pointer id="119">[bold]Yang[normal]: ![end]</sn:pointer>
     <sn:pointer id="120">[bold]Cecil[normal]: Qu'est-ce qu'il y a, Yang?[new]
 [bold]Yang[normal]: Quelqu'un écoute![new]
-[bold]Giotto[normal]: Qui va là!?[end]</sn:pointer>
+[bold]Giotto[normal]: Qui va là?![end]</sn:pointer>
     <sn:pointer id="121">[bold]Giotto[normal]: Ouvrez la porte![new]
 [bold]Nain[normal]: Lali![end]</sn:pointer>
     <sn:pointer id="122">Les aéronefs nous pilonnent... c'est terrible...[end]</sn:pointer>
@@ -471,7 +471,7 @@ combat!
 Et rien n'est perdu![new]
 [bold]Edward[normal]: Ils... ils arrivent![end]</sn:pointer>
     <sn:pointer id="133">Yang: Bon sang! Replions-nous![end]</sn:pointer>
-    <sn:pointer id="134">Cecil: La salle du trône est juste au-dessus...!?[new]
+    <sn:pointer id="134">Cecil: La salle du trône est juste au-dessus...?![new]
 Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous allons attirer l'ennemi ici pour...[end]</sn:pointer>
     <sn:pointer id="135">Yang: ...l'écraser![end]</sn:pointer>
     <sn:pointer id="136">Edward: On ne tiendra pas ici![new]
@@ -487,7 +487,7 @@ Pas le choix!
 Repli dans la salle du cristal![end]</sn:pointer>
     <sn:pointer id="140">Caïn: Ça faisait longtemps...[new]
 Cecil: Caïn! Tu es vivant![end]</sn:pointer>
-    <sn:pointer id="141">Cecil: Ne me dis pas que Golbez te tient, toi aussi!?[new]
+    <sn:pointer id="141">Cecil: Ne me dis pas que Golbez te tient, toi aussi?![new]
 Caïn: Je vais abréger tes souffrances![new]
 Yang: Je ne te laisserai pas faire![end]</sn:pointer>
     <sn:pointer id="142">«Arrêtez!»[end]</sn:pointer>
@@ -607,7 +607,7 @@ Palom: Et moi, c'est Palom! Alors comme ça, tu es Tella! T'es hyper célèbre �
 hein.
 Et Edward? Et Rydia?[new]
 [bold]Cecil[normal]: En route pour Baron, Léviathan nous a attaqués...[new]
-[bold]Tella[normal]: ...Ils sont morts!?[new]
+[bold]Tella[normal]: ...Ils sont morts?![new]
 [bold]Cecil[normal]: Oui...
 Et Rosa est aux mains de Golbez...[end]</sn:pointer>
     <sn:pointer id="191">[bold]Palom[normal]: C'est sûrement sa copine![end]</sn:pointer>
@@ -627,10 +627,10 @@ c'est casse-pieds![end]</sn:pointer>
 [bold]Porom[normal]: Tu ne sais vraiment rien!
 C'est lui qui tire les ficelles à Baron![end]</sn:pointer>
     <sn:pointer id="196">«[italic]Gargl[/italic]...»[new]
-[bold]Tella[normal]: Une présence maléfique!?[new]
+[bold]Tella[normal]: Une présence maléfique?![new]
 «Heureux... très heureux... de pouvoir vous
 enterrer...»[new]
-[bold]Cecil[normal]: Qui est là!?[end]</sn:pointer>
+[bold]Cecil[normal]: Qui est là?![end]</sn:pointer>
     <sn:pointer id="197">«Je suis votre guide vers la mort...»[new]
 «Je suis l'un des quatre Empereurs du seigneur Golbez... Scarmiglione de la Terre... Mes chers morts-vivants... l'heure du repas a sonné!»[end]</sn:pointer>
     <sn:pointer id="198">«[italic]Fshhh[/italic]... Merci... de m'avoir tué...
@@ -701,7 +701,7 @@ Edward: Ça ne fait rien... Je suis le seul... qui puisse sauver... Cecil et les
 Yang: Oh...[new]
 Tella: Cette douce mélodie...[new]
 Cecil: La harpe d'Edward![new]
-Elfe noir: QUOI!? QUEL EST CE BRUIT DÉSAGRÉABLE? ARGH... [italic]GUEUH, GUEUH, GUEUH[/italic]![end]</sn:pointer>
+Elfe noir: QUOI?! QUEL EST CE BRUIT DÉSAGRÉABLE? ARGH... [italic]GUEUH, GUEUH, GUEUH[/italic]![end]</sn:pointer>
     <sn:pointer id="223">Edward: Maintenant, Cecil! Tant que je joue, il ne peut plus contrôler le magnétisme! Ton épée![new]
 Prends ton épée![end]</sn:pointer>
     <sn:pointer id="224">[bold]Elfe noir[normal]: COMMENT CE BRUIT PEUT-IL
@@ -772,7 +772,7 @@ ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
     <sn:pointer id="237">Vous avez remis le Cristal de la Terre à Golbez![new]
 Cecil: Rends-moi Rosa![new]
 Golbez: Rosa? De quoi parles-tu?[new]
-Cecil: Quoi!?[new]
+Cecil: Quoi?![new]
 Cid: C'est pas ce qu'on avait dit![new]
 Tella: Ignoble jusqu'au bout![new]
 Golbez: Toi, tu ne m'intéresses pas, vieillard.[new]
@@ -798,7 +798,7 @@ Argh... Grrr![new]
 [bold]Golbez[normal]: Ce... ce combat... n'est pas
 terminé![end]</sn:pointer>
     <sn:pointer id="244">[bold]Yang[normal]: Messire Cecil![new]
-[bold]Cid[normal]: Ça va!?[new]
+[bold]Cid[normal]: Ça va?![new]
 [bold]Cecil[normal]: Ou... oui...
 Le Météore a porté, on dirait...
 Et Tella?![end]</sn:pointer>
@@ -821,7 +821,7 @@ j'ai compris... Je...[new]
 [bold]Caïn[normal]: ...[new]
 [bold]Cid[normal]: Eh ben, ça chauffe,
 ici![end]</sn:pointer>
-    <sn:pointer id="252">Rosa: Caïn!?[new]
+    <sn:pointer id="252">Rosa: Caïn?![new]
 Cecil: Il est redevenu lui-même.[new]
 Caïn: Pardonne-moi, Rosa... Ce n'était pas seulement son emprise! Je voulais... t'avoir près de moi![end]</sn:pointer>
     <sn:pointer id="253">[bold]Rosa[normal]: Caïn...[new]
@@ -876,7 +876,7 @@ Cid: J'ai entendu parler des cristaux d'Obscurité, mais où ils se trouvent, ç
 Caïn: Mais Golbez, lui, les a trouvés.[new]
 Cecil: Il faut faire vite! Mais où sont-ils?[new]
 Caïn: L'envers du monde, au sens propre... le monde souterrain![new]
-Yang: Le monde souterrain!?[new]
+Yang: Le monde souterrain?![new]
 Cid: Faudrait creuser un trou pour y aller![new]
 Caïn: En tout cas, Golbez a dit qu'une fois réunis les cristaux de la surface et ceux des profondeurs, de la lumière et des ténèbres,[force_new] le chemin vers la Lune s'ouvrirait.[new]
 Cecil: Le chemin vers la Lune?[new]
@@ -889,7 +889,7 @@ Caïn: Je n'en sais pas plus... mais ceci en serait la clé. Tiens, prends-le.[e
 bien être?[new]
 [bold]Caïn[normal]: Je ne sais pas...[end]</sn:pointer>
     <sn:pointer id="268">[bold]Cecil[normal]: La Pierre de magma rougeoie![end]</sn:pointer>
-    <sn:pointer id="269">[bold]Cecil[normal]: Qu'est-ce que c'est!?[new]
+    <sn:pointer id="269">[bold]Cecil[normal]: Qu'est-ce que c'est?![new]
 [bold]Caïn[normal]: Les Ailes Rouges![end]</sn:pointer>
     <sn:pointer id="270">[bold]Cid[normal]: Ça fait mal, Enterprise?
 Tiens bon![new]
@@ -916,7 +916,7 @@ Yang: Je sens une présence plus loin![end]</sn:pointer>
     <sn:pointer id="275">Caïn: Ça ne s'ouvre pas![new]
 «Hiii ho ho ho!»[end]</sn:pointer>
     <sn:pointer id="276">«Nous sommes les joyeuses Calcabrina! Poupées effrayantes mais mignonnes! Bande d'idiots! Vous êtes venus vous jeter dans la gueule du loup! On va vous battre et vous offrir en cadeau au seigneur Golbez! Hiii ho ho ho!»[end]</sn:pointer>
-    <sn:pointer id="277">[bold]Cecil[normal]: Quoi!?[new]
+    <sn:pointer id="277">[bold]Cecil[normal]: Quoi?![new]
 «Cela faisait longtemps...»[end]</sn:pointer>
     <sn:pointer id="278">Cecil: Golbez...![new]
 Golbez: Merci pour l'autre jour. Mais celui qui maniait Météore n'est plus de ce monde.[new]
@@ -1098,7 +1098,7 @@ jusqu'au monde souterrain...[end]</sn:pointer>
     <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella!
 Inquiet, je partais pour Damcyan, mais un monstre énorme, dans le lac souterrain plus loin, me donne du fil à retordre. Il est d'une force prodigieuse![new]
 Ma magie seule n'y suffit pas! Mais avec
-ta lame noire... !?[force_new]
+ta lame noire... ?![force_new]
 Oh![new]
 Cette petite est une invocatrice?
 Elle a de grandes dispositions.[new]
@@ -1107,7 +1107,7 @@ aller à Damcyan![new]
 [bold]Tella[normal]: Bien, alors c'est d'accord!
 En route pour Damcyan, sans perdre
 un instant![end]</sn:pointer>
-    <sn:pointer id="321">[bold]Cecil[normal]: Une fosse!?[delay][0xc][close_window][end]</sn:pointer>
+    <sn:pointer id="321">[bold]Cecil[normal]: Une fosse?![delay][0xc][close_window][end]</sn:pointer>
     <sn:pointer id="322">[bold]Caïn[normal]: ...[end]</sn:pointer>
     <sn:pointer id="323">[bold]Cecil[normal]: Un nouvel aéronef
 ennemi?[new]
@@ -1123,7 +1123,7 @@ Allez, on le baptise Faucon, ça vous va?[new]
 [bold]Rydia[normal]: Franchement![new]
 [bold]Cecil[normal]: Vite, partons d'ici![new]
 [bold]Edge[normal]: Faucon, décollage![end]</sn:pointer>
-    <sn:pointer id="325">Cid: Quoi, c'est l'heure de la bouffe!? La cuisine d'ici, c'est pas trop mon goût...[new]
+    <sn:pointer id="325">Cid: Quoi, c'est l'heure de la bouffe?! La cuisine d'ici, c'est pas trop mon goût...[new]
 Cecil: Cid![end]</sn:pointer>
     <sn:pointer id="326">Rosa: Tu es sain et sauf![new]
 Caïn: Après avoir joué les héros...[new]
@@ -1138,10 +1138,10 @@ Porom: L'Ancien nous a délivrés de la pierre.[new]
 Ancien: Vous n'êtes pas seuls![new]
 C'est le combat de tout ce qui vit sur cette terre![end]</sn:pointer>
     <sn:pointer id="330">[bold]Rydia[normal]: Aaaaaah![new]
-[bold]Cecil[normal]: La tour de Babil!?[end]</sn:pointer>
+[bold]Cecil[normal]: La tour de Babil?![end]</sn:pointer>
     <sn:pointer id="331">[bold]FuSoYa[normal]: Nous arrivons
 trop tard![end]</sn:pointer>
-    <sn:pointer id="332">[bold]Edge[normal]: Quoi!?[new]
+    <sn:pointer id="332">[bold]Edge[normal]: Quoi?![new]
 [bold]FuSoYa[normal]: Le géant de Babil va naître![end]</sn:pointer>
     <sn:pointer id="333">[bold]Edge[normal]: Cecil![end]</sn:pointer>
     <sn:pointer id="334">[bold]FuSoYa[normal]: Allons-y.[end]</sn:pointer>
@@ -1170,7 +1170,7 @@ le cristal, reviens à moi...»[new]
     <sn:pointer id="340">[bold]Cecil[normal]: Ah! On nous a pris le cristal d'Obscurité![music][0x1f][delay][0x1d][end]</sn:pointer>
     <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
 [bold]Rosa[normal]: Caïn!
-Que fais-tu!?[new]
+Que fais-tu?![new]
 [bold]Golbez[normal]: Ne sous-estimez pas mon sortilège!
 J'attendais ce moment![new]
 La tour de Babil va être achevée!
@@ -1189,7 +1189,7 @@ Le grand vaisseau éblouissant...
 Le vaisseau magique![music][0xe][end]</sn:pointer>
     <sn:pointer id="346">Ancien: Pendant ma prière, j'ai entendu une voix chaleureuse.[new]
 «Venez sur la Lune...» Quelqu'un vous y attend![new]
-Cecil: Mais comment!?[end]</sn:pointer>
+Cecil: Mais comment?![end]</sn:pointer>
     <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà fait notre rapport!» «Il nous vengera!»[new]
 «Seigneur Golbez!»[end]</sn:pointer>
     <sn:pointer id="348">[bold]Edge[normal]: Et... merde![end]</sn:pointer>
@@ -1270,7 +1270,7 @@ Sans lui, la grotte ne laisse entrer personne![new]
 Il faut absolument protéger le dernier
 cristal![end]</sn:pointer>
     <sn:pointer id="365">[bold]Cecil[normal]: On fera notre possible![end]</sn:pointer>
-    <sn:pointer id="366">Cid: Pépé!? Petit malappris![new]
+    <sn:pointer id="366">Cid: Pépé?! Petit malappris![new]
 Edge: C'est toi qui es mal élevé, pépé![new]
 Cid: Qui est ce petit insolent?[new]
 Edge: Hé hé! Moi, c'est le grand Edge, prince d'Eblana! Enchanté, pépé![new]
@@ -1309,7 +1309,7 @@ Alors, le dernier cristal...[end]</sn:pointer>
     <sn:pointer id="378">Cecil: À vrai dire...[new]
 Giotto: Quoi! Il les a donc tous?![new]
 Nous voilà sans recours... à moins que la légende du vaisseau magique ne soit vraie...[new]
-Cecil: Vaisseau magique!?[music][0x0][new]
+Cecil: Vaisseau magique?![music][0x0][new]
 Giotto: Un immense vaisseau qui aurait existé il y a bien longtemps. Une légende dit...[new]
 «Celui qui naîtra de la gueule du dragon...»[new]
 Cecil: C'est la légende de Mysidia![new]
@@ -1410,7 +1410,7 @@ Cecil: ...[end]</sn:pointer>
     <sn:pointer id="403">Caïn: Oui.[new]
 Cecil: Combattons ensemble![new]
 Caïn: J'en ai bien l'intention.[force_new] Mais contre toi, Cecil![new]
-Cecil: Caïn!?[new]
+Cecil: Caïn?![new]
 Caïn: Un combat d'homme à homme, Cecil![new]
 Cecil: Arrête![new]
 Caïn: En garde![end]</sn:pointer>
@@ -1473,7 +1473,7 @@ Qui êtes-vous?[end]</sn:pointer>
     <sn:pointer id="434">[bold]Tella[normal]: Cecil![end]</sn:pointer>
     <sn:pointer id="435">[bold]Palom[normal]: Hé, mon pote![new]
 [bold]Porom[normal]: Attention![end]</sn:pointer>
-    <sn:pointer id="436">[bold]Tella[normal]: !?
+    <sn:pointer id="436">[bold]Tella[normal]: ?!
 Mé... ...téore?[new]
 Cette lumière me l'a donc accordée? La magie noire suprême, scellée... Météore! [force_bold]Tella a appris Météore![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="437">[bold]Palom[normal]: Hé! Attends![end]</sn:pointer>
@@ -1481,7 +1481,7 @@ Cette lumière me l'a donc accordée? La magie noire suprême, scellée... Mét�
 Cecil: Ah... oui![end]</sn:pointer>
     <sn:pointer id="439">[bold]Cecil[normal]: Et Rydia et Edward?![end]</sn:pointer>
     <sn:pointer id="440">[bold]Yang[normal]: Hm?
-Qu'est-ce que c'est!?[end]</sn:pointer>
+Qu'est-ce que c'est?![end]</sn:pointer>
     <sn:pointer id="441">[bold]Soldats[normal]: Nous, les Ailes Rouges,
 sommes un fier escadron!
 Et nous voilà à piller des gens sans
@@ -1498,13 +1498,13 @@ Cecil: Golbez exige le cristal de la Terre de Troia en échange... Mais le crist
 Cecil: Qu'est-ce que c'est?[new]
 Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
     <sn:pointer id="446">Vous avez obtenu le Murmure.[end]</sn:pointer>
-    <sn:pointer id="447">Cecil: Le voilà! Où est Rosa!?[new]
+    <sn:pointer id="447">Cecil: Le voilà! Où est Rosa?![new]
 Caïn: Du calme. Suis mon aéronef.[end]</sn:pointer>
     <sn:pointer id="448">[bold]Cecil[normal]: Tiens, le voilà![end]</sn:pointer>
     <sn:pointer id="449">[bold]Tella[normal]: Prends ça...!
 Pour la douleur d'Anna!![end]</sn:pointer>
     <sn:pointer id="450">[center]Pendant ce temps...[end]</sn:pointer>
-    <sn:pointer id="451">[bold]Golbez[normal]: ...!?[end]</sn:pointer>
+    <sn:pointer id="451">[bold]Golbez[normal]: ...?![end]</sn:pointer>
     <sn:pointer id="452">Cid: Ouvre les yeux! Allez, vieux croûton![new]
 Tella: ...[new]
 Yang: Maître Tella...[new]
@@ -1594,7 +1594,7 @@ Rydia: [italic]snif[/italic]...[end]</sn:pointer>
 Golbez, au plus vite![new]
 [bold]Ancien[normal]: Oh, Tella![new]
 [bold]Tella[normal]: Ça fait longtemps.[end]</sn:pointer>
-    <sn:pointer id="476">Caïn: Tu ne peux pas les semer!?[new]
+    <sn:pointer id="476">Caïn: Tu ne peux pas les semer?![new]
 Cid: Pourtant, on devrait être plus rapides qu'eux! Eux aussi ont dû modifier les Ailes Rouges![end]</sn:pointer>
     <sn:pointer id="477">[bold]Rydia[normal]: Ils vont nous rattraper![new]
 [bold]Cid[normal]: Tiens bon, Enterprise![end]</sn:pointer>

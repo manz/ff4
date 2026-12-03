@@ -94,7 +94,7 @@ Je prierai pour vous, moi aussi.[end]</sn:string>
 <sn:string index="8">Les morts-vivants grouillent sur le
 mont de l'Épreuve!
 Ta lame noire ne sert à rien![end]</sn:string>
-<sn:string index="9">Toi... un paladin!?[end]</sn:string>
+<sn:string index="9">Toi... un paladin?![end]</sn:string>
 <sn:string index="10">Les hommes qui se font du mal entre eux... C'est bien triste.[end]</sn:string>
 <sn:string index="11">Surmontez l'épreuve et rompez avec ce que vous êtes![end]</sn:string>
 <sn:string index="12">N'oubliez pas l'esprit du paladin.[end]</sn:string>
@@ -221,7 +221,7 @@ Bon, retournons au travail![end]</sn:string>
 Vous avez rossé les gardes royaux!
 Vous me plaisez!
 Restez dormir, c'est gratuit![end]</sn:string>
-<sn:string index="12">Hé, elle arrive, cette bière? Mais t'es qui, toi!?[end]</sn:string>
+<sn:string index="12">Hé, elle arrive, cette bière? Mais t'es qui, toi?![end]</sn:string>
 </sn:area>
 
 <sn:area id="12">
@@ -243,7 +243,7 @@ habitants de la ville à ce sujet...[end]</sn:string>
 <sn:string index="2">La portance et ses principes[end]</sn:string>
 <sn:string index="3">Histoire de la construction navale[end]</sn:string>
 <sn:string index="4">Encyclopédie des oiseaux du monde[end]</sn:string>
-<sn:string index="5">Seigneur Cecil!?
+<sn:string index="5">Seigneur Cecil?!
 Vous êtes en vie!
 Papa n'est pas revenu du château depuis
 longtemps.[end]</sn:string>
@@ -330,7 +330,7 @@ Revenez nous voir bientôt![end]</sn:string>
 </sn:area>
 
 <sn:area id="19">
-<sn:string index="0">Qu'est-ce que tu veux, cette fois!?[end]</sn:string>
+<sn:string index="0">Qu'est-ce que tu veux, cette fois?![end]</sn:string>
 <sn:string index="1">Le mont de l'Épreuve?
 Inutile d'y aller![end]</sn:string>
 <sn:string index="2">Ne pardonnez jamais à Baron, qui nous a pris notre cristal et les nôtres![end]</sn:string>
@@ -426,7 +426,7 @@ surpasser...[end]</sn:string>
 depuis ce jour-là.[end]</sn:string>
 <sn:string index="3">Nous allons aussi prier, pour toutes les
 créatures vivantes.[end]</sn:string>
-<sn:string index="4">Tella aussi!? Je lui avais pourtant dit de ne pas se battre par haine... L'imbécile...[end]</sn:string>
+<sn:string index="4">Tella aussi?! Je lui avais pourtant dit de ne pas se battre par haine... L'imbécile...[end]</sn:string>
 <sn:string index="5">Nous continuerons de prier![end]</sn:string>
 <sn:string index="6">Hâtez-vous vers la Lune![end]</sn:string>
 <sn:string index="7">Ancien: Le vaisseau magique est venu de la Lune![new]
@@ -447,7 +447,7 @@ T'es plutôt mignon, toi![end]</sn:string>
 <sn:string index="3">Je suis content d'avoir vécu si longtemps!
 Je préfère cet endroit au paradis![end]</sn:string>
 <sn:string index="4">C'est moi qui vais vous tenir compagnie.
-Non mais c'est quoi ce regard!?[end]</sn:string>
+Non mais c'est quoi ce regard?![end]</sn:string>
 <sn:string index="5">Oh, ma poupée!
 Je crois que je craque pour toi!
 Aaah!
@@ -606,7 +606,7 @@ part...[end]</sn:string>
 Au fait, comment se portent mes aéronefs chéris? Tes hommes les malmènent trop.[new]
 Ben dis donc, t'en tires une tronche![new]
 Cecil: Eh bien en fait, Cid...[new]
-Cid: Quoi!? Aller chasser les Chimères? Personne d'autre que toi ne pourrait commander les Ailes Rouges![new]
+Cid: Quoi?! Aller chasser les Chimères? Personne d'autre que toi ne pourrait commander les Ailes Rouges![new]
 Pffff... qu'est-ce qui lui prend au roi, en ce moment?[new]
 Il veut que je fasse un nouveau modèle d'aéronef, mais moi je veux pas les changer en machines à tuer![new]
 Les gens en ville s'interrogent aussi... Enfin, de toute façon, sois prudent! Ta lame noire viendra à bout de ces Chimères en un coup![new]
@@ -675,7 +675,7 @@ le château.[end]</sn:string>
 <sn:string index="2">Il paraît que vous avez rapporté le cristal de Mysidia![end]</sn:string>
 <sn:string index="3">Les soldats qui travaillaient pour
 Golbez n'étaient pas humains...[end]</sn:string>
-<sn:string index="4">...!?
+<sn:string index="4">...?!
 Je...je ne dors pas![end]</sn:string>
 <sn:string index="5">Sa Majesté, victime d'un monstre... Quelle tristesse...[end]</sn:string>
 <sn:string index="6">[bold]Caïn[normal]: Tu es prêt, Cecil?[new]
@@ -685,8 +685,8 @@ Je...je ne dors pas![end]</sn:string>
 <sn:string index="8">[bold]Cecil[normal]: Qu'est-ce qui ne va pas?[new]
 [bold]Palom[normal]: Ça sent...[new]
 [bold]Porom[normal]: Ça sent le monstre![end]</sn:string>
-<sn:string index="9">[bold]Beigan[normal]: Quoi!?
-Où!?[end]</sn:string>
+<sn:string index="9">[bold]Beigan[normal]: Quoi?!
+Où?![end]</sn:string>
 <sn:string index="10">[bold]Palom[normal]: Trop naïf, mon pote![new]
 [bold]Cecil[normal]: Beigan aussi...![end]</sn:string>
 </sn:area>
@@ -713,7 +713,7 @@ en face.[end]</sn:string>
 <sn:string index="11">Nous prendrons les choses en main en votre absence![end]</sn:string>
 <sn:string index="12">[bold]Caïn[normal]: Qu'est-ce qui ne va pas?
 Tu n'arrives pas à dormir?[end]</sn:string>
-<sn:string index="13">[bold]Cecil[normal]: C'est là!?[new]
+<sn:string index="13">[bold]Cecil[normal]: C'est là?![new]
 [bold]Cid[normal]: Ouaip, juste sous leur nez![end]</sn:string>
 <sn:string index="14">Si vous tenez à la vie, ne vous mettez pas d'idées en tête.[end]</sn:string>
 <sn:string index="15">Je voyais bien que le roi avait changé, mais je n'ai rien dit, par peur pour ma vie...[end]</sn:string>
@@ -733,10 +733,10 @@ H... hein?[end]</sn:string>
 <sn:string index="3">Cecil: Cid![new]
 Cid: Cecil! C'est toi! Tu es vivant! Tu m'as fait une de ces peurs![new]
 Cecil: Désolé...[new]
-Cid: Où est Rosa!? Elle a couru à ta recherche...[new]
+Cid: Où est Rosa?! Elle a couru à ta recherche...[new]
 Cecil: Golbez l'a enlevée...[new]
 Cid: Quoi?! Alors que tu étais là pour la protéger? Mais ce Golbez...[new]
-Non seulement il se sert de mes aéronefs pour ses sales coups, mais il s'en prend à Rosa!?[end]</sn:string>
+Non seulement il se sert de mes aéronefs pour ses sales coups, mais il s'en prend à Rosa?![end]</sn:string>
 <sn:string index="4">[bold]Tella[normal]: Cette fille est en danger.
 Vite, emmène-nous à ton aéronef![end]</sn:string>
 <sn:string index="5">Cid: C'est qui, ce vieux schnock?[new]
@@ -803,7 +803,7 @@ barreaux.[end]</sn:string>
 <sn:string index="1">J'espère que nous n'aurons plus jamais à
 utiliser ces cachots.[end]</sn:string>
 <sn:string index="2">Tu es ce chevalier noir!
-Tu crois t'en tirer comme ça!?[end]</sn:string>
+Tu crois t'en tirer comme ça?![end]</sn:string>
 <sn:string index="3">Peu importe ce qui nous arrive. Mais rendez au moins le cristal à Mysidia![end]</sn:string>
 <sn:string index="4">Vous ne comprenez rien! Le cristal n'est pas un simple joyau![end]</sn:string>
 </sn:area>
@@ -890,7 +890,7 @@ au-dessus...![end]</sn:string>
 <sn:area id="65">
 <sn:string index="0">[bold]Tella[normal]: Là... Oooh! Anna![end]</sn:string>
 <sn:string index="1">[bold]Tella[normal]: Toi! Le barde de l'autre fois! C'est à cause de toi qu'Anna...![new]
-[bold]Barde[normal]: !?[end]</sn:string>
+[bold]Barde[normal]: ?![end]</sn:string>
 <sn:string index="2">[bold]Edward[normal]: La Lumière du désert se forme
 à partir des sécrétions du Fourmilion
 quand il pond ses œufs.[new]
@@ -900,7 +900,7 @@ L'aéroglisseur de Damcyan peut les franchir. Il devrait aussi permettre de rejo
 Avec l'aéroglisseur, on pourrait passer par les hauts-fonds de la côte ouest, mais...[end]</sn:string>
 <sn:string index="4">Il ne reste plus qu'à se réfugier à Fabul...[new]
 Mais le mont Hobs, qui mène à Fabul, est couvert d'une épaisse couche de glace à cause des vents glaciaux.[end]</sn:string>
-<sn:string index="5">Tella: ...Mais qui est donc ce Golbez!?[new]
+<sn:string index="5">Tella: ...Mais qui est donc ce Golbez?![new]
 Edward: Il est venu à Baron il y a peu et a pris le contrôle des Ailes Rouges.[new]
 Tout ce que je sais, c'est qu'il rassemble les cristaux... [italic]snif[/italic][new]
 Tella: Pitoyable! Pleurer ne ramènera pas Anna! Golbez de Baron...! Je vengerai Anna![end]</sn:string>
@@ -1130,7 +1130,7 @@ Soyez très prudents![end]</sn:string>
 <sn:string index="7">Dire qu'un être maléfique est en train
 de réunir les cristaux![end]</sn:string>
 <sn:string index="8">L'Elfe noir vit dans la grotte de l'île au nord-est![end]</sn:string>
-<sn:string index="9">Quelle était cette voix!?[end]</sn:string>
+<sn:string index="9">Quelle était cette voix?![end]</sn:string>
 <sn:string index="10">Le cristal a été volé? Allez vite le récupérer![end]</sn:string>
 <sn:string index="11">Si vous pouvez récupérer le cristal, nous promettons de vous le prêter. Mais d'abord, ramenez-le ici.[end]</sn:string>
 <sn:string index="12">Il semble que vous ayez vos raisons.
@@ -1165,7 +1165,7 @@ quatre cristaux est vraie, il y a encore de
 l'espoir.[end]</sn:string>
 <sn:string index="23">C'est nous, les huit clercs, qui gouvernons Troia.
 Nous avions reçu la bénédiction du cristal de la Terre, mais maintenant...[end]</sn:string>
-<sn:string index="24">Mais que s'est-il donc passé!?[end]</sn:string>
+<sn:string index="24">Mais que s'est-il donc passé?![end]</sn:string>
 <sn:string index="25">Oh non!
 Ce n'est pas seulement Troia.
 Le monde entier est en danger, à
@@ -1195,7 +1195,7 @@ très affaibli.[end]</sn:string>
 Tu dois sauver Rosa![end]</sn:string>
 <sn:string index="3">Un malade se repose ici. Silence, s'il vous plaît![end]</sn:string>
 <sn:string index="4">[bold]Edward[normal]: Bats-toi aussi pour moi... je t'en prie.[end]</sn:string>
-<sn:string index="5">Edward: Maître Tella!? Pourquoi...? Tous ceux qui m'entourent...[end]</sn:string>
+<sn:string index="5">Edward: Maître Tella?! Pourquoi...? Tous ceux qui m'entourent...[end]</sn:string>
 <sn:string index="6">[bold]Edward[normal]: Yang aussi...
 Si...si seulement j'étais plus fort...[end]</sn:string>
 <sn:string index="7">[bold]Edward[normal]: Ah bon, alors Yang va
@@ -1468,7 +1468,7 @@ Rosa: Un dénommé Golbez se sert de Baron pour rassembler les cristaux...[end]<
 <sn:string index="5">[bold]Rosa[normal]: Ces monstres de tout à
 l'heure, c'est sûrement Golbez qui les
 a envoyés...[end]</sn:string>
-<sn:string index="6">[bold]Yang[normal]: Pour nous éliminer et laisser Fabul sans défense!?[new] [bold]Cecil[normal]: Alors ils marchent déjà sur Fabul, qui est à découvert!
+<sn:string index="6">[bold]Yang[normal]: Pour nous éliminer et laisser Fabul sans défense?![new] [bold]Cecil[normal]: Alors ils marchent déjà sur Fabul, qui est à découvert!
 On va vous aider!
 Vite, on doit aller à Fabul![end]</sn:string>
 <sn:string index="7">Yang: Mais je ne peux pas vous entraîner là-dedans...[new]
@@ -1718,7 +1718,7 @@ Vous avez obtenu l'Adamantite![music][0x29][delay][0x28][end]</sn:string>
 [bold]Cecil[normal]: C'est FuSoYa, un Sélénite.[new]
 [bold]Cid[normal]: Un Sélénite?![new]
 [bold]FuSoYa[normal]: Peux-tu le faire?[new]
-[bold]Cid[normal]: Pour qui tu me prends!?
+[bold]Cid[normal]: Pour qui tu me prends?!
 Je suis Cid, le roi des aéronefs!
 Laisse-moi faire![end]</sn:string>
 <sn:string index="1">[bold]FuSoYa[normal]: Maintenant![new]
@@ -1879,11 +1879,11 @@ Allons-y![end]</sn:string>
 <sn:area id="196">
 <sn:string index="0">[bold]Cecil[normal]: Caïn![end]</sn:string>
 <sn:string index="1">[bold]Caïn[normal]: Ainsi tu es vivant, Cecil.[end]</sn:string>
-<sn:string index="2">Cid: Caïn, à quoi tu joues!?[end]</sn:string>
+<sn:string index="2">Cid: Caïn, à quoi tu joues?![end]</sn:string>
 <sn:string index="3">Cecil: Rosa... est saine et sauve, j'espère?[new]
 Caïn: Tu t'inquiètes pour elle, hein?[new]
 Si tu tiens à la vie de Rosa... apporte-moi en échange le cristal de la Terre de Troia.[new]
-Cecil: Quoi!?[end]</sn:string>
+Cecil: Quoi?![end]</sn:string>
 <sn:string index="4">[bold]Tella[normal]: Lâche![new]
 [bold]Caïn[normal]: Quand tu l'auras, je te
 contacterai...
@@ -2224,7 +2224,7 @@ passe son temps à dormir, Lali.[end]</sn:string>
 Lali![end]</sn:string>
 <sn:string index="3">Je vais devenir un forgeron aussi
 talentueux que le maître!![end]</sn:string>
-<sn:string index="4">Tu croyais que ça allait être fini aussi vite!?
+<sn:string index="4">Tu croyais que ça allait être fini aussi vite?!
 Ne sois pas si impatient![end]</sn:string>
 <sn:string index="5">C'est fait!
 L'épée sacrée Excalibur!
@@ -2315,7 +2315,7 @@ Pourriez-vous vous introduire dans la tour de Babil et reprendre les sept
 cristaux?[new]
 [bold]Caïn[normal]: La tour de Babil?[new]
 [bold]Yang[normal]: Vous nous demandez de nous
-infiltrer dans la base ennemie!?[new]
+infiltrer dans la base ennemie?![new]
 [bold]Giotto[normal]: Ne vous inquiétez pas!
 Nos chars vont attirer l'ennemi![new]
 Profitez-en pour reprendre les cristaux!
@@ -2351,7 +2351,7 @@ Si le vieux aux aéronefs était là, il pourrait pas vous bricoler ça?[end]</s
 </sn:area>
 
 <sn:area id="266">
-<sn:string index="0">Gros Chocobo!?
+<sn:string index="0">Gros Chocobo?!
 Malpoli!!
 Ici, on l'appelle l'Oiseau divin![end]</sn:string>
 <sn:string index="1">Ici, y a un être merveilleux qui vient vous garder tout ce que vous voulez![end]</sn:string>
@@ -2523,7 +2523,7 @@ Ni le seigneur Golbez ni Rubicante ne
 sont là!
 C'est moi le patron, maintenant![new]
 [bold]Rydia[normal]: Quel drôle de vieux...[end]</sn:string>
-<sn:string index="2">[bold]Docteur[normal]: Qui est là!!?[end]</sn:string>
+<sn:string index="2">[bold]Docteur[normal]: Qui est là?![end]</sn:string>
 <sn:string index="3">[bold]Caïn[normal]: Rubicante n'est pas là!
 Tu crois pouvoir nous battre, toi?[end]</sn:string>
 <sn:string index="4">Docteur: Kiii! Ne vous moquez pas de moi! Je n'ai pas été admis parmi les quatre Empereurs, mais on m'appelle le cerveau du seigneur Golbez![new]
@@ -2541,7 +2541,7 @@ vraiment capable![end]</sn:string>
 <sn:string index="11">[bold]Cecil[normal]: Zut![new]
 [bold]Docteur[normal]: Toi!
 Cecil!
-Comment es-tu entré ici!?[end]</sn:string>
+Comment es-tu entré ici?![end]</sn:string>
 <sn:string index="12">[bold]Cecil[normal]: On dirait une sorte de
 téléporteur, mais on ne peut pas
 l'utiliser...[end]</sn:string>
@@ -2550,7 +2550,7 @@ l'utiliser...[end]</sn:string>
 <sn:area id="297">
 <sn:string index="0">Directeur -
 [bold]Hironobu Sakaguchi[normal]: On s'y met...?[end]</sn:string>
-<sn:string index="1">Dessin des Cartes - Yasushi Matsumura: Eru, Naito, Naoshi, Hoshiya, Kuwahara, ça faisait longtemps! Qu'est-ce qui vous amène? ...Hein? Je me suis trompé de personne!?[new]
+<sn:string index="1">Dessin des Cartes - Yasushi Matsumura: Eru, Naito, Naoshi, Hoshiya, Kuwahara, ça faisait longtemps! Qu'est-ce qui vous amène? ...Hein? Je me suis trompé de personne?![new]
 Oups...[end]</sn:string>
 <sn:string index="2">Graphismes -
 [bold]Masanori Hoshino[normal]: C'est moi qui ai
@@ -2583,7 +2583,7 @@ Pas vrai, monsieur Sakaguchi?[end]</sn:string>
 [bold]Minoru Akao[normal]: Pfff...
 Alors, qu'est-ce que je vais faire?
 Pour s'éclater, rien ne vaut ce
-truc-là, non!?[end]</sn:string>
+truc-là, non?![end]</sn:string>
 <sn:string index="1">Effets Sonores -
 [bold]Akira Ueda[normal]: Aki, monsieur Yama, Takemotchi,
 Shin, Kazu, et tous les autres,
@@ -2625,14 +2625,14 @@ Nains!»[end]</sn:string>
 <sn:string index="1">Cecil: Vous n'irez pas plus
 loin![end]</sn:string>
 <sn:string index="2">«Vous!» «Comment êtes-vous
-entrés!?» «Attrapez-les!»[end]</sn:string>
+entrés?!» «Attrapez-les!»[end]</sn:string>
 <sn:string index="3">«Merde! Puisque c'est comme ça...!»[end]</sn:string>
 <sn:string index="4">«Maintenant, plus personne ne
 peut arrêter le canon géant!»[end]</sn:string>
 <sn:string index="5">[bold]Cecil[normal]: Zut![new]
 [bold]Caïn[normal]: Qu'ont-ils fait![end]</sn:string>
 <sn:string index="6">[bold]Cecil[normal]: Yang![new]
-[bold]Rosa[normal]: Qu'est-ce que tu fais!?[end]</sn:string>
+[bold]Rosa[normal]: Qu'est-ce que tu fais?![end]</sn:string>
 <sn:string index="7">Yang: Je m'en charge! Sortez vite d'ici, vous tous![new]
 Rydia: Non!![new]
 Cecil: Yang, ça va exploser![new]
@@ -2887,12 +2887,12 @@ violents![end]</sn:string>
 <sn:string index="7">Nous l'avons trouvé évanoui à l'entrée de notre grotte. Mais il ne s'est jamais réveillé... Depuis, nous le soignons sans relâche...[new]
 Notre amour n'y suffit-il pas...?[end]</sn:string>
 <sn:string index="8">Que feriez-vous si Yang
-mourait!?[end]</sn:string>
+mourait?![end]</sn:string>
 <sn:string index="9">[bold]Yang[normal]: Mmh...
 Hmm... est-ce déjà l'heure de
 l'entraînement?
 Laissez-moi dormir encore un peu...[end]</sn:string>
-<sn:string index="10">[bold]Yang[normal]: Eh!?
+<sn:string index="10">[bold]Yang[normal]: Eh?!
 Messire Cecil?[new]
 [bold]Cecil[normal]: Yang![new]
 [bold]Rydia[normal]: Quel soulagement![new]
@@ -3112,7 +3112,7 @@ des surnoms...[end]</sn:string>
 
 <sn:area id="366">
 <sn:string index="0">Vous avez obtenu la Masamune![music][0x29][delay][0x28][end]</sn:string>
-<sn:string index="1">Pensiez-vous vraiment que des gens de la Planète Bleue pourraient manier cette lame maudite... la Masamune!?[end]</sn:string>
+<sn:string index="1">Pensiez-vous vraiment que des gens de la Planète Bleue pourraient manier cette lame maudite... la Masamune?![end]</sn:string>
 </sn:area>
 
 <sn:area id="367">

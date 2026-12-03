@@ -8,7 +8,7 @@
     <sn:pointer id="3">Rydia: C'est horrible...[new]
 Edge: Merde!![end]</sn:pointer>
     <sn:pointer id="4">[bold]Rydia[normal]: On ne peut... on ne peut plus rien faire?[new]
-[bold]Cecil[normal]: Qu'est-ce que c'est!?[end]</sn:pointer>
+[bold]Cecil[normal]: Qu'est-ce que c'est?![end]</sn:pointer>
     <sn:pointer id="5">[bold]Cid[normal]: Tant que je serai là, vous
 n'aurez rien à craindre!
 Moteurs à fond!![end]</sn:pointer>
@@ -31,7 +31,7 @@ On va lui taper droit dans le cœur![end]</sn:pointer>
     <sn:pointer id="12">Palom: Bon, voilà, c'est comme ça.[new]
 Porom: Pardon de vous l'avoir caché. Mais nous n'avions pas le choix.[new]
 Cecil: Non, c'est normal. Après tout ce que j'ai fait...[new]
-Ancien: Mais tu as surmonté ton passé et tu es devenu paladin...![force_new] !? Cette épée?[new]
+Ancien: Mais tu as surmonté ton passé et tu es devenu paladin...![force_new] ?! Cette épée?[new]
 Cecil: Je l'ai reçue au sommet.[new]
 Ancien: Ça alors! Elle porte les mêmes mots que la légende transmise à Mysidia depuis des temps immémoriaux![new]
 Cecil: Une légende?[end]</sn:pointer>
@@ -61,9 +61,9 @@ Edge: Il ne bouge plus![end]</sn:pointer>
     <sn:pointer id="23">[bold]Golbez[normal]: Comment avez-vous osé arrêter
 le géant!![new]
 [bold]FuSoYa[normal]: Toi!![end]</sn:pointer>
-    <sn:pointer id="24">[bold]Golbez[normal]: Qui es-tu, toi!?[new]
+    <sn:pointer id="24">[bold]Golbez[normal]: Qui es-tu, toi?![new]
 [bold]FuSoYa[normal]: Toi!
-Ne sais-tu donc même pas qui tu es!?[new]
+Ne sais-tu donc même pas qui tu es?![new]
 [bold]Golbez[normal]: Non, arrête!![new]
 [bold]FuSoYa[normal]: Ouvre les yeux![end]</sn:pointer>
     <sn:pointer id="25">[bold]Golbez[normal]: ...Pourquoi étais-je donc
@@ -72,7 +72,7 @@ rongé par tant de haine...[new]
 Te souviens-tu du nom de ton père?[new]
 [bold]Golbez[normal]: Mon père...
 KluYa...?[new]
-[bold]Cecil[normal]: Quoi!?[new]
+[bold]Cecil[normal]: Quoi?![new]
 [bold]Rosa[normal]: Alors, Cecil et lui...[new]
 [bold]Edge[normal]: Son frangin?![new]
 [bold]Cecil[normal]: Golbez est mon...[new]
@@ -93,7 +93,7 @@ atteint, moi...[new]
 c'est que mon cœur n'était pas
 exempt de mal...[force_new]
 Zémus...!![end]</sn:pointer>
-    <sn:pointer id="27">[bold]Cecil[normal]: Où vas-tu!?[new]
+    <sn:pointer id="27">[bold]Cecil[normal]: Où vas-tu?![new]
 [bold]Golbez[normal]: Je vais régler tout cela
 moi-même![end]</sn:pointer>
     <sn:pointer id="28">[bold]FuSoYa[normal]: Attends![end]</sn:pointer>
@@ -114,7 +114,7 @@ Il va là-bas pour mourir...[new]
 [bold]Rydia[normal]: Il faut fuir![new]
 [bold]Rosa[normal]: Cecil![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
-    <sn:pointer id="33">[bold]Edge[normal]: Mais qu'est-ce que tu fous!?[new]
+    <sn:pointer id="33">[bold]Edge[normal]: Mais qu'est-ce que tu fous?![new]
 [bold]Rydia[normal]: Mais où est la sortie?![new]
 «Par ici!»[end]</sn:pointer>
     <sn:pointer id="34">[bold]Rosa[normal]: Caïn![new]
@@ -272,7 +272,7 @@ Sa pensée rendit plus mauvais encore
 les êtres malfaisants de votre planète...
 et leur fit rassembler les cristaux.[end]</sn:pointer>
     <sn:pointer id="61">[bold]Cecil[normal]: Alors Golbez aussi était sous son emprise![new]
-[bold]Edge[normal]: Qui est ce type!?[new]
+[bold]Edge[normal]: Qui est ce type?![new]
 [bold]FuSoYa[normal]: Son nom est Zémus...!
 Les cristaux sont notre source d'énergie.[new]
 Il les a sans doute fait rassembler pour
@@ -317,7 +317,7 @@ Nous devons l'arrêter![force_new]
 Pour la Planète Bleue et pour les
 Sélénites!
 Hâtons-nous vers la tour de Babil d'Eblana![new]
-[bold]Edge[normal]: La tour de Babil!?
+[bold]Edge[normal]: La tour de Babil?!
 Mais elle est entourée d'une barrière![end]</sn:pointer>
     <sn:pointer id="64">FuSoYa: Moi, je devrais pouvoir entrer! Le géant de Babil ne doit pas descendre sur la Planète Bleue![new]
 Je viens avec vous! [force_bold]FuSoYa le Sélénite a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
@@ -340,7 +340,7 @@ Tout comme les vôtres, quand vous avez
 affronté le mal de Zémus...[new]
 [bold]Edge[normal]: Hé, avec tant de compliments,
 je finirais presque par rougir![end]</sn:pointer>
-    <sn:pointer id="67">[bold]Rydia[normal]: Mais de quoi tu parles!?
+    <sn:pointer id="67">[bold]Rydia[normal]: Mais de quoi tu parles?!
 C'est presque un miracle que quelqu'un
 comme toi n'ait pas été manipulé par
 Zémus![end]</sn:pointer>
@@ -490,7 +490,7 @@ frère...[new]
 [bold]Rosa[normal]: Et que disait-il...?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="117">Vous avez obtenu le cristal![end]</sn:pointer>
     <sn:pointer id="118">Cecil: J'ai dû rêver. Sans doute...[delay][0x20][close_window][end]</sn:pointer>
-    <sn:pointer id="119">Cid: Qu'est-ce qui... Vous êtes encore là, tous les deux!? [delay][0x18] Qu'est-ce que vous fabriquez, en un si grand jour?![new]
+    <sn:pointer id="119">Cid: Qu'est-ce qui... Vous êtes encore là, tous les deux?! [delay][0x18] Qu'est-ce que vous fabriquez, en un si grand jour?![new]
 Rosa: Pardon, on s'est attardés...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="120">[bold]Cid[normal]: Franchement!
 Vous aurez tout le temps de roucouler
@@ -499,7 +499,7 @@ Maintenant, allez, Rosa![delay][0x20] ...[new]
 Non, non, je veux dire Majesté! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="121">[bold]Rosa[normal]: Non, appelle-moi juste
 Rosa. [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="122">Cid: Vraiment!? Eh bien, Rosa! Pour une mariée, le maquillage, c'est sacré! Les servantes t'attendent! [delay][0x30][new]
+    <sn:pointer id="122">Cid: Vraiment?! Eh bien, Rosa! Pour une mariée, le maquillage, c'est sacré! Les servantes t'attendent! [delay][0x30][new]
 Allez, allez! On se dépêche![new]
 Rosa: J'arrive![delay][0x20][close_window][end]</sn:pointer>
     <sn:pointer id="123">[bold]Golbez[normal]: Cecil...
@@ -537,7 +537,7 @@ le monde à messire Cecil![end]</sn:pointer>
     <sn:pointer id="145">[bold]Ancien[normal]: Lune...!
 Reçois nos prières...!![end]</sn:pointer>
     <sn:pointer id="146">[bold]Palom[normal]: Tiens bon, mon pote![end]</sn:pointer>
-    <sn:pointer id="147">Cecil: Ces deux-là!?[new]
+    <sn:pointer id="147">Cecil: Ces deux-là?![new]
 Ancien: En effet. Ce sont les mages jumeaux, Palom et Porom.[new]
 Encore apprentis, ils te seront pourtant utiles. Ils sont jeunes, mais je me porte garant de leur talent.[new]
 Palom: C'est le grand Palom, le génie de Mysidia, qui t'accompagne, alors sois reconnaissant![new]
@@ -548,7 +548,7 @@ Tout le monde...![end]</sn:pointer>
     <sn:pointer id="150">[bold]Cecil[normal]: Rosa...[music][0x13][end]</sn:pointer>
     <sn:pointer id="151">[bold]Edward[normal]: ...[end]</sn:pointer>
     <sn:pointer id="152">«Cecil...»[new]
-[bold]Cecil[normal]: Majesté!?[end]</sn:pointer>
+[bold]Cecil[normal]: Majesté?![end]</sn:pointer>
     <sn:pointer id="153">[bold]Roi Baron[normal]: Va dans le monde des
 Chimères... et reviens ici...
 Je pourrai alors te prêter ma force...[new]
