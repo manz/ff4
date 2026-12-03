@@ -1368,18 +1368,17 @@ Au boulot![end]</sn:pointer>
 en route![end]</sn:pointer>
     <sn:pointer id="390">[bold]Edward[normal]: C'est ici que le Fourmilion pond ses œufs.[end]</sn:pointer>
     <sn:pointer id="391">Rydia: Aaah![new]
-Edward: Ne t'en fais pas. Le Fourmilion est docile. Il ne s'en prend pas aux humains. Je vais prendre la Lumière du désert.[end]</sn:pointer>
+Edward: Ne t'en fais pas. Le Fourmilion est paisible, il ne fait pas de mal aux humains. Je vais la chercher.[end]</sn:pointer>
     <sn:pointer id="392">[bold]Cecil[normal]: Allons-y, Rydia![end]</sn:pointer>
     <sn:pointer id="393">Vous avez obtenu la Lumière du désert![music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="394">[bold]Edward[normal]: C'est impossible!
+    <sn:pointer id="394">[bold]Edward[normal]: Ce n'est pas possible!
 Pourquoi le Fourmilion...?[new]
-[bold]Cecil[normal]: Il y a de plus en plus de
-monstres, dernièrement.
-Même les bêtes jusqu'ici paisibles
-nous attaquent...[force_new]
-C'est sûrement le présage de quelque
-chose...[new]
-[bold]Rydia[normal]: Vite, pour Rosa![new]
+[bold]Cecil[normal]: Les monstres sont de plus en
+plus nombreux, ces temps-ci.
+Même les bêtes qui étaient paisibles
+se mettent à attaquer...[force_new]
+Ce doit être un présage...[new]
+[bold]Rydia[normal]: Vite, retournons voir Rosa![new]
 [bold]Cecil[normal]: Oui, allons-y.[end]</sn:pointer>
     <sn:pointer id="395">Soldat: Oui, mon capitaine![new]
 Soldat: Il y a de plus en plus de monstres ces derniers temps...[new]
@@ -1393,11 +1392,11 @@ vous ferai aucun mal.
 Partez sur-le-champ.»[new]
 [bold]Caïn[normal]: Montre-toi![new]
 «Vous tenez donc à poursuivre votre route...?»[close_window][end]</sn:pointer>
-    <sn:pointer id="398">Edward: Cecil... Rosa veut être avec toi.[new]
-Cecil: D'accord, Rosa... Nous irons ensemble. Il fait nuit... nous partirons demain matin.[new]
+    <sn:pointer id="398">Edward: Cecil... Rosa veut rester avec toi.[new]
+Cecil: D'accord, Rosa... On ira ensemble. Il fait nuit, on partira demain matin.[new]
 Pour ce soir, repose-toi bien.[new]
 Rosa: Cecil... D'accord. [force_bold]La mage blanche Rosa a rejoint l'équipe![force_normal][end]</sn:pointer>
-    <sn:pointer id="399">Rosa: Ne t'inquiète pas pour moi. Et puis, je suis mage blanche. Je ne serai pas un fardeau![new]
+    <sn:pointer id="399">Rosa: Je vais bien. Et puis, je suis mage blanche. Je ne vous ralentirai pas...![new]
 Cecil: ...[end]</sn:pointer>
     <sn:pointer id="400">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
     <sn:pointer id="401">[bold]Edward[normal]: Ouah![end]</sn:pointer>
@@ -1624,7 +1623,7 @@ Tu es...!![end]</sn:pointer>
     <sn:pointer id="487">[bold]Edward[normal]: Anna![new]
 [bold]Tella[normal]: Anna!
 Anna![delay][0x2b][end]</sn:pointer>
-    <sn:pointer id="488">Tella: Tu tenais donc tant à lui...?[new]
+    <sn:pointer id="488">Tella: Tu l'aimais donc à ce point...[new]
 Anna: Père... pardonne-moi... Edward... je... t'aime...![end]</sn:pointer>
     <sn:pointer id="489">[bold]Edward[normal]: Adieu...
 Anna![end]</sn:pointer>
@@ -1654,10 +1653,10 @@ Cecil: Alors vous êtes le sage Tella![end]</sn:pointer>
     <sn:pointer id="503">[bold]Femme de Yang[normal]: Toi aussi![delay][0xa][end]</sn:pointer>
     <sn:pointer id="504">Vous avez reçu le Collier de Luca![end]</sn:pointer>
     <sn:pointer id="505">[bold]Yang[normal]: Nous arrivons trop tard?![new]
-[bold]Cecil[normal]: Mais qui est en train de
-combattre les Ailes Rouges?[new]
-[bold]Cid[normal]: Bon sang!
-On passe en force!
+[bold]Cecil[normal]: Mais qui se bat
+là-bas...?[new]
+[bold]Cid[normal]: Tant pis!
+On force le passage!
 Accrochez-vous![end]</sn:pointer>
     <sn:pointer id="506">«Mort à ceux qui convoitent cette Lance sacrée!»[end]</sn:pointer>
     <sn:pointer id="507">«Ce Ruban protégé par une force sacrée...
@@ -1675,8 +1674,8 @@ Nains... Hyahyahya![end]</sn:pointer>
 donc en enfer!»[end]</sn:pointer>
     <sn:pointer id="511">Yang: Alors le cristal du vent de Fabul aussi...![new]
 Edward: Oui... Le cristal de Damcyan a déjà été volé.[new]
-Cecil: Et maintenant, c'est Fabul qui est visé.[new]
-Yang: !... Quel malheur! Le gros de nos moines a été anéanti![force_new]
+Cecil: Et maintenant, c'est Fabul qu'ils visent.[new]
+Yang: !... Ce n'est pas vrai...! Le gros de nos moines a été anéanti![force_new]
 Il ne reste au château que des novices![new]
-Si nous sommes attaqués maintenant...[end]</sn:pointer>
+Si on nous attaque maintenant, nous ne tiendrons pas![end]</sn:pointer>
 </sn:script>
