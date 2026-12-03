@@ -88,7 +88,7 @@ Des monstres![end]</sn:pointer>
 Nul ne peut échapper à mes serviteurs![new]
 Sombrez dans les ténèbres avant même
 de m'atteindre![new]
-Mwa ha ha ha ha![end]</sn:pointer>
+Ha ha ha ha ha...[end]</sn:pointer>
     <sn:pointer id="37">[bold]Soldat[normal]: Nous sommes au-dessus de
 Baron![new]
 [bold]Cecil[normal]: Bien. Amorcez l'atterrissage.[end]</sn:pointer>
@@ -172,7 +172,7 @@ Et puis, en chevalier dragon, je sens
 toujours près de moi ce père que j'ai
 perdu enfant...[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Caïn[normal]: Hmph... Ça ne me ressemble
+[bold]Caïn[normal]: Ça ne me ressemble
 pas de parler ainsi.[new]
 Bref, ne te tourmente pas trop.
 Si tu flanches, je n'ai plus de rival.
@@ -280,7 +280,7 @@ Caïn: Si on ne le fait pas, c'est nous qu'on tuera![new]
 Cecil: Mais ce n'est qu'une enfant![new]
 Caïn: ...Tu veux désobéir au roi?[new]
 Cecil: S'il faut massacrer des innocents pour lui obéir... je ne le suivrai plus![end]</sn:pointer>
-    <sn:pointer id="88">[bold]Caïn[normal]: Hmph. Je savais que tu dirais
+    <sn:pointer id="88">[bold]Caïn[normal]: Je savais bien que tu dirais
 ça.
 Pas question que tu quittes Baron sans
 moi.[new]
@@ -370,13 +370,13 @@ Si le cristal de Damcyan a déjà été volé...
 La prochaine cible, c'est...
 Fabul![new]
 On ne peut pas rester là sans
-rien faire... [italic]keuf[/italic], [italic]keuf[/italic][end]</sn:pointer>
+rien faire... [italic]kof[/italic], [italic]kof[/italic][end]</sn:pointer>
     <sn:pointer id="106">Cecil: Rosa, ne force pas. Nous irons à Fabul, nous.[new]
 Edward: Mais le mont Hobs, sur la route de Fabul, est pris dans une glace épaisse...[end]</sn:pointer>
     <sn:pointer id="107">[bold]Rosa[normal]: ...Rydia, tu sais lancer
 [force_bold]Feu[force_normal]?[new]
 [bold]Rydia[normal]: ! ...Non... je peux pas...[end]</sn:pointer>
-    <sn:pointer id="108">Rosa: Une invocatrice comme toi... incapable de lancer [force_bold]Feu[force_normal], le b.a.-ba de la magie noire...? [italic]keuf[/italic][end]</sn:pointer>
+    <sn:pointer id="108">Rosa: Une invocatrice comme toi... incapable de lancer [force_bold]Feu[force_normal], le b.a.-ba de la magie noire...? [italic]kof[/italic][end]</sn:pointer>
     <sn:pointer id="109">[bold]Cecil[normal]: Rosa!
 Tu vois bien, tu dois rester ici![end]</sn:pointer>
     <sn:pointer id="110">[bold]Edward[normal]: Anna...
@@ -699,7 +699,7 @@ Edward: Ça ne fait rien... Je suis le seul... qui puisse sauver... Cecil et les
     <sn:pointer id="222">Le Murmure porte jusqu'ici la harpe d'Edward! Yang: Oh...[new]
 Tella: Cette douce mélodie...[new]
 Cecil: La harpe d'Edward![new]
-Elfe noir: QUOI!? QUEL EST CE BRUIT DÉSAGRÉABLE? ARG... ARK, [italic]HIC[/italic]![end]</sn:pointer>
+Elfe noir: QUOI!? QUEL EST CE BRUIT DÉSAGRÉABLE? ARGH... [italic]GUEUH, GUEUH, GUEUH[/italic]![end]</sn:pointer>
     <sn:pointer id="223">Edward: Maintenant, Cecil! Tant que je joue, il ne peut plus contrôler le magnétisme! Ton épée![new]
 Prends ton épée![end]</sn:pointer>
     <sn:pointer id="224">[bold]Elfe noir[normal]: COMMENT CE BRUIT PEUT-IL
@@ -783,14 +783,14 @@ Retirons-nous, Caïn![end]</sn:pointer>
     <sn:pointer id="240">Caïn: ...[new]
 Golbez: Ce Météore a brisé mon sort! Peu importe, tu ne me servais plus à rien. Vous me le paierez![end]</sn:pointer>
     <sn:pointer id="241">[bold]Cecil[normal]: Tu n'iras nulle part, Golbez![end]</sn:pointer>
-    <sn:pointer id="242">[bold]Golbez[normal]: Guh...
+    <sn:pointer id="242">[bold]Golbez[normal]: Grrr...
 Ne me sous-estime pas![end]</sn:pointer>
-    <sn:pointer id="243">[bold]Cecil[normal]: Ugh...
+    <sn:pointer id="243">[bold]Cecil[normal]: Argh...
 Pourquoi... ne m'achèves-tu pas...[new]
 [bold]Golbez[normal]: Tu es...[new]
 [bold]Cecil[normal]: ?[new]
 [bold]Golbez[normal]: Mais qui es-tu donc...?
-Guh... gugh![new]
+Argh... Grrr![new]
 [bold]Cecil[normal]: ...?[new]
 [bold]Golbez[normal]: Ce... ce combat... n'est pas
 terminé![end]</sn:pointer>
@@ -845,7 +845,7 @@ Caïn: C'est un des quatre Empereurs de Golbez! Barbariccia du Vent![end]</sn:po
 Caïn: Je n'ai pas changé de camp. Dis plutôt que j'ai repris mes esprits, Barbariccia![new]
 Barbariccia: Ne m'appelle pas si familièrement! J'aurais dû vous éliminer, Rosa et toi![new]
 Mais celui qui maniait Météore n'est plus. Maintenant que vous êtes tous réunis, je vais vous enterrer ensemble![new]
-Caïn: Hmph. Tu n'es pas la seule à savoir te battre dans les airs![end]</sn:pointer>
+Caïn: Tu n'es pas la seule à savoir te battre dans les airs![end]</sn:pointer>
     <sn:pointer id="261">Barbariccia: Caïn... misérable! Même si tu me vaincs... il reste le dernier des quatre Empereurs![new]
 Disparaissez avec la tour de Zot![end]</sn:pointer>
     <sn:pointer id="262">Cecil: Ça... ça s'effondre![new]
@@ -1161,7 +1161,7 @@ Depuis la nuit des temps, c'est par le combat que je juge cet esprit... Alors, v
     <sn:pointer id="339">«Caïn... Reviens, Caïn... Rapporte-moi
 le cristal, reviens à moi...»[new]
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
-    <sn:pointer id="340">[bold]Cecil[normal]: Ugh! Le cristal d'Obscurité a été volé![music][0x1f][delay][0x1d][end]</sn:pointer>
+    <sn:pointer id="340">[bold]Cecil[normal]: Ah! On nous a pris le cristal d'Obscurité![music][0x1f][delay][0x1d][end]</sn:pointer>
     <sn:pointer id="341">[bold]Edge[normal]: Misérable![new]
 [bold]Rosa[normal]: Caïn!
 Que fais-tu!?[new]
@@ -1334,7 +1334,7 @@ bouche le passage vers la surface![new]
 [bold]Cid[normal]: C'est pas le moment de
 s'en faire pour les bobos d'un vieux croulant![new]
 [bold]Edge[normal]: Tu peux vraiment le faire?[new]
-[bold]Cid[normal]: Pour Cid, l'ingénieur aéronautique, impossible n'est pas français![end]</sn:pointer>
+[bold]Cid[normal]: Pour Cid, l'ingénieur aéronautique, rien n'est impossible![end]</sn:pointer>
     <sn:pointer id="382">Palom: Ça pue l'arnaque![new]
 Porom: Si vous jouez la comédie, tâchez au moins de mieux jouer![new]
 Cecil: Toi aussi, Golbez t'a...[new]
@@ -1493,7 +1493,7 @@ Cecil: Qu'est-ce que c'est?[new]
 Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
     <sn:pointer id="446">Vous avez obtenu le Murmure.[end]</sn:pointer>
     <sn:pointer id="447">Cecil: Le voilà! Où est Rosa!?[new]
-Caïn: Hmph. Du calme. Suis mon aéronef.[end]</sn:pointer>
+Caïn: Du calme. Suis mon aéronef.[end]</sn:pointer>
     <sn:pointer id="448">[bold]Cecil[normal]: Tiens, le voilà![end]</sn:pointer>
     <sn:pointer id="449">[bold]Tella[normal]: Sens-la...! La douleur d'Anna!![end]</sn:pointer>
     <sn:pointer id="450">[center]Pendant ce temps...[end]</sn:pointer>

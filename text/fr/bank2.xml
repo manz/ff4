@@ -65,7 +65,7 @@ Damcyan, mais la rivière souterraine
 grouille de monstres...
 Tu veux voir ma natation synchronisée?[end]</sn:string>
 <sn:string index="4">La rivière souterraine est au nord-est, mais
-j'ai entendu dire que huit serpents de mer
+il paraît que huit serpents de mer
 y rôdent depuis peu![end]</sn:string>
 <sn:string index="5">Le château qui est au nord, Damcyan,
 gouverne ce désert.
@@ -598,7 +598,7 @@ ordonné de ne pas vous laisser entrer![end]</sn:string>
 Tu as un passe pour entrer?[end]</sn:string>
 <sn:string index="7">Il se fait tard...
 Vous ne devriez pas sortir maintenant.[end]</sn:string>
-<sn:string index="8">J'ai entendu dire qu'il y a des moments où les Chimères sont immunisées contre toutes les attaques.[end]</sn:string>
+<sn:string index="8">Il paraît que les Chimères sont parfois insensibles à toutes les attaques.[end]</sn:string>
 <sn:string index="9">J'ai l'impression de t'avoir déjà vu quelque
 part...[end]</sn:string>
 <sn:string index="10">L'accès à cette tour est interdit.[end]</sn:string>
@@ -673,7 +673,7 @@ le château.[end]</sn:string>
 <sn:area id="42">
 <sn:string index="0">Vous pouvez prendre le trésor de cette salle pour vous aider à vaincre les Chimères. Appuyez sur l'interrupteur du mur pour ouvrir la porte.[end]</sn:string>
 <sn:string index="1">On entend la voix du défunt roi monter des sous-sols...[new] Serait-ce... une malédiction?[end]</sn:string>
-<sn:string index="2">J'ai entendu dire que vous avez rapporté le cristal de Mysidia![end]</sn:string>
+<sn:string index="2">Il paraît que vous avez rapporté le cristal de Mysidia![end]</sn:string>
 <sn:string index="3">Les soldats qui travaillaient pour
 Golbez n'étaient pas humains...[end]</sn:string>
 <sn:string index="4">...!?
@@ -681,7 +681,7 @@ Je...je ne dors pas![end]</sn:string>
 <sn:string index="5">Sa Majesté, victime d'un monstre... Quelle tristesse...[end]</sn:string>
 <sn:string index="6">[bold]Caïn[normal]: Tu es prêt, Cecil?[new]
 [bold]Cecil[normal]: Je compte sur toi, Caïn.[new]
-[bold]Caïn[normal]: Hmph. Laisse-moi faire.[end]</sn:string>
+[bold]Caïn[normal]: Laisse-moi faire.[end]</sn:string>
 <sn:string index="7">«Messire Cecil!»[end]</sn:string>
 <sn:string index="8">[bold]Cecil[normal]: Qu'est-ce qui ne va pas?[new]
 [bold]Palom[normal]: Ça sent...[new]
@@ -1001,7 +1001,7 @@ Je médite![end]</sn:string>
 
 <sn:area id="78">
 <sn:string index="0">Vous revenez de votre entraînement, maître Yang?[end]</sn:string>
-<sn:string index="1">Wow, ça, c'était une attaque de la mort![end]</sn:string>
+<sn:string index="1">Eh bien, quelle attaque![end]</sn:string>
 <sn:string index="2">Dans le château, on ne risque rien, quoi qu'il arrive! Et puis, les moines sont là pour nous défendre![end]</sn:string>
 <sn:string index="3">Je suis contente que la ville de Fabul soit dans le château. Si elle avait été dehors, à l'heure qu'il est...[end]</sn:string>
 <sn:string index="4">Maître Yang!
@@ -1880,7 +1880,7 @@ Allons-y![end]</sn:string>
 <sn:string index="1">[bold]Caïn[normal]: Ainsi tu es vivant, Cecil.[end]</sn:string>
 <sn:string index="2">Cid: Caïn, à quoi tu joues!?[end]</sn:string>
 <sn:string index="3">Cecil: Rosa... est saine et sauve, j'espère?[new]
-Caïn: Hmph. Évidemment, tu t'inquiètes pour elle.[new]
+Caïn: Tu t'inquiètes pour elle, hein?[new]
 Si tu tiens à la vie de Rosa... apporte-moi en échange le cristal de la Terre de Troia.[new]
 Cecil: Quoi!?[end]</sn:string>
 <sn:string index="4">[bold]Tella[normal]: Lâche![new]
@@ -2231,7 +2231,7 @@ Manie-la avec respect![new]
 Vous avez obtenu Excalibur![music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="6">Grâce à toi, j'ai enfin retrouvé le cœur à
 l'ouvrage.[end]</sn:string>
-<sn:string index="7">Wow! Le maître a même forgé une épée pareille, Lali![end]</sn:string>
+<sn:string index="7">Ouah! Le maître a même forgé une épée pareille, Lali![end]</sn:string>
 </sn:area>
 
 <sn:area id="259">
@@ -2523,7 +2523,7 @@ sont là!
 C'est moi le patron, maintenant![new]
 [bold]Rydia[normal]: Quel drôle de vieux...[end]</sn:string>
 <sn:string index="2">[bold]Docteur[normal]: Qui est là!!?[end]</sn:string>
-<sn:string index="3">[bold]Caïn[normal]: Heh. Rubicante n'est pas là!
+<sn:string index="3">[bold]Caïn[normal]: Rubicante n'est pas là!
 Tu crois pouvoir nous battre, toi?[end]</sn:string>
 <sn:string index="4">Docteur: Kiii! Ne vous moquez pas de moi! Je n'ai pas été admis parmi les quatre Empereurs, mais on m'appelle le cerveau du seigneur Golbez![new]
 Je suis Lugeie! Je défendrai cette tour de Babil, mon honneur en dépend![new]
@@ -2573,7 +2573,7 @@ Content de vous rencontrer! ...Vivement que j'aie mon propre bureau...[end]</sn:
 [bold]Ikuya Dobashi[normal]: Pitié, laissez-moi
 partir!
 Je n'ai rien volé!![end]</sn:string>
-<sn:string index="10">Nouveau - Kyoji Koizumi: Heh... Si on se dit dès le début que les vacances n'existent pas, on vit tranquille![new]
+<sn:string index="10">Nouveau - Kyoji Koizumi: Bah... Si on se dit dès le début que les vacances n'existent pas, on vit tranquille![new]
 Pas vrai, M. Sakaguchi?[end]</sn:string>
 </sn:area>
 
@@ -2793,7 +2793,7 @@ baleine est venue de la Lune sur cette
 terre...
 Maintenant, elle dort d'un sommeil
 profond au sein d'un dragon.[end]</sn:string>
-<sn:string index="5">Plus grand encore que le roi des Chimères... Il est dit que le Dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
+<sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le Dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
 Seul celui qui saura retourner sa puissance contre lui pourra le vaincre...[end]</sn:string>
 <sn:string index="6">Il y a deux lunes...
 Mais on dit que dans les temps anciens, il
