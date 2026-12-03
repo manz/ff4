@@ -55,7 +55,7 @@ Elle a pris les flèches... à ma place...[end]</sn:pointer>
 C'est [gils] Gils la nuit.
 Allez-vous rester?[close_window][end]</sn:pointer>
     <sn:pointer id="27">Au plaisir de vous revoir![end]</sn:pointer>
-    <sn:pointer id="28">[bold]Cecil[normal]: Ark![end]</sn:pointer>
+    <sn:pointer id="28">[bold]Cecil[normal]: Mince![end]</sn:pointer>
     <sn:pointer id="29">Nous aussi, nous avons peut-être été
 manipulés...[end]</sn:pointer>
     <sn:pointer id="30">...[end]</sn:pointer>
@@ -132,8 +132,8 @@ Dès à présent, tu es relevé de ton
 commandement![end]</sn:pointer>
     <sn:pointer id="50">[bold]Roi Baron[normal]: Ta nouvelle mission sera
 d'abattre la Chimère!
-Ce monstre fantôme rôderait près de la
-vallée de Mist.[new]
+On dit que ce monstre fantôme rôde
+près de la vallée de Mist.[new]
 Tue-le, puis va remettre cet Anneau
 Bombe au village de Mist.[force_new]
 Tu pars demain matin![end]</sn:pointer>
@@ -185,8 +185,8 @@ reposer.[end]</sn:pointer>
 Ta mission est tombée si vite... j'étais
 morte d'inquiétude.[new]
 [bold]Cecil[normal]: Oh, nous allons bien...
-Des mages qui ne se défendent pas ne
-blessent personne...[end]</sn:pointer>
+Face à des mages sans défense, on ne
+risque pas grand-chose...[end]</sn:pointer>
     <sn:pointer id="58">Rosa: Je passerai dans ta chambre tout à l'heure...[new]
 Cecil: Oui...[end]</sn:pointer>
     <sn:pointer id="59">[bold]Cecil[normal]: Qu'arrive-t-il à Sa Majesté?
@@ -278,7 +278,7 @@ Caïn: ...Pauvre gosse, mais on dirait qu'il faut la tuer aussi.[end]</sn:pointe
     <sn:pointer id="87">Cecil: Caïn![new]
 Caïn: Si on ne le fait pas, c'est nous qu'on tuera![new]
 Cecil: Mais ce n'est qu'une enfant![new]
-Caïn: ...Tu veux désobéir au roi?[new]
+Caïn: ...Tu oserais désobéir au roi?[new]
 Cecil: S'il faut massacrer des innocents pour lui obéir... je ne le suivrai plus![end]</sn:pointer>
     <sn:pointer id="88">[bold]Caïn[normal]: Je savais bien que tu dirais
 ça.
@@ -299,7 +299,7 @@ Et il faut sortir Rosa de là![new]
 [bold]Caïn[normal]: Ce n'est pas pour toi que je
 le fais.[new]
 [bold]Cecil[normal]: ?[end]</sn:pointer>
-    <sn:pointer id="89">[bold]Caïn[normal]: En attendant, ne traînons
+    <sn:pointer id="89">[bold]Caïn[normal]: Bon, ne traînons
 pas ici. Il faut quitter le village.
 Et la petite?[new]
 [bold]Cecil[normal]: On l'emmène, on n'a pas
@@ -315,10 +315,11 @@ force![new]
 Je vous déteste!
 Je vous déteste tous![end]</sn:pointer>
     <sn:pointer id="94">[bold]Cecil[normal]: Ouf, la petite va bien...[new]!![end]</sn:pointer>
-    <sn:pointer id="95">Cecil: Je ne peux pas rester ici... Il faut fuir avec cette enfant... Cecil: Caïn... pourvu que tu sois vivant![end]</sn:pointer>
+    <sn:pointer id="95">Cecil: Je ne peux pas rester ici... Il faut fuir avec cette enfant... Caïn... pourvu que tu sois vivant![end]</sn:pointer>
     <sn:pointer id="96">[bold]Cecil[normal]: Il faut que cette enfant se
 repose...[end]</sn:pointer>
-    <sn:pointer id="97">«Bienvenue! Oh, la petite n'a pas l'air bien! Vite, montez dans la chambre! C'est la maison qui offre!» Cecil: Merci.[end]</sn:pointer>
+    <sn:pointer id="97">«Bienvenue! Oh, la petite n'a pas l'air bien! Vite, montez dans la chambre! C'est la maison qui offre!»[new]
+Cecil: Merci.[end]</sn:pointer>
     <sn:pointer id="98">[bold]Cecil[normal]: Tu es réveillée...[new]
 [bold]Fille[normal]: ...[new]
 [bold]Cecil[normal]: Je ne sais même pas comment
@@ -329,7 +330,7 @@ tu t'appelles.[new]
     <sn:pointer id="99">Général: Te voilà enfin, Cecil![new]
 Fille: ![new]
 Cecil: Attendez! Le roi de Baron a...[new]
-Général: Ordres du roi. Si tu nous livres la survivante de Mist, il pardonnera ta traîtrise.[new]
+Général: Ordres du roi. Si tu nous livres la survivante de Mist, il te pardonnera.[new]
 Il paraît que les gens de Mist sont dangereux![new]
 Cecil: Quoi!?[new]
 Fille: ![new]
