@@ -1272,7 +1272,7 @@ cristal![end]</sn:pointer>
     <sn:pointer id="366">Cid: Pépé!? Petit malappris![new]
 Edge: C'est toi qui es mal élevé, pépé![new]
 Cid: Qui est ce petit insolent?[new]
-Edge: Héhé! Moi, c'est le grand Edge, prince d'Eblana! Enchanté, pépé![new]
+Edge: Hé hé! Moi, c'est le grand Edge, prince d'Eblana! Enchanté, pépé![new]
 Caïn: Il est grossier, mais c'est bien un prince.[new]
 Edge: En plus, je suis beau! Et fort aussi![end]</sn:pointer>
     <sn:pointer id="367">Rydia: Oncle Cid est blessé, alors ne l'énerve pas trop![new]
@@ -1283,7 +1283,8 @@ Cecil: On a battu ses quatre Empereurs. Mais il a tous les cristaux sauf un...[n
 Rosa: Nous voulons aller chercher le dernier cristal, mais l'Enterprise est restée à la surface.[new]
 Caïn: L'aéronef qu'on a piqué à l'ennemi ne peut pas survoler la lave.[new]
 Cid: Hé hé! On dirait que c'est à moi de jouer! Vraiment, vous pouvez rien faire sans moi...[music][0x24][end]</sn:pointer>
-    <sn:pointer id="369">[bold]Cid[normal]: Vieux vous-mêmes!
+    <sn:pointer id="369">[bold]Cid[normal]: Vous êtes pas tout jeunes
+non plus!
 On n'a pas le temps de traîner![new]
 Venez m'aider![end]</sn:pointer>
     <sn:pointer id="370">Cecil: Caïn![new]
@@ -1346,8 +1347,8 @@ Cecil: Toi aussi, Golbez t'a...[new]
 Beigan: Je vous prierais de ne pas parler ainsi... Il m'a fait un don merveilleux.[new]
 Un pouvoir si magnifique![end]</sn:pointer>
     <sn:pointer id="383">Vous avez fait de Léviathan votre allié.
-Mais cela, on peut l'accomplir même sans
-le pouvoir de la Lumière.[new]
+Mais pour cela, nul besoin du pouvoir
+de la Lumière.[new]
 Le jugement final pour savoir si la vraie
 Lumière réside en vous... sera rendu par le
 Dieu des Chimères...
@@ -1355,13 +1356,13 @@ Bahamut![end]</sn:pointer>
     <sn:pointer id="384">[force_bold]Rydia a appris Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="385">Beigan: Vous êtes sain et sauf![new]
 Cecil: Beigan! Ne me dis pas que toi aussi...[new]
-Beigan: Que moi aussi quoi?[new]
+Beigan: Moi aussi, quoi?[new]
 Cecil: Que Golbez te contrôle...[new]
 Beigan: Allons donc. Je commande la garde royale! Rien ne fera plier ma loyauté envers Baron![new]
 Cecil: On m'a dit que Cid avait été capturé?[new]
 Beigan: Nous sommes venus le délivrer avec les gardes restants, mais je suis le seul survivant.[new]
 Cecil: Je vois... Alors joins-toi à nous! Avec toi à nos côtés, je suis rassuré![new]
-Beigan: Oui, Messire![new]
+Beigan: Oui, messire![new]
 [force_bold]Le capitaine des gardes, Beigan, a rejoint l'équipe![force_normal] [music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="386">[bold]Cid[normal]: Bien!
 Au boulot![end]</sn:pointer>
@@ -1439,7 +1440,7 @@ Tu trembles.[new]
     <sn:pointer id="419">Regarde, regarde!
 Ma danse![end]</sn:pointer>
     <sn:pointer id="420">[bold]Cecil[normal]: J'ai sommeil tout à coup...[end]</sn:pointer>
-    <sn:pointer id="421">«Fufufu... Vous manquez encore d'entraînement.»[end]</sn:pointer>
+    <sn:pointer id="421">«Ho ho ho... Vous manquez encore d'entraînement.»[end]</sn:pointer>
     <sn:pointer id="422">Palom: Pas besoin de me le dire, je sais![end]</sn:pointer>
     <sn:pointer id="423">[bold]Porom[normal]: Palom!
 L'Ancien nous a pourtant dit de ne pas
@@ -1613,7 +1614,7 @@ Caïn: Ouvre cette porte, Yang![new]
 Rydia: Yang![new]
 Rosa: S'il te plaît! Ne fais pas de bêtise![new]
 Cecil: Yang![new]
-Yang: Ce fut un beau voyage![new]
+Yang: C'était un beau voyage![new]
 Cecil: Ouvre, Yang![new]
 Yang: Aaaagh![end]</sn:pointer>
     <sn:pointer id="483">Porom: Voyez vous-même![new]
@@ -1651,7 +1652,7 @@ Cecil: Alors tu es...![end]</sn:pointer>
     <sn:pointer id="499">[bold]Golbez[normal]: Cecil...![end]</sn:pointer>
     <sn:pointer id="500">Vieil homme: Hm! Toi! Mais tu manies la lame noire! Je t'en prie, aide-moi![new]
 Cecil: Que se passe-t-il?[new]
-Vieil homme: Ma fille Anna a été dupée par un barde et est partie pour Damcyan! Et quelque chose de sinistre plane sur Damcyan![new]
+Vieil homme: Un barde a trompé ma fille Anna, et elle l'a suivi à Damcyan! Et quelque chose de sinistre plane sur Damcyan![new]
 Cecil: Alors vous êtes le sage Tella![end]</sn:pointer>
     <sn:pointer id="501">[bold]Golbez[normal]: Oui.[end]</sn:pointer>
     <sn:pointer id="502">[bold]Chambellan[normal]: Jeune maître![delay][0x10][end]</sn:pointer>
