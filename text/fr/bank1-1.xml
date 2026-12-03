@@ -223,7 +223,7 @@ Mais je suis un chevalier noir...
 Toi et moi...[end]</sn:pointer>
     <sn:pointer id="71">Cecil: Yang! Tu es sain et sauf![new]
 Yang: Toi...![new]
-Cecil: Tu ne me reconnais pas? C'est moi, Cecil! Je suis devenu un paladin...[new]
+Cecil: Tu ne me reconnais pas, maintenant que je suis paladin? C'est moi, Cecil![new]
 Yang: Cecil! Enfin je te trouve! Chien de traître![new]
 Attaquez![new]
 Soldats: À vos ordres![end]</sn:pointer>
@@ -239,7 +239,7 @@ Edward... je ne sais pas...[new]
 [bold]Cecil[normal]: Je vois...[end]</sn:pointer>
     <sn:pointer id="75">Yang: Où sommes-nous?[new]
 Cecil: À Baron. Si les soldats nous entendent, on aura des ennuis.[new]
-Allons à l'auberge préparer un plan! [force_bold]Le moine Yang a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+Montons dans la chambre préparer un plan! [force_bold]Le moine Yang a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="76">Yang: Et qui est votre compagnon?[new]
 Cecil: Tella, le sage. Edward et lui...[new]
 Tella: Ma fille a aimé cet homme au point d'en mourir...[new]
@@ -988,7 +988,7 @@ Filez au château de Baron![end]</sn:pointer>
 [bold]Rydia[normal]: Pourquoi tout le monde...[new]
 [bold]Caïn[normal]: Ils ont tous hâte de mourir,
 ma parole![end]</sn:pointer>
-    <sn:pointer id="297">M. Cecil! Le patron nous a demandé de fixer ce crochet à l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
+    <sn:pointer id="297">Monsieur Cecil! Le patron nous a demandé de fixer ce crochet à l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
     <sn:pointer id="298">«Maintenant, vous pouvez soulever l'aéroglisseur et le transporter!»[new]
 «Aux commandes de l'Enterprise, placez-vous au-dessus de l'aéroglisseur et appuyez sur le bouton de validation pour l'accrocher ou le décrocher!»[new]
 «Vous pouvez aussi aller à la grotte d'Eblana, où se dresse la tour de Babil! Posez l'aéroglisseur sur les hauts-fonds du continent et changez de véhicule!»[end]</sn:pointer>
@@ -1636,11 +1636,11 @@ on ne peut pas entrer![end]</sn:pointer>
     <sn:pointer id="495">[bold]Cecil[normal]: Yang![music][0x2a][delay][0x30][end]</sn:pointer>
     <sn:pointer id="496">Vous avez trouvé le Grimoire![end]</sn:pointer>
     <sn:pointer id="497">Vous avez trouvé un Livre coquin![delay][0x30][end]</sn:pointer>
-    <sn:pointer id="498">Roi Baron: Baron? Kukakaka... qui est-ce? Ah oui, je me souviens![force_new]
-C'était cet humain stupide qui refusait de me livrer son royaume... Je m'étais fait passer pour lui! Hyahyahya![new]
+    <sn:pointer id="498">Roi Baron: Baron? Krê krê krê... qui est-ce? Ah oui, je me souviens![force_new]
+C'était cet humain stupide qui refusait de me livrer son royaume... Je m'étais fait passer pour lui! Hia hia hia![new]
 Cecil: Monstre! Sa Majesté...![new]
 Roi Baron: Tu veux le revoir? Tu veux revoir ton roi? Je ne serai pas aussi pitoyable que Scarmiglione![force_new]
-Il était si faible que c'est un miracle qu'il ait été l'un des quatre Empereurs! Hé hé hé hé hé![new]
+Il était si faible que c'est un miracle qu'il ait été l'un des quatre Empereurs! Gné hé hé hé hé![new]
 Cecil: Alors tu es...![end]</sn:pointer>
     <sn:pointer id="499">[bold]Golbez[normal]: Cecil...![end]</sn:pointer>
     <sn:pointer id="500">Vieil homme: Hm! Toi! Mais tu manies la lame noire! Je t'en prie, aide-moi![new]
