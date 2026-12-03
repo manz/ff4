@@ -532,13 +532,13 @@ Et le cristal, on n'a qu'à le reprendre![end]</sn:pointer>
 [bold]Cecil[normal]: Pour lutter contre Golbez, il
 nous faut un aéronef...
 Mais seul Baron sait en construire...[new]
-[bold]Yang[normal]: N'y aurait-il pas un moyen
-d'entrer dans Baron?[end]</sn:pointer>
+[bold]Yang[normal]: N'y a-t-il pas un moyen
+de s'introduire dans Baron?[end]</sn:pointer>
     <sn:pointer id="158">Cecil: Baron mise tout sur les Ailes Rouges, sa marine est donc assez faible.[new]
 Pour entrer, il faut passer par la mer![new]
 Rydia: On aura besoin d'un bateau, alors![new]
 Yang: Demandons-en un au roi dès demain matin. Vous nous avez beaucoup aidés, il ne vous refusera rien.[new]
-Cecil: Merci.[end]</sn:pointer>
+Cecil: Je compte sur toi...[end]</sn:pointer>
     <sn:pointer id="159">Yang: Qui était ce chevalier dragon?[new]
 Cecil: Il s'appelle Caïn et c'est... c'était... mon meilleur ami. Nous nous étions juré de quitter Baron ensemble.[new]
 Yang: Je vois...[new]
@@ -547,9 +547,9 @@ Cecil: ...[end]</sn:pointer>
     <sn:pointer id="160">[bold]Femme de Yang[normal]: Chéri!
 Fais attention, et cogne fort![new]
 [bold]Yang[normal]: Oui![new]
-[bold]Femme de Yang[normal]: Vous aussi, M. Cecil, tenez bon, vous tous![new]
+[bold]Femme de Yang[normal]: Et vous autres aussi, monsieur Cecil, tenez bon![new]
 [bold]Cecil[normal]: Oui, madame![end]</sn:pointer>
-    <sn:pointer id="161">Capitaine: Alors c'est vous, Cecil! On m'a raconté vos exploits! Installez-vous et détendez-vous.[new]
+    <sn:pointer id="161">Capitaine: Alors c'est vous, Cecil! On m'a raconté vos exploits! Mettez-vous à l'aise.[new]
 On sera à Baron en un rien de temps! Larguez les amarres![end]</sn:pointer>
     <sn:pointer id="162">[bold]Capitaine[normal]: Allez, les gars, levez l'ancre![new]
 [bold]Équipage[normal]: Hourra![end]</sn:pointer>
@@ -557,12 +557,12 @@ On sera à Baron en un rien de temps! Larguez les amarres![end]</sn:pointer>
 fois arrivés à Baron?[end]</sn:pointer>
     <sn:pointer id="164">Cecil: Qu'est-ce que c'est?[end]</sn:pointer>
     <sn:pointer id="165">[bold]Marin[normal]: C'est pas possible![end]</sn:pointer>
-    <sn:pointer id="166">Capitaine: Bande de lâches! Arrêtez de paniquer! À vos postes![end]</sn:pointer>
-    <sn:pointer id="167">[bold]Rydia[normal]: Kyaaah![end]</sn:pointer>
+    <sn:pointer id="166">Capitaine: Du calme, bande d'empotés! Faut qu'on s'en sorte![end]</sn:pointer>
+    <sn:pointer id="167">[bold]Rydia[normal]: Aaaah![end]</sn:pointer>
     <sn:pointer id="168">[bold]Yang[normal]: Rydia![end]</sn:pointer>
     <sn:pointer id="169">[bold]Cecil[normal]: Rydia!
 Yang![end]</sn:pointer>
-    <sn:pointer id="170">Cecil: ... Oh...[end]</sn:pointer>
+    <sn:pointer id="170">Cecil: ... Mmh...[end]</sn:pointer>
     <sn:pointer id="171">[bold]Cecil[normal]: Où suis-je?[end]</sn:pointer>
     <sn:pointer id="172">[bold]Cecil[normal]: Rydia![end]</sn:pointer>
     <sn:pointer id="173">[bold]Cecil[normal]: Edward![end]</sn:pointer>
