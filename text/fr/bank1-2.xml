@@ -408,8 +408,7 @@ t'arrive à la cheville... [delay][0x18][close_window][end]</sn:pointer>
 tout de même.[new]
 [bold]Asura[normal]: Oui... je n'aurais jamais cru
 qu'elle reviendrait parmi nous... [delay][0x18][new]
-«Rydiaaa!»[new]
-[delay][0x10][close_window][end]</sn:pointer>
+«Rydiaaa!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="91">Rydia: Pas vrai... Cecil?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="92">[bold]Enfant Chimère[normal]: Hé, Rydia.
 Pourquoi est-ce que j'ai des crocs?
@@ -424,8 +423,7 @@ beauté! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="96">«Prince!»[delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="97">«Chante-nous encore la chanson du paladin!»[new]
 [delay][0xc] Edward: D'accord. Mais seulement quand vous aurez fini le travail d'aujourd'hui. Vous voulez que le château soit vite reconstruit, non? [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="98">«D'accord! C'est promis, hein, prince!»[new]
-[delay][0x8][close_window][end]</sn:pointer>
+    <sn:pointer id="98">«D'accord! C'est promis, hein, prince!»[delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="99">[bold]Edward[normal]: Veille sur moi de là-haut.[new]
 Moi, j'ai encore le peuple de Damcyan...!
 [delay][0x18] Entends-toi bien avec maître Tella...[delay][0x18][close_window][end]</sn:pointer>
@@ -442,8 +440,7 @@ Yang saura bâtir un nouveau Fabul! [delay][0xd][close_window][end]</sn:pointer>
     <sn:pointer id="103">«Lali-ho!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="104">[bold]Giotto[normal]: Écoutez-moi!
 Réparez ce château au plus vite! [delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="105">«Majesté! Pas assez de matériaux, Lali!»[new]
-[delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="105">«Majesté! Pas assez de matériaux, Lali!»[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="106">[bold]Giotto[normal]: Les chars!
 Démantelez les chars!
 Il n'y aura plus jamais de guerre! [delay][0x18][close_window][end]</sn:pointer>
@@ -453,8 +450,7 @@ Que deviennent monsieur Cecil et les autres? [delay][0x18][close_window][end]</s
 Luca: Oh![delay][0x18][new]
 Giotto: Ils nous invitent à leur couronnement![new]
 Luca: Super![delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="109">«Majesté! Vous tirez au flanc, Lali!»[new]
-[delay][0x10][close_window][end]</sn:pointer>
+    <sn:pointer id="109">«Majesté! Vous tirez au flanc, Lali!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="110">Giotto: Bon sang! Démolissez-moi ces chars! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="111">[bold]Caïn[normal]: Cecil...
 Rosa...[delay][0x18][new]
@@ -466,11 +462,9 @@ plus fort que mon père...[delay][0x18][new]
 il me semble que je pourrai revenir à
 Baron...
 D'ici là...[delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="112">«Ah!»[new]
-[delay][0xa][close_window][end]</sn:pointer>
+    <sn:pointer id="112">«Ah!»[delay][0xa][close_window][end]</sn:pointer>
     <sn:pointer id="113">[bold]Corio[normal]: Qu'y a-t-il? [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="114">«Oh non! La Lune...!»[new]
-[delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="114">«Oh non! La Lune...!»[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="115">[bold]Cecil[normal]: ...![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="116">[bold]Rosa[normal]: Qu'est-ce qui ne va pas,
 Cecil? [delay][0x10][new]
