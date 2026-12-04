@@ -284,6 +284,10 @@ _nxt8:
     jmp.w _code08
 
 _nxt_fb:
+    cmp #0xFB
+    bne _nxt_fb_wait
+    jmp.w _timed_page_turn
+_nxt_fb_wait:
     cmp #0xFC
     bne _nxt_fc
     jmp.w _suit3
@@ -481,6 +485,29 @@ _page_turn:
     stz.b dialog_vwf.tile_pos
     jsr.w _clr
     jsr.w _waitpad
+    jsr.w _wdisplay
+    jmp.w main
+
+_timed_page_turn:
+"""
+Code $FB, `[timed_new]`: a new page that waits for no button. `_waitpad` in the prologue's no-wait mode, for this
+turn only: a reading time instead of the action button, then the page cleared and uploaded as any page turn does.
+The ending's vignettes need it: in vanilla each fits a single window and closes on its own.
+"""
+    lda.b no_wait_for_action
+    pha
+    lda.b #0x01
+    sta.b no_wait_for_action
+
+    lda.b #0x08
+    sta.b dialog_vwf.bits_left
+
+    stz.b dialog_vwf.current_char
+    stz.b dialog_vwf.tile_pos
+    jsr.w _clr
+    jsr.w _waitpad
+    pla
+    sta.b no_wait_for_action
     jsr.w _wdisplay
 
 end:
