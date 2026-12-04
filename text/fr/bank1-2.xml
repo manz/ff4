@@ -33,7 +33,7 @@ Porom: Pardon de vous l'avoir caché. Mais nous n'avions pas le choix.[new]
 Cecil: Non, c'est normal. Après tout ce que j'ai fait...[new]
 Ancien: Mais tu as surmonté ton passé et tu es devenu paladin...![force_new] ?! Cette épée?[new]
 Cecil: Je l'ai reçue au sommet.[new]
-Ancien: Ça alors! Elle porte les mêmes mots que la légende transmise à Mysidia depuis des temps immémoriaux![new]
+Ancien: Ça alors! On y lit les mots mêmes de la légende transmise à Mysidia depuis des temps immémoriaux![new]
 Cecil: Une légende?[end]</sn:pointer>
     <sn:pointer id="13">[bold]Edge[normal]: Du moment que tu ne te fais
 plus manipuler...[end]</sn:pointer>
@@ -150,9 +150,7 @@ Edge![end]</sn:pointer>
 Tant que tu ne m'emmènes pas,
 je ne bouge pas d'un pouce.[new]
 [bold]Cecil[normal]: Qu'est-ce que...[new]
-[bold]Rosa[normal]: Tant que je suis auprès de toi,
-quoi qu'il arrive...[music][0x13] ... non, avec toi, j'affronterais
-n'importe quel danger![new]
+[bold]Rosa[normal]: Si je peux rester auprès de toi, peu importe ce qui m'arrive...[music][0x13] Non... avec toi, j'affronterais n'importe quel danger![new]
 [bold]Cecil[normal]: Rosa...[new]
 [bold]Caïn[normal]: ...Tu n'as pas le choix, Cecil.[new]
 [bold]Edge[normal]: Veinard, va![new]
@@ -288,8 +286,7 @@ Tous... dorment en rêvant de ce jour...[new]
 [bold]Cecil[normal]: Et le vaisseau magique qui nous
 a amenés ici?[new]
 [bold]FuSoYa[normal]: ...Il y a très longtemps, mon
-frère cadet, KluYa, le construisit et partit
-sur la Planète Bleue.[force_new]
+frère cadet, KluYa, le construisit et descendit sur la Planète Bleue.[force_new]
 KluYa rêvait de votre monde, qu'il ne connaissait pas...[force_new]
 C'est alors qu'il vous apporta la Route du
 Démon et la technologie des aéronefs...[new]
@@ -399,7 +396,7 @@ En punition, tu vas recopier des
 formules! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="84">[bold]Palom[normal]: Oh nooon! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="85">[bold]Porom[normal]: Tu l'as bien cherché![delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="86">Chambellan: ...Et puis, jeune maître, vous n'avez guère conscience de vos devoirs d'héritier du trône... [delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="86">Chambellan: ...Et puis, jeune maître, vous n'avez guère conscience de vos devoirs d'héritier du trône! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="87">[bold]Edge[normal]: Je sais, je sais! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="88">[bold]Chambellan[normal]: Si vous le saviez, vous ne
 passeriez pas vos journées à courir
@@ -451,7 +448,7 @@ Réparez ce château au plus vite! [delay][0x18][close_window][end]</sn:pointer>
 [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="106">[bold]Giotto[normal]: Les chars!
 Démantelez les chars!
-Il n'y aura plus jamais de guerres! [delay][0x18][close_window][end]</sn:pointer>
+Il n'y aura plus jamais de guerre! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="107">[bold]Luca[normal]: Père!
 Que deviennent monsieur Cecil et les autres? [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="108">Giotto: Justement, j'ai une bonne nouvelle! [delay][0x18] Messire Cecil et dame Rosa vont devenir roi et reine de Baron![new]
@@ -525,7 +522,7 @@ messire Cecil![end]</sn:pointer>
     <sn:pointer id="138">[bold]Yang[normal]: Messire Cecil...![end]</sn:pointer>
     <sn:pointer id="139">[bold]Edward[normal]: C'est l'heure... du vrai courage...![end]</sn:pointer>
     <sn:pointer id="140">[bold]Cid[normal]: On t'attend tous!![end]</sn:pointer>
-    <sn:pointer id="141">[bold]Giotto[normal]: Pour cette terre, aussi![end]</sn:pointer>
+    <sn:pointer id="141">[bold]Giotto[normal]: Pour cette terre aussi![end]</sn:pointer>
     <sn:pointer id="142">[bold]Luca[normal]: Relevez-vous![end]</sn:pointer>
     <sn:pointer id="143">«Nous aussi, nous prions pour vous!»[end]</sn:pointer>
     <sn:pointer id="144">«Revenez sains et saufs!»[end]</sn:pointer>
@@ -567,7 +564,7 @@ combattrai à tes côtés![new]
     <sn:pointer id="157">[bold]Cecil[normal]: Caïn?[end]</sn:pointer>
     <sn:pointer id="158">[bold]Cecil[normal]: Caïn![end]</sn:pointer>
     <sn:pointer id="159">[bold]Cecil[normal]: Mais cette lumière...
-Elle m'a bien appelé... ...mon fils...[end]</sn:pointer>
+Elle m'a bien appelé... «mon fils»...[end]</sn:pointer>
     <sn:pointer id="160">Tella: Moi, je vais me venger![end]</sn:pointer>
     <sn:pointer id="161">[bold]Cecil[normal]: Tu vas voir...
 Golbez...![end]</sn:pointer>

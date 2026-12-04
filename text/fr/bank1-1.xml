@@ -29,8 +29,8 @@ pour cacher son identité...[new]
 Pardonne-moi, père... de m'être enfuie
 ainsi...
 J'aime Edward...
-Mais je voulais tant que tu me
-pardonnes...[new]
+Mais toi que j'aime tant... je voulais
+que tu me pardonnes...[new]
 Alors que nous retournions à Kaïpo...[new]
 [bold]Edward[normal]: Les Ailes Rouges de Baron,
 menées par un certain Golbez...[new]
@@ -138,7 +138,7 @@ Tue-le, puis va remettre cet Anneau
 Bombe au village de Mist.[force_new]
 Tu pars demain matin![end]</sn:pointer>
     <sn:pointer id="51">[bold]Caïn[normal]: Je vous en prie, attendez![end]</sn:pointer>
-    <sn:pointer id="52">[bold]Caïn[normal]: Cecil ne voulait pas...[end]</sn:pointer>
+    <sn:pointer id="52">[bold]Caïn[normal]: Cecil n'est pas homme à...[end]</sn:pointer>
     <sn:pointer id="53">[bold]Roi Baron[normal]: Caïn, si tu t'inquiètes
 tant pour Cecil, pars donc avec lui![new]
 [bold]Cecil[normal]: Mais, Majesté![new]
@@ -259,7 +259,7 @@ Vous avez obtenu la Clé de Baron![music][0x29][delay][0x28][end]</sn:pointer>
 [bold]Cecil[normal]: Voilà donc pourquoi on nous
 a envoyés ici...![new]
 [bold]Caïn[normal]: Pour brûler le village?![end]</sn:pointer>
-    <sn:pointer id="81">Cecil: Pourquoi?! Roi Baron!![force_new]
+    <sn:pointer id="81">Cecil: Pourquoi?! Roi de Baron!![force_new]
 «[italic]Ouiiin... Ouiiin...[/italic]»[end]</sn:pointer>
     <sn:pointer id="82">[bold]Cecil[normal]: Qui est-ce?[end]</sn:pointer>
     <sn:pointer id="83">[bold]Fille[normal]: Le dragon de maman est mort...
@@ -425,7 +425,7 @@ une salle secrète, derrière ce trône!
 Moi vivant, personne n'y touchera![end]</sn:pointer>
     <sn:pointer id="119">[bold]Yang[normal]: ![end]</sn:pointer>
     <sn:pointer id="120">[bold]Cecil[normal]: Qu'est-ce qu'il y a, Yang?[new]
-[bold]Yang[normal]: Quelqu'un écoute![new]
+[bold]Yang[normal]: Quelqu'un nous écoute![new]
 [bold]Giotto[normal]: Qui va là?![end]</sn:pointer>
     <sn:pointer id="121">[bold]Giotto[normal]: Ouvrez la porte![new]
 [bold]Nain[normal]: Lali![end]</sn:pointer>
@@ -633,7 +633,7 @@ C'est lui qui tire les ficelles à Baron![end]</sn:pointer>
 enterrer...»[new]
 [bold]Cecil[normal]: Qui est là?![end]</sn:pointer>
     <sn:pointer id="197">«Je suis votre guide vers la mort...»[new]
-«Je suis l'un des quatre Empereurs du seigneur Golbez... Scarmiglione de la Terre... Mes chers morts-vivants... l'heure du repas a sonné!»[end]</sn:pointer>
+«L'un des quatre Empereurs du seigneur Golbez... Scarmiglione de la Terre... Mes chers morts-vivants... l'heure du repas a sonné!»[end]</sn:pointer>
     <sn:pointer id="198">«[italic]Fshhh[/italic]... Merci... de m'avoir tué...
 Goûtez la puissance de Scarmiglione de
 la Terre... plus terrible encore dans la
@@ -652,7 +652,7 @@ Porom: Monsieur Cecil![end]</sn:pointer>
 C'est un combat contre moi-même! Pour racheter mes fautes passées, je vais le vaincre... lui, le chevalier noir![end]</sn:pointer>
     <sn:pointer id="204">«Tu as réussi... Je vais faire de mon esprit une lumière et te la confier. Reçois-la... ma... dernière lumière! Mon fils... arrête Golbez!»[new]
 Cecil: A... attendez![end]</sn:pointer>
-    <sn:pointer id="205">Cecil est devenu un paladin![delay][0x50][end]</sn:pointer>
+    <sn:pointer id="205">Cecil est devenu paladin![delay][0x50][end]</sn:pointer>
     <sn:pointer id="206">Porom: Vous allez bien?[new]
 Palom: T'es vraiment...[new]
 Porom: [italic]Shh[/italic]![new]
@@ -715,7 +715,7 @@ C'est grâce à toi![new]
 mis dans cet état?[end]</sn:pointer>
     <sn:pointer id="227">[bold]Edward[normal]: Quand je courais le monde comme barde, j'ai entendu
 parler d'une mélodie qui chasse les
-fées maléfiques.[new]
+elfes maléfiques.[new]
 Alors j'ai pensé que peut-être...[new]
 [bold]Yang[normal]: Grâce à vous, nous voilà sauvés.[new]
 [bold]Edward[normal]: Oh... je n'ai rien fait de spécial...
@@ -849,7 +849,7 @@ Disparaissez avec la tour de Zot![end]</sn:pointer>
     <sn:pointer id="262">Cecil: Ça... ça s'effondre![new]
 Caïn: Bon sang![new]
 Cid: Haaa![end]</sn:pointer>
-    <sn:pointer id="263">[bold]Cecil[normal]: C'est...[end]</sn:pointer>
+    <sn:pointer id="263">[bold]Cecil[normal]: Où suis-je...?[end]</sn:pointer>
     <sn:pointer id="264">[bold]Rosa[normal]: C'est ta chambre, à Baron.[new]
 [bold]Cid[normal]: Le faux roi est mort,
 on peut souffler![new]
@@ -1124,7 +1124,7 @@ Caïn: Après avoir joué les héros...[new]
 Cid: Ha ha ha...![new]
 Edge: C'est qui, ce pépé?[end]</sn:pointer>
     <sn:pointer id="327">[bold]Nain[normal]: Le vieux, faut rester couché![new]
-[bold]Nain[normal]: Attendez d'être guéri![end]</sn:pointer>
+[bold]Nain[normal]: Faut attendre d'être guéri![end]</sn:pointer>
     <sn:pointer id="328">[bold]Rosa[normal]: On dirait qu'il va bien.[new]
 [bold]Cecil[normal]: Oui![end]</sn:pointer>
     <sn:pointer id="329">Palom: Hé! Ça faisait longtemps, mec![new]
@@ -1324,10 +1324,10 @@ Edge: Et avec tous les cristaux réunis, impossible d'approcher la tour de Babil
 lumière sur le mont de l'Épreuve, ni ce
 que signifie la légende.[new]
 Mais depuis des générations, on nous dit,
-à nous Mysidiens, de prier pour que s'accomplisse
+à nous, les Mysidiens, de prier pour que s'accomplisse
 cette légende.[force_new]
-Et de croire en celui qui porte la Lumière
-Sacrée...[new]
+Et de croire en celui qui porte la lumière
+sacrée...[new]
 C'est peut-être bien toi![end]</sn:pointer>
     <sn:pointer id="381">[bold]Cid[normal]: Je vais monter une foreuse sur
 la proue du Faucon et percer la roche qui
@@ -1643,7 +1643,7 @@ C'était cet humain stupide qui refusait de me livrer son royaume... Je m'étais
 Cecil: Monstre! Sa Majesté...![new]
 Roi Baron: Tu veux le revoir? Tu veux revoir ton roi? Je ne serai pas aussi pitoyable que Scarmiglione![force_new]
 Il était si faible que c'est un miracle qu'il ait été l'un des quatre Empereurs! Gné hé hé hé hé![new]
-Cecil: Alors tu es...![end]</sn:pointer>
+Cecil: Alors toi aussi, tu es...![end]</sn:pointer>
     <sn:pointer id="499">[bold]Golbez[normal]: Cecil...![end]</sn:pointer>
     <sn:pointer id="500">Vieil homme: Hm! Toi! Mais tu manies la lame noire! Je t'en prie, aide-moi![new]
 Cecil: Que se passe-t-il?[new]
