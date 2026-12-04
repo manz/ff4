@@ -119,7 +119,7 @@ Tu peux disposer, Cecil![end]</sn:pointer>
     <sn:pointer id="47">[bold]Cecil[normal]: Majesté![end]</sn:pointer>
     <sn:pointer id="48">[bold]Roi Baron[normal]: H... hein?![new]
 [bold]Beigan[normal]: Qu... quoi?[end]</sn:pointer>
-    <sn:pointer id="49">[bold]Cecil[normal]: Majesté, où voulez-vous en venir?
+    <sn:pointer id="49">[bold]Cecil[normal]: Majesté, à quoi pensez-vous donc?
 Tous commencent à douter de vous![new]
 [bold]Roi Baron[normal]: À commencer par toi?[new]
 [bold]Cecil[normal]: !
@@ -141,7 +141,7 @@ Tu pars demain matin![end]</sn:pointer>
     <sn:pointer id="52">[bold]Caïn[normal]: Cecil ne voulait pas...[end]</sn:pointer>
     <sn:pointer id="53">[bold]Roi Baron[normal]: Caïn, si tu t'inquiètes
 tant pour Cecil, pars donc avec lui![new]
-[bold]Cecil[normal]: Mais Majesté![new]
+[bold]Cecil[normal]: Mais, Majesté![new]
 [bold]Roi Baron[normal]: Assez!
 Prenez cet anneau et retirez-vous![end]</sn:pointer>
     <sn:pointer id="54">[bold]Cecil[normal]: Désolé de t'avoir embarqué
@@ -177,7 +177,7 @@ pas de parler ainsi.[new]
 Bref, ne te tourmente pas trop.
 Si tu flanches, je n'ai plus de rival.
 C'est moi qui abattrai la Chimère![new]
-[bold]Cecil[normal]: Je ne perdrai pas non plus![new]
+[bold]Cecil[normal]: Je ne me laisserai pas battre![new]
 [bold]Caïn[normal]: On part tôt demain, va te
 reposer.[end]</sn:pointer>
     <sn:pointer id="56">[bold]Rosa[normal]: Cecil![end]</sn:pointer>
@@ -226,7 +226,7 @@ Yang: Toi...![new]
 Cecil: Tu ne me reconnais pas, maintenant que je suis paladin? C'est moi, Cecil![new]
 Yang: Cecil! Enfin je te trouve! Chien de traître![new]
 Attaquez![new]
-Soldats: À vos ordres![end]</sn:pointer>
+Gardes: À vos ordres![end]</sn:pointer>
     <sn:pointer id="72">[bold]Cecil[normal]: Yang!
 Tu ne me reconnais pas?![new]
 [bold]Yang[normal]: Je te reconnais très bien, fugitif![end]</sn:pointer>
@@ -254,7 +254,7 @@ Yang, ils t'ont fait commander la
 garde... c'est pour ça que tu l'as![new]
 Avec ça, on a une chance!
 Vous avez obtenu la Clé de Baron![music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="79">L'anneau scintille...?![end]</sn:pointer>
+    <sn:pointer id="79">[bold]Cecil[normal]: L'anneau scintille...?![end]</sn:pointer>
     <sn:pointer id="80">[bold]Caïn[normal]: Quoi?![new]
 [bold]Cecil[normal]: Voilà donc pourquoi on nous
 a envoyés ici...![new]
@@ -263,7 +263,7 @@ a envoyés ici...![new]
 «[italic]Ouiiin... Ouiiin...[/italic]»[end]</sn:pointer>
     <sn:pointer id="82">[bold]Cecil[normal]: Qui est-ce?[end]</sn:pointer>
     <sn:pointer id="83">[bold]Fille[normal]: Le dragon de maman est mort...
-donc maman aussi... [italic]snif, snif[/italic]...[end]</sn:pointer>
+alors maman aussi... [italic]snif, snif[/italic]...[end]</sn:pointer>
     <sn:pointer id="84">Cecil: ![new]
 Caïn: J'en ai entendu parler... Des gens capables d'appeler des monstres...[new]
 Des invocateurs![new]
@@ -353,7 +353,7 @@ Rydia.[new]
     <sn:pointer id="102">La Lumière du désert éclaire Rosa![end]</sn:pointer>
     <sn:pointer id="103">[bold]Rosa[normal]: Mmh...[end]</sn:pointer>
     <sn:pointer id="104">Rosa: Cecil! Tu es vivant! Dieu merci...[new]
-Cecil: Tu es inconsciente...[music][0x13][new]
+Cecil: Quelle imprudence...[music][0x13][new]
 Rosa: On m'a dit que tu étais mort dans le séisme de Mist... Mais je n'arrivais pas à y croire...[new]
 Cecil: Pardon... Mais dis-moi, qui est ce Golbez?[new]
 Rosa: Le roi l'a fait venir pour prendre ta place à la tête des Ailes Rouges.[new]
@@ -391,7 +391,7 @@ Ne me laisse pas![end]</sn:pointer>
     <sn:pointer id="112">Anna: Edward, courage! Ne laisse pas Golbez s'emparer des cristaux...[new]
 Tu m'as aimée... Maintenant, cet amour, donne-le à tous...[end]</sn:pointer>
     <sn:pointer id="113">[bold]Edward[normal]: Anna, je me battrai!
-Mais du courage... comment...?
+Mais du courage... comment en trouver...?
 Anna, que dois-je faire...?[end]</sn:pointer>
     <sn:pointer id="114">Tella: Elle dort déjà. Elle devait être épuisée... Cette petite, c'est bien...[new]
 Cecil: Une invocatrice de Mist.[new]
@@ -446,7 +446,7 @@ Roi Fabul: Prince Edward![new]
 Edward: Damcyan aussi a été attaqué, et on nous a pris notre cristal! J'ai perdu... mon père... ma mère... et celle que j'aimais...![new]
 Allez-vous laisser Fabul subir le même sort que Damcyan?![end]</sn:pointer>
     <sn:pointer id="126">[bold]Yang[normal]: Allons-y, messire Cecil![end]</sn:pointer>
-    <sn:pointer id="127">Yang: Ce sont de fines lames! Ils tiendront la première ligne avec moi![new]
+    <sn:pointer id="127">Yang: Ce sont des combattants hors pair! Ils tiendront la première ligne avec moi![new]
 Roi Fabul: Puisque tu en dis tant de bien, je m'en remets à vous![new]
 Quant à vous, mesdemoiselles, vous soignerez les blessés.[new]
 Rosa: Entendu.[new]
@@ -577,7 +577,8 @@ Yang![end]</sn:pointer>
 Golbez: Ce Cecil est dangereux. Mieux vaut s'en occuper tout de suite.[new]
 Par chance, c'est un chevalier noir. Contre tes morts-vivants, son épée perdra de son tranchant. Mais il gravit en ce moment le mont de l'Épreuve.[new]
 Scarmiglione: Il veut... donc devenir... [italic]hiss[/italic]... paladin?[new]
-Golbez: Ton rôle est de l'éliminer avant. Scarmiglione: N'ayez crainte, seigneur Golbez. Admirez le spectacle d'ici...[new]
+Golbez: Ton rôle est de l'éliminer avant.[new]
+Scarmiglione: N'ayez crainte, seigneur Golbez. Admirez le spectacle d'ici...[new]
 Golbez: Alors va![new]
 Scarmiglione: À vos ordres...[end]</sn:pointer>
     <sn:pointer id="181">[bold]Golbez[normal]: Voilà qui devient
@@ -602,7 +603,7 @@ de...[new]
 [bold]Palom[normal]: Surveiller Cecil...[end]</sn:pointer>
     <sn:pointer id="188">Paf![delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="189">Porom: Hi hi! Je suis Porom, je guide monsieur Cecil sur le mont de l'Épreuve.[new]
-Palom: Et moi, c'est Palom! Alors comme ça, tu es Tella! T'es hyper célèbre à Mysidia![end]</sn:pointer>
+Palom: Et moi, c'est Palom! Alors comme ça, tu es Tella! Même à Mysidia, t'es célèbre![end]</sn:pointer>
     <sn:pointer id="190">[bold]Tella[normal]: Des enfants de Mysidia,
 hein.
 Et Edward? Et Rydia?[new]
@@ -618,11 +619,11 @@ affronter Golbez?[end]</sn:pointer>
 Je cherchais Météore, la magie légendaire scellée depuis toujours... et j'ai senti une aura puissante sur cette montagne.[new]
 Météore serait-il caché ici...?[new]
 Porom: Ce sort est dangereux! Maître Tella, à votre âge...[new]
-Tella: Oui, je suis vieux! Mais même au prix de ma vie... Golbez... c'est moi qui dois l'abattre![new]
+Tella: C'est vrai, je suis un vieux croûton! Mais même au prix de ma vie... Golbez... c'est moi qui dois l'abattre![new]
 Cecil: ...[end]</sn:pointer>
     <sn:pointer id="194">[bold]Palom[normal]: Pff!
-C'est pour ça que les adultes,
-c'est casse-pieds![end]</sn:pointer>
+Les adultes, c'est vraiment
+casse-pieds![end]</sn:pointer>
     <sn:pointer id="195">[bold]Palom[normal]: C'est qui, ce Golbez?[new]
 [bold]Porom[normal]: Tu ne sais vraiment rien!
 C'est lui qui tire les ficelles à Baron![end]</sn:pointer>
@@ -683,7 +684,7 @@ Yang: J'ai honte...[end]</sn:pointer>
     <sn:pointer id="216">[bold]Edward[normal]: Je vois... la pauvre... Vous vous battez tous, et moi, je reste là à ne servir à rien...[end]</sn:pointer>
     <sn:pointer id="217">[bold]Edward[normal]: Vous êtes Cid?
 Alors l'aéronef, vous avez pu... !![end]</sn:pointer>
-    <sn:pointer id="218">[bold]Edward[normal]: Elfe noir...[end]</sn:pointer>
+    <sn:pointer id="218">[bold]Edward[normal]: L'Elfe noir...[end]</sn:pointer>
     <sn:pointer id="219">[bold]Elfe noir[normal]: [force_wicked]Vous voilà... arrivés... jusqu'ici. Mais le cristal de la Terre... jamais... ne vous reviendra.[force_normal][force_new]
 [force_wicked]Avec cet équipement... vous croyez... vaincre ma magie?[force_normal][new]
 [bold]Yang[normal]: Messire Cecil![new]
@@ -742,9 +743,8 @@ Si vous arrivez jusqu'à moi, j'échangerai la
 vie de Rosa contre le cristal.[new]
 [bold]Cecil[normal]: Golbez...
 Misérable![new]
-[bold]Golbez[normal]: Si vous ne venez pas
-rapidement, je ne réponds plus de la vie de
-ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
+[bold]Golbez[normal]: Si tu tardes, je ne réponds
+plus de la vie de ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
     <sn:pointer id="232">«Bienvenue dans la tour de Zot!»[end]</sn:pointer>
     <sn:pointer id="233">«Enchantées!»[end]</sn:pointer>
     <sn:pointer id="234">«Nous sommes le bras droit de Barbariccia du Vent, l'un des quatre Empereurs, maîtresse de cette tour!»[new]
@@ -916,7 +916,7 @@ Yang: Je sens une présence plus loin![end]</sn:pointer>
     <sn:pointer id="278">Cecil: Golbez...![new]
 Golbez: Merci pour l'autre jour. Mais celui qui maniait Météore n'est plus de ce monde.[new]
 Pour vous remercier, je vais vous dire pourquoi je rassemble les cristaux.[force_new]
-Lumière et ténèbres réunies... huit cristaux... C'est la clé pour faire revivre la tour de Babil, le chemin scellé vers la Lune.[force_new]
+Lumière et ténèbres réunies... huit cristaux... C'est la clé pour réveiller la tour de Babil, le chemin scellé vers la Lune.[force_new]
 On dit qu'il y a sur la Lune un pouvoir qui dépasse l'entendement. Avec ce cristal, j'en ai maintenant sept... Il n'en reste plus qu'un.[new]
 Et c'est grâce à vous. Il serait impoli de ne pas vous en remercier.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
     <sn:pointer id="279">[bold]Cecil[normal]: On l'a vaincu!
@@ -977,8 +977,8 @@ Prends les commandes, Cecil![end]</sn:pointer>
     <sn:pointer id="292">[bold]Rosa[normal]: Cid![new]
 [bold]Cecil[normal]: Où vas-tu?![end]</sn:pointer>
     <sn:pointer id="293">[bold]Cid[normal]: Quand l'Enterprise arrivera à
-la surface, je scellerai le trou avec cette
-bombe![end]</sn:pointer>
+la surface, je bouche le trou avec cette bombe
+pour les arrêter![end]</sn:pointer>
     <sn:pointer id="294">[bold]Cid[normal]: Golbez!
 Regarde bien Cid, l'ingénieur aéronautique, faire le numéro de sa vie![end]</sn:pointer>
     <sn:pointer id="295">[bold]Cid[normal]: Compris?
@@ -1009,7 +1009,7 @@ Caïn: C'est un des quatre Empereurs, mon prince.[new]
 Cecil: Tu as goûté à sa force![new]
 Edge: Hé! Ne me prenez pas pour un fils à papa.[new]
 La famille royale d'Eblana hérite de génération en génération des techniques ninjas...[force_new] J'ai un ou deux crans d'avance sur vous... ouais![new]
-Rydia: Ça suffit! Je ne veux plus que personne meure![end]</sn:pointer>
+Rydia: Ça suffit! Je ne veux plus voir personne mourir![end]</sn:pointer>
     <sn:pointer id="302">[bold]Rydia[normal]: Grand-père Tella aussi...
 Yang aussi...
 Oncle Cid aussi!
@@ -1044,7 +1044,7 @@ Je ne suis pas comme les autres. Je veux me battre loyalement.[new]
 Edge: Arrête ton baratin![new]
 Rubicante: J'apprécie les braves comme toi. Mais un humain qui se laisse mener par ses émotions n'atteindra jamais la force parfaite...[new]
 Jamais...[new]
-Edge: Cette rage... d'humain...[new]
+Edge: La rage... d'un humain...[new]
 Je vais te la montrer![music][0xb][new]
 La rage a révélé les pouvoirs cachés d'Edge! [force_bold]Edge a appris Suiton et Raijin![force_normal][new]
 Rubicante: Oh... ainsi, la rage rend les humains plus forts... Mais même la glace ne traverse pas mon manteau de flammes![end]</sn:pointer>
@@ -1070,7 +1070,7 @@ Caïn: Celui qui manipule Rubicante! Il rassemble les cristaux et complote pour 
 Edge: La Lune, là-haut? Pour quoi faire?[new]
 Cecil: Il y aurait sur la Lune de quoi détruire le monde.[new]
 Rydia: Nous devons l'arrêter![new]
-Edge: Golbez! Tout ça à cause de lui... Impardonnable![new]
+Edge: Golbez! Tout ça à cause de lui... Je vais lui faire payer![new]
 Chambellan: Jeune maître, il faut reconstruire le château![end]</sn:pointer>
     <sn:pointer id="317">[bold]Edge[normal]: Il n'y a pas qu'Eblana!
 Le monde entier est en danger!
@@ -1081,8 +1081,7 @@ vous...![new]
 [bold]Edge[normal]: Oui, oui!
 Allez, la suite, c'est mon affaire![new]
 [bold]Chambellan[normal]: Bien, jeune maître! Je garderai le château en votre absence!
-Tout le monde, je vous confie notre jeune
-maître![new]
+Je vous confie notre jeune maître![new]
 Allez, on rentre![end]</sn:pointer>
     <sn:pointer id="318">[bold]Tous[normal]: Jeune maître!
 Bonne chance![new]
@@ -1091,7 +1090,7 @@ Bonne chance![new]
 [bold]Caïn[normal]: On dirait qu'on est tombés
 jusqu'au monde souterrain...[end]</sn:pointer>
     <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella!
-Inquiet, je partais pour Damcyan, mais un monstre énorme, dans le lac souterrain plus loin, me donne du fil à retordre. Il est d'une force prodigieuse![new]
+J'étais inquiet et je filais à Damcyan, mais plus loin, dans le lac souterrain, un monstre énorme me donne du fil à retordre. Il est d'une force prodigieuse![new]
 Ma magie seule n'y suffit pas! Mais avec
 ta lame noire... ?![force_new]
 Oh![new]
@@ -1102,7 +1101,7 @@ aller à Damcyan![new]
 [bold]Tella[normal]: Bien, alors c'est d'accord!
 En route pour Damcyan, sans perdre
 un instant![end]</sn:pointer>
-    <sn:pointer id="321">[bold]Cecil[normal]: Une fosse?![delay][0xc][close_window][end]</sn:pointer>
+    <sn:pointer id="321">[bold]Cecil[normal]: Une trappe?![delay][0xc][close_window][end]</sn:pointer>
     <sn:pointer id="322">[bold]Caïn[normal]: ...[end]</sn:pointer>
     <sn:pointer id="323">[bold]Cecil[normal]: Un nouvel aéronef
 ennemi?[new]
@@ -1162,7 +1161,8 @@ Depuis la nuit des temps, c'est par le combat que je juge cet esprit... Alors, v
     <sn:pointer id="339">«Caïn... Reviens, Caïn... Rapporte-moi
 le cristal, reviens à moi...»[new]
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
-    <sn:pointer id="340">[bold]Cecil[normal]: Ah! On nous a pris le cristal d'Obscurité![music][0x1f][delay][0x1d][end]</sn:pointer>
+    <sn:pointer id="340">[bold]Cecil[normal]: Ah![new]
+[force_bold]Le cristal d'Obscurité a été volé![force_normal][music][0x1f][delay][0x1d][end]</sn:pointer>
     <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
 [bold]Rosa[normal]: Caïn!
 Que fais-tu?![new]
@@ -1185,7 +1185,7 @@ Le vaisseau magique![music][0xe][end]</sn:pointer>
     <sn:pointer id="346">Ancien: Pendant ma prière, j'ai entendu une voix chaleureuse.[new]
 «Venez sur la Lune...» Quelqu'un vous y attend![new]
 Cecil: Mais comment?![end]</sn:pointer>
-    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà fait notre rapport!» «Il nous vengera!»[new]
+    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà signalé l'endroit!» «On sera vengées!»[new]
 «Seigneur Golbez!»[end]</sn:pointer>
     <sn:pointer id="348">[bold]Edge[normal]: Et... merde![end]</sn:pointer>
     <sn:pointer id="349">Rubicante: Ta force justifie ton assurance... mais tu ne m'égales pas encore. Va t'entraîner![new]
@@ -1225,7 +1225,7 @@ Luca![end]</sn:pointer>
 Tout ce que je peux faire, c'est bricoler
 des aéronefs...[end]</sn:pointer>
     <sn:pointer id="359">Edge: Pfff... Pépé, chapeau![new]
-Rydia: Remets-toi bien...[end]</sn:pointer>
+Rydia: Remets-toi vite...[end]</sn:pointer>
     <sn:pointer id="360">[bold]Cid[normal]: Je te confie Cecil...
 et Rosa...![new]
 [bold]Edge[normal]: Oui, oui!
@@ -1242,7 +1242,7 @@ Cid![end]</sn:pointer>
 portant Ténèbres et Lumière, et apportera à la terre endormie une nouvelle promesse.[force_new]
 La Lune, baignée d'une lumière infinie, comblera la Terre Mère de grâce et de clémence.[end]</sn:pointer>
     <sn:pointer id="363">Palom: Le papy a décroché Météore, tu sais![new]
-Ancien: Météore...! Il se passe donc des choses assez graves pour que ce sort sorte de son sceau...![new]
+Ancien: Météore...! Il se passe donc des choses assez graves pour qu'on lève le sceau de ce sort...![new]
 Tella: On dirait bien. Avec lui, je vengerai Anna![new]
 Ancien: Anna?[new]
 Tella: Golbez l'a tuée! Lui, c'est moi qui l'abattrai avec Météore![new]
@@ -1272,7 +1272,7 @@ Edge: Hé hé! Moi, c'est le grand Edge, prince d'Eblana! Enchanté, pépé![new
 Caïn: Il est grossier, mais c'est bien un prince.[new]
 Edge: En plus, je suis beau! Et fort aussi![end]</sn:pointer>
     <sn:pointer id="367">Rydia: Oncle Cid est blessé, alors ne l'énerve pas trop![new]
-Cid: Quoi? Edge, tu te laisses mener par le bout du nez par Rydia?[new]
+Cid: Quoi? Rydia te mène déjà par le bout du nez?[new]
 Edge: La... La ferme![end]</sn:pointer>
     <sn:pointer id="368">Cid: Bon, Cecil. Et Golbez?![new]
 Cecil: On a battu ses quatre Empereurs. Mais il a tous les cristaux sauf un...[new]
@@ -1304,7 +1304,7 @@ Alors, le dernier cristal...[end]</sn:pointer>
     <sn:pointer id="378">Cecil: À vrai dire...[new]
 Giotto: Quoi! Il les a donc tous?![new]
 Nous voilà sans recours... à moins que la légende du vaisseau magique ne soit vraie...[new]
-Cecil: Vaisseau magique?![music][0x0][new]
+Cecil: Le vaisseau magique?![music][0x0][new]
 Giotto: Un immense vaisseau qui aurait existé il y a bien longtemps. Une légende dit...[new]
 «Celui qui naîtra de la gueule du dragon...»[new]
 Cecil: C'est la légende de Mysidia![new]
@@ -1328,7 +1328,7 @@ Mais depuis des générations, on nous dit,
 cette légende.[force_new]
 Et de croire en celui qui porte la Lumière
 Sacrée...[new]
-Tu es peut-être bien celui-là![end]</sn:pointer>
+C'est peut-être bien toi![end]</sn:pointer>
     <sn:pointer id="381">[bold]Cid[normal]: Je vais monter une foreuse sur
 la proue du Faucon et percer la roche qui
 bouche le passage vers la surface![new]
@@ -1338,21 +1338,21 @@ s'en faire pour les bobos d'un vieux croulant![new]
 [bold]Edge[normal]: Tu peux vraiment le faire?[new]
 [bold]Cid[normal]: Pour Cid, l'ingénieur aéronautique, rien n'est impossible![end]</sn:pointer>
     <sn:pointer id="382">Palom: Ça pue l'arnaque![new]
-Porom: Si vous jouez la comédie, tâchez au moins de mieux jouer![new]
+Porom: Quitte à jouer la comédie, soyez au moins plus convaincant![new]
 Cecil: Toi aussi, Golbez t'a...[new]
 Beigan: Je vous prierais de ne pas parler ainsi... Il m'a fait un don merveilleux.[new]
 Un pouvoir si magnifique![end]</sn:pointer>
     <sn:pointer id="383">Vous avez fait de Léviathan votre allié.
 Mais pour cela, nul besoin du pouvoir
 de la Lumière.[new]
-Le jugement final pour savoir si la vraie
-Lumière réside en vous... sera rendu par le
-Dieu des Chimères...
+Quant à savoir si la vraie Lumière réside
+en vous... c'est le Dieu des Chimères qui
+en jugera...
 Bahamut![end]</sn:pointer>
     <sn:pointer id="384">[force_bold]Rydia a appris Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="385">Beigan: Vous êtes sain et sauf![new]
 Cecil: Beigan! Ne me dis pas que toi aussi...[new]
-Beigan: Moi aussi, quoi?[new]
+Beigan: Moi aussi... quoi donc?[new]
 Cecil: Que Golbez te contrôle...[new]
 Beigan: Allons donc. Je commande la garde royale! Rien ne fera plier ma loyauté envers Baron![new]
 Cecil: On m'a dit que Cid avait été capturé?[new]
@@ -1364,7 +1364,7 @@ Beigan: Oui, messire![new]
 Au boulot![end]</sn:pointer>
     <sn:pointer id="387">[bold]Cecil[normal]: Mon cœur bat la chamade...![end]</sn:pointer>
     <sn:pointer id="388">[bold]Ancien[normal]: Prenez la Route du Démon, à droite du village, pour rejoindre Baron! Moi, je prierai dans la tour, là-haut, pour vous... non, pour tout ce qui vit! Je compte sur vous...![end]</sn:pointer>
-    <sn:pointer id="389">[bold]Palom[normal]: Youhou! Voilà qui me plaît![new]
+    <sn:pointer id="389">[bold]Palom[normal]: Youhou! Ça, c'est parlé![new]
 [bold]Porom[normal]: Arrête de faire le fou,
 on y va![end]</sn:pointer>
     <sn:pointer id="390">[bold]Edward[normal]: C'est ici que le Fourmilion pond ses œufs.[end]</sn:pointer>
@@ -1385,8 +1385,8 @@ Ce doit être un présage...[new]
 Soldat: Il y a de plus en plus de monstres ces derniers temps...[new]
 Soldat: C'est vrai, il y en a beaucoup trop, à présent...[new]
 Cecil: Quelque chose... se prépare?[end]</sn:pointer>
-    <sn:pointer id="396">[bold]Cecil[normal]: Préparez-vous au combat![end]</sn:pointer>
-    <sn:pointer id="397">«Vous venez de Baron, n'est-ce pas...»[new]
+    <sn:pointer id="396">[bold]Cecil[normal]: Branle-bas de combat![end]</sn:pointer>
+    <sn:pointer id="397">«Vous venez de Baron, je vois...»[new]
 [bold]Caïn[normal]: Qui est là?[music][0x2d][new]
 «Rebroussez chemin maintenant et je ne
 vous ferai aucun mal.
@@ -1400,7 +1400,7 @@ Rosa: Cecil... D'accord. [force_bold]La mage blanche Rosa a rejoint l'équipe![f
     <sn:pointer id="399">Rosa: Je vais bien. Et puis, je suis mage blanche. Je ne vous ralentirai pas...![new]
 Cecil: ...[end]</sn:pointer>
     <sn:pointer id="400">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
-    <sn:pointer id="401">[bold]Edward[normal]: Ouah![end]</sn:pointer>
+    <sn:pointer id="401">[bold]Edward[normal]: Aaah![end]</sn:pointer>
     <sn:pointer id="402">[bold]Cecil[normal]: Edward![end]</sn:pointer>
     <sn:pointer id="403">Caïn: Oui.[new]
 Cecil: Combattons ensemble![new]
@@ -1416,7 +1416,7 @@ Cecil: Merci, Yang...[end]</sn:pointer>
     <sn:pointer id="406">[bold]Cecil[normal]: Arrêtez ça![end]</sn:pointer>
     <sn:pointer id="407">Veux-tu me voir danser?[close_window][end]</sn:pointer>
     <sn:pointer id="408">Méchant... Te moquer de moi comme ça![end]</sn:pointer>
-    <sn:pointer id="409">Oui![delay][0x5][close_window][end]</sn:pointer>
+    <sn:pointer id="409">Ha![delay][0x5][close_window][end]</sn:pointer>
     <sn:pointer id="410">Roi Fabul: Pardonnez-moi! Vous disiez donc vrai. Mais sans le gros de nos moines...[new]
 Voulez-vous nous prêter main-forte?[close_window][end]</sn:pointer>
     <sn:pointer id="411">[bold]Roi Fabul[normal]: Je ne peux pas vous forcer...
@@ -1434,7 +1434,7 @@ Tu trembles.[new]
     <sn:pointer id="417">[bold]Marin[normal]: C'est...[end]</sn:pointer>
     <sn:pointer id="418">[bold]Capitaine[normal]: Léviathan![end]</sn:pointer>
     <sn:pointer id="419">Regarde, regarde!
-Ma danse![end]</sn:pointer>
+Regarde comme je danse![end]</sn:pointer>
     <sn:pointer id="420">[bold]Cecil[normal]: J'ai sommeil tout à coup...[end]</sn:pointer>
     <sn:pointer id="421">«Ho ho ho... Vous manquez encore d'entraînement.»[end]</sn:pointer>
     <sn:pointer id="422">Palom: Pas besoin de me le dire, je sais![end]</sn:pointer>
@@ -1444,7 +1444,7 @@ L'Ancien nous a pourtant dit de ne pas
     <sn:pointer id="424">Porom: Allons-y, monsieur Cecil![end]</sn:pointer>
     <sn:pointer id="425">Golbez: Je comprends ton respect pour ton ancien ami... C'est bien pour ça que je lui ai envoyé Scarmiglione...[new]
 C'est l'un des quatre Empereurs, après tout. Il devrait bien nous divertir. N'est-ce pas, Rosa?[end]</sn:pointer>
-    <sn:pointer id="426">[bold]Caïn[normal]: Oui...![new]
+    <sn:pointer id="426">[bold]Caïn[normal]: À vos ordres...![new]
 [bold]Rosa[normal]: Cecil...
 Fais attention![end]</sn:pointer>
     <sn:pointer id="427">[bold]Cecil[normal]: Tella![end]</sn:pointer>
@@ -1453,17 +1453,17 @@ Fais attention![end]</sn:pointer>
 [bold]Tella[normal]: Et toi, Cecil?[new]
 [bold]Cecil[normal]: Je suis venu pour devenir
 paladin.
-On dit que la lame noire ne peut vaincre
+On dit que la lame noire ne peut pas vaincre
 Golbez...[new]
 Et puis, je veux me défaire de cette
 lame maudite...![end]</sn:pointer>
-    <sn:pointer id="430">[bold]Tella[normal]: Golbez est à l'origine de
-tout le mal![end]</sn:pointer>
+    <sn:pointer id="430">[bold]Tella[normal]: Oui, Golbez est la source
+de tous les maux![end]</sn:pointer>
     <sn:pointer id="431">Tella: Un paladin...? Je m'en doutais, cette montagne cache quelque chose![new]
 Faisons route ensemble... Tu ne perds rien pour attendre, Golbez! [force_bold]Le sage Tella a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="432">[bold]Scarmiglione[normal]: [italic]Grr... Pfaaah[/italic]![end]</sn:pointer>
     <sn:pointer id="433">«Mon fils...»[new]
-[bold]Cecil[normal]: Fils?
+[bold]Cecil[normal]: Votre fils?!
 Qui êtes-vous?[end]</sn:pointer>
     <sn:pointer id="434">[bold]Tella[normal]: Cecil![end]</sn:pointer>
     <sn:pointer id="435">[bold]Palom[normal]: Hé, mon pote![new]
@@ -1542,7 +1542,7 @@ Bon! On part demain matin![new]
 Direction l'entrée du monde souterrain,
 mais d'abord, au lit![end]</sn:pointer>
     <sn:pointer id="462">Cecil: Mais... pourquoi Golbez ne m'a-t-il pas achevé, ce jour-là...?[end]</sn:pointer>
-    <sn:pointer id="463">[bold]Rosa[normal]: Qu'y a-t-il?[end]</sn:pointer>
+    <sn:pointer id="463">[bold]Rosa[normal]: Qu'est-ce qu'il y a?[end]</sn:pointer>
     <sn:pointer id="464">[center][force_book]Ainsi, le chevalier noir Cecil perdit sa place de capitaine des Ailes Rouges.[force_new]
 Avec Caïn, capitaine des chevaliers dragons, il quitta le château de Baron pour Mist,[force_new] un village reculé au fond d'une vallée noyée dans un épais brouillard...[force_new]
 Les aéronefs, ces vaisseaux qui fendaient le ciel, étaient le rêve des hommes...[force_new]
@@ -1621,7 +1621,7 @@ Il faut croire que ce n'était pas nécessaire. Bon travail, Palom et Porom![end
     <sn:pointer id="484">[force_bold]Rydia a appris Asura![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="485">[force_bold]Rydia a appris Léviathan![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="486">[bold]Ancien[normal]: Ça alors!
-Te voilà transformé!![end]</sn:pointer>
+Te voilà transformé![end]</sn:pointer>
     <sn:pointer id="487">[bold]Edward[normal]: Anna![new]
 [bold]Tella[normal]: Anna!
 Anna![delay][0x2b][end]</sn:pointer>
@@ -1648,7 +1648,7 @@ Cecil: Alors tu es...![end]</sn:pointer>
     <sn:pointer id="499">[bold]Golbez[normal]: Cecil...![end]</sn:pointer>
     <sn:pointer id="500">Vieil homme: Hm! Toi! Mais tu manies la lame noire! Je t'en prie, aide-moi![new]
 Cecil: Que se passe-t-il?[new]
-Vieil homme: Un barde a trompé ma fille Anna, et elle l'a suivi à Damcyan! Et quelque chose de sinistre plane sur Damcyan![new]
+Vieil homme: Ma fille Anna s'est laissé embobiner par un barde, et elle l'a suivi à Damcyan! Et quelque chose de sinistre plane sur Damcyan![new]
 Cecil: Alors vous êtes le sage Tella![end]</sn:pointer>
     <sn:pointer id="501">[bold]Golbez[normal]: Oui.[end]</sn:pointer>
     <sn:pointer id="502">[bold]Chambellan[normal]: Jeune maître![delay][0x10][end]</sn:pointer>
