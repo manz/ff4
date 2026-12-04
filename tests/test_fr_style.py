@@ -21,6 +21,8 @@ BANNED = {  # form: why it is out, and what is written instead
     r"\b(Kukaka|Hyahya|Wahaha|Kya-ho|Fufufu)": "romaji laugh: a French one, spaced (« Krê krê krê », « Ha ha ha »)",
     r"\bHéhé": "laughs are spaced: « Hé hé »",
     r"!\?": "shock is « ?! », never « !? »",
+    r"[A-ZÀ-Ý]{4,}[ ,.!?']+[A-ZÀ-Ý]{4,}": "no shouting capitals: a katakana voice goes into the wording or a font",
+    r"\[wicked\]": "the layout strips [wicked]: write [force_wicked]...[force_normal]",
 }
 
 
@@ -34,5 +36,5 @@ def test_the_french_script_has_no_banned_form(form: str) -> None:
 def test_each_banned_form_catches_what_it_bans() -> None:
     samples = ["Ugh...", "Gugh!", "keuf", "HIC", "J'ai entendu dire qu'il", "Il est dit que", "Comme on pouvait s'y attendre",
                "une certaine chose", "impossible n'est pas français", "Hmph.", "Heh", "Wow!", "Mwa ha ha",
-               "M. Cecil", "Kukaka...", "Hyahyahya!", "Wahaha", "Kya-ho-ho", "Fufufu", "Héhé!", "Quoi!?"]
+               "M. Cecil", "Kukaka...", "Hyahyahya!", "Wahaha", "Kya-ho-ho", "Fufufu", "Héhé!", "Quoi!?", "CE BRUIT DÉSAGRÉABLE", "[wicked]énorme"]
     assert all(any(re.search(form, sample) for form in BANNED) for sample in samples)

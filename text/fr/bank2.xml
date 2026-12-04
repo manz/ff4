@@ -1616,8 +1616,7 @@ Tella: Pas d'inquiétude! Vous avez ma magie![end]</sn:string>
 mon épée...!![end]</sn:string>
 <sn:string index="1">[bold]Cecil[normal]: Compris... Edward![end]</sn:string>
 <sn:string index="2">Scellé par le pouvoir magique de l'Elfe noir.[end]</sn:string>
-<sn:string index="3">GAGOGO... SOYEZ MAUDITS!
-JE VAIS VOUS TUER!![end]</sn:string>
+<sn:string index="3">[force_wicked]Gr... grr... Maudits! Je vais... vous tuer...![force_normal][end]</sn:string>
 </sn:area>
 
 <sn:area id="149">

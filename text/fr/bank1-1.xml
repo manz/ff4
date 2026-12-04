@@ -684,10 +684,8 @@ Yang: J'ai honte...[end]</sn:pointer>
     <sn:pointer id="217">[bold]Edward[normal]: Vous êtes Cid?
 Alors l'aéronef, vous avez pu... !![end]</sn:pointer>
     <sn:pointer id="218">[bold]Edward[normal]: Elfe noir...[end]</sn:pointer>
-    <sn:pointer id="219">[bold]Elfe noir[normal]: VOUS ÊTES ARRIVÉS JUSQU'ICI!
-MAIS VOUS N'AUREZ PAS LE CRISTAL.
-AVEC CET ÉQUIPEMENT, VOUS NE POUVEZ
-RIEN CONTRE MA MAGIE![new]
+    <sn:pointer id="219">[bold]Elfe noir[normal]: [force_wicked]Vous voilà... arrivés... jusqu'ici. Mais le cristal de la Terre... jamais... ne vous reviendra.[force_normal][force_new]
+[force_wicked]Avec cet équipement... vous croyez... vaincre ma magie?[force_normal][new]
 [bold]Yang[normal]: Messire Cecil![new]
 [bold]Tella[normal]: Laisse-nous faire![end]</sn:pointer>
     <sn:pointer id="220">[bold]Edward[normal]: Cecil et les autres... sont
@@ -701,14 +699,11 @@ Edward: Ça ne fait rien... Je suis le seul... qui puisse sauver... Cecil et les
 Yang: Oh...[new]
 Tella: Cette douce mélodie...[new]
 Cecil: La harpe d'Edward![new]
-Elfe noir: QUOI?! QUEL EST CE BRUIT DÉSAGRÉABLE? ARGH... [italic]GUEUH, GUEUH, GUEUH[/italic]![end]</sn:pointer>
+Elfe noir: [force_wicked]Quoi?! Ce bruit... insupportable! Gr...[force_normal] [italic]Gueuh, gueuh, gueuh[/italic]![end]</sn:pointer>
     <sn:pointer id="223">Edward: Maintenant, Cecil! Tant que je joue, il ne peut plus contrôler le magnétisme! Ton épée![new]
 Prends ton épée![end]</sn:pointer>
-    <sn:pointer id="224">[bold]Elfe noir[normal]: COMMENT CE BRUIT PEUT-IL
-ARRIVER JUSQU'ICI?!
-AVEC LE CRISTAL... J'AURAIS EU... LA VIE
-ÉTERNELLE...
-AAARG![end]</sn:pointer>
+    <sn:pointer id="224">[bold]Elfe noir[normal]: [force_wicked]Hm hm... Pourquoi... ce son... arrive-t-il... jusqu'ici?![force_normal][force_new]
+[force_wicked]Avec le cristal... la vie... éternelle...[force_normal] [italic]Gr-gah-gueuh[/italic]![end]</sn:pointer>
     <sn:pointer id="225">[bold]Cecil[normal]: On a réussi, Edward![end]</sn:pointer>
     <sn:pointer id="226">[bold]Edward[normal]: On dirait que vous avez
 réussi...[new]
