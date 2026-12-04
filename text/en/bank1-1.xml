@@ -414,8 +414,7 @@ have to kill her too.[end]</sn:pointer>
 <sn:pointer id="87">[bold]Cecil[normal]: Cain![new]
 [bold]Cain[normal]: If we don't, they'll kill us![new]
 [bold]Cecil[normal]: But she's just a child![new]
-[bold]Cain[normal]: ...Are you saying we should
-defy the King?[new]
+[bold]Cain[normal]: ...Can you defy the King?[new]
 [bold]Cecil[normal]: If he expects us to murder
 like this...
 I have no intention of following him![end]</sn:pointer>
@@ -490,7 +489,7 @@ But please, let me protect you...[new]
 The King of Baron is...[new]
 [bold]General[normal]: King's orders.
 If you turn over the survivor from Mist,
-he will forgive your treachery.[new]
+he will forgive you.[new]
 It seems the people of Mist are
 dangerous![new]
 [bold]Cecil[normal]: What!?[new]
@@ -744,8 +743,7 @@ You're alive![end]</sn:pointer>
 too!?[new]
 [bold]Cain[normal]: Let me put you out of
 your misery![new]
-[bold]Yang[normal]: You'll have to come through
-me first![end]</sn:pointer>
+[bold]Yang[normal]: I won't let you![end]</sn:pointer>
 
 <sn:pointer id="142">'Stop it!'[end]</sn:pointer>
 
@@ -1009,7 +1007,7 @@ is the only way left.'[end]</sn:pointer>
 Cecil![end]</sn:pointer>
 
 <sn:pointer id="203">[bold]Cecil[normal]: Stay back!
-This is a fight against myself! To atone for my past, I must defeat him... the Dark Knight![end]</sn:pointer>
+This is a fight against myself! To atone for my past, I will defeat him... the Dark Knight![end]</sn:pointer>
 
 <sn:pointer id="204">'Well done... I will now turn my very being into light and entrust it to you. Receive it... my... last light! My son... stop Golbez!' [bold]Cecil[normal]: W-wait, please![end]</sn:pointer>
 
@@ -1069,7 +1067,7 @@ Then Rydia is too...?[new]
 <sn:pointer id="216">[bold]Edward[normal]: I see... the poor thing... Everyone's out fighting, and here I am, useless...[end]</sn:pointer>
 
 <sn:pointer id="217">[bold]Edward[normal]: You are Cid?
-Then you have an airship!![end]</sn:pointer>
+Then the airship... you managed... !![end]</sn:pointer>
 
 <sn:pointer id="218">[bold]Edward[normal]: Dark Elf...[end]</sn:pointer>
 
@@ -1156,7 +1154,7 @@ I would like you to accept my thanks.[new]
 Tower of Zot with your beloved Rosa.
 If you can make it this far, I will trade
 Rosa's life for the Crystal.[new]
-[bold]Cecil[normal]: Golbez, you bastard![new]
+[bold]Cecil[normal]: Golbez... You wretch![new]
 [bold]Golbez[normal]: If you don't hurry, I cannot
 guarantee your precious Rosa's
 life...[music][0x19][force_new] Now, climb![end]</sn:pointer>
@@ -1186,7 +1184,7 @@ Attack...' 'Big sister!'[end]</sn:pointer>
 Now, give me the Crystal.[end]</sn:pointer>
 
 <sn:pointer id="237">You gave the Earth Crystal to
-Golbez!
+Golbez![new]
 [bold]Cecil[normal]: Give Rosa back![new]
 [bold]Golbez[normal]: Rosa?
 What are you talking about?[new]
@@ -1832,7 +1830,7 @@ Come back, Cain...
 Bring me that crystal...'
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
 
-<sn:pointer id="340">[bold]Cecil[normal]: Ugh! The Dark Crystal was stolen![music][0x1f][delay][0x1d][end]</sn:pointer>
+<sn:pointer id="340">[bold]Cecil[normal]: Ah! They've taken the Dark Crystal![music][0x1f][delay][0x1d][end]</sn:pointer>
 
 <sn:pointer id="341">[bold]Edge[normal]: You bastard![new]
 [bold]Rosa[normal]: Cain, what are you doing![new]
@@ -2215,7 +2213,7 @@ I won't be a burden![new]
 
 <sn:pointer id="402">[bold]Cecil[normal]: Edward![end]</sn:pointer>
 
-<sn:pointer id="403">[bold]Cain[normal]: Yeah, I guess I am...[new]
+<sn:pointer id="403">[bold]Cain[normal]: Yeah.[new]
 [bold]Cecil[normal]: Let's fight together![new]
 [bold]Cain[normal]: Of course.[force_new] But the one I'll be fighting is you, Cecil![new]
 [bold]Cecil[normal]: Cain!?[new]
@@ -2484,7 +2482,7 @@ I'm counting on you![end]</sn:pointer>
 
 <sn:pointer id="469">[bold]Palom[normal]: We're not done!
 You told us to help him, right?[new]
-[bold]Porom[normal]: Please permit us to go too![new]
+[bold]Porom[normal]: Forgive us![new]
 [bold]Village Elder[normal]: You two...
 If Mt. Ordeals accepted you, perhaps
 this is your destiny as well...[new]
@@ -2560,7 +2558,7 @@ Well done, Palom, Porom![end]</sn:pointer>
 
 <sn:pointer id="485">[force_bold]Rydia learned Leviathan![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="486">[bold]Village Elder[normal]: Oh, you're...!![end]</sn:pointer>
+<sn:pointer id="486">[bold]Village Elder[normal]: My, look at you now!![end]</sn:pointer>
 
 <sn:pointer id="487">[bold]Edward[normal]: Anna![new]
 [bold]Tellah[normal]: Anna!
