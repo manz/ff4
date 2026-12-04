@@ -76,7 +76,7 @@ there are many monsters lurking in the
 Underground Channel.
 Want to see my synchronized swimming?[end]</sn:string>
 <sn:string index="4">The Underground Channel is to the
-northeast, but I hear that eight sea
+northeast, but I hear that eight water
 serpents have been showing up lately![end]</sn:string>
 <sn:string index="5">The castle to the north, Damcyan,
 governs this desert.
@@ -773,8 +773,8 @@ door will open.[end]</sn:string>
 from under the castle.
 Could it be...a curse?[end]</sn:string>
 <sn:string index="2">I hear you brought back the Crystal from Mysidia![end]</sn:string>
-<sn:string index="3">The soldiers working for Golbez
-weren't human...[end]</sn:string>
+<sn:string index="3">None of Golbez's soldiers
+were human...[end]</sn:string>
 <sn:string index="4">...!?
 I...I'm not sleeping![end]</sn:string>
 <sn:string index="5">His Majesty, taken by a monster... How tragic.[end]</sn:string>
@@ -2525,7 +2525,7 @@ powerful as this, Lali![end]</sn:string>
 <sn:string index="0">I'm not making any more swords!
 I can't even find the legendary ore
 Adamantite...[end]</sn:string>
-<sn:string index="1">So this is Adamantite!
+<sn:string index="1">Why, it's Adamantite!
 All right, in thanks, I'll make that old
 sword of yours better than new![end]</sn:string>
 <sn:string index="2">You handed over the Legend Sword.[end]</sn:string>
@@ -2853,8 +2853,8 @@ honor at stake![new]
 <sn:string index="5">[bold]Dr. Lugae[normal]: Grr...
 I'll have my beloved son bring me your
 heads![end]</sn:string>
-<sn:string index="6">[bold]Rydia[normal]: They're going to kill the
-dwarves![end]</sn:string>
+<sn:string index="6">[bold]Rydia[normal]: The dwarves are going to be
+slaughtered![end]</sn:string>
 <sn:string index="7">[bold]Yang[normal]: The Giant Cannon![end]</sn:string>
 <sn:string index="8">[bold]Cain[normal]: We've got to destroy it![end]</sn:string>
 <sn:string index="9">[bold]Lugae[normal]: Curse you!
@@ -2864,7 +2864,7 @@ really am![end]</sn:string>
 <sn:string index="11">[bold]Cecil[normal]: Oh no![new]
 [bold]Doctor[normal]: You!
 Cecil!
-How did you get in here!?[end]</sn:string>
+Since when have you been here!?[end]</sn:string>
 <sn:string index="12">[bold]Cecil[normal]: It looks like some sort of a
 warp mechanism, but we can't use it...[end]</sn:string>
 </sn:area>
