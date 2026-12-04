@@ -387,11 +387,11 @@ Glace, sur le mont de l'Épreuve...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="82">Palom: Ouyouyouille![new]
 Porom: Ça suffit, maintenant! L'Ancien est furieux![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="83">[bold]Ancien[normal]: Combien de fois faudra-t-il te
-le répéter! [delay][0x18] Avec une telle attitude,
+le répéter! Avec une telle attitude,
 viser le niveau de Tella?
 Tu as encore dix ans de travail![new]
 En punition, tu vas recopier des
-formules! [delay][0x18][close_window][end]</sn:pointer>
+formules![delay][0x40][close_window][end]</sn:pointer>
     <sn:pointer id="84">[bold]Palom[normal]: Oh nooon! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="85">[bold]Porom[normal]: Tu l'as bien cherché![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="86">Chambellan: ...Et puis, jeune maître, vous n'avez guère conscience de vos devoirs d'héritier du trône! [delay][0x18][close_window][end]</sn:pointer>
@@ -417,8 +417,8 @@ Moi aussi, je voudrais être comme toi, Rydia.[delay][0x8][close_window][end]</s
 Humains et Chimères, c'est pareil. [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="94">[bold]Asura[normal]: L'avenir du monde des
 Chimères s'annonce passionnant.[new]
-[bold]Léviathan[normal]: Hm![delay][0x10] Et puis, c'est une
-beauté! [delay][0x10][close_window][end]</sn:pointer>
+[bold]Léviathan[normal]: Hm! Et puis, c'est une
+beauté![delay][0x30][close_window][end]</sn:pointer>
     <sn:pointer id="95">Rydia: Ce qui compte... c'est le cœur.[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="96">«Prince!»[delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="97">«Chante-nous encore la chanson du paladin!»[new]
@@ -429,12 +429,11 @@ Moi, j'ai encore le peuple de Damcyan...!
 [delay][0x18] Entends-toi bien avec maître Tella...[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="100">[bold]Femme de Yang[normal]: Chéri...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="101">[bold]Yang[normal]: Tu es reine, maintenant!
-Arrête de m'appeler chéri!
-[delay][0x18]
+Arrête de m'appeler chéri![delay][0x30]
 [bold]Femme de Yang[normal]: T'as beau dire, moi, j'ai horreur
-des chichis! [delay][0x18][new]
+des chichis![new]
 [bold]Yang[normal]: Ah, zut!
-C'est l'heure de l'entraînement! [delay][0x18][close_window][end]</sn:pointer>
+C'est l'heure de l'entraînement![delay][0x40][close_window][end]</sn:pointer>
     <sn:pointer id="102">[bold]Ancien Roi[normal]: Allons, ne dis pas cela.
 Yang saura bâtir un nouveau Fabul! [delay][0xd][close_window][end]</sn:pointer>
     <sn:pointer id="103">«Lali-ho!»[delay][0x10][close_window][end]</sn:pointer>
@@ -446,10 +445,10 @@ Démantelez les chars!
 Il n'y aura plus jamais de guerre! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="107">[bold]Luca[normal]: Père!
 Que deviennent monsieur Cecil et les autres? [delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="108">Giotto: Justement, j'ai une bonne nouvelle! [delay][0x18] Messire Cecil et dame Rosa vont devenir roi et reine de Baron![new]
-Luca: Oh![delay][0x18][new]
+    <sn:pointer id="108">Giotto: Justement, j'ai une bonne nouvelle! Messire Cecil et dame Rosa vont devenir roi et reine de Baron![new]
+Luca: Oh![delay][0x40][new]
 Giotto: Ils nous invitent à leur couronnement![new]
-Luca: Super![delay][0x10][close_window][end]</sn:pointer>
+Luca: Super![delay][0x30][close_window][end]</sn:pointer>
     <sn:pointer id="109">«Majesté! Vous tirez au flanc, Lali!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="110">Giotto: Bon sang! Démolissez-moi ces chars! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="111">[bold]Caïn[normal]: Cecil...
@@ -470,7 +469,7 @@ D'ici là...[delay][0x18][close_window][end]</sn:pointer>
 Cecil? [delay][0x10][new]
 [bold]Cecil[normal]: Rien...
 J'ai cru... avoir entendu... la voix de mon
-frère...[new]
+frère...[delay][0x30][new]
 [bold]Rosa[normal]: Et que disait-il...?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="117">Vous avez obtenu le cristal![end]</sn:pointer>
     <sn:pointer id="118">Cecil: J'ai dû rêver. Sans doute...[delay][0x20][close_window][end]</sn:pointer>
@@ -489,12 +488,12 @@ Rosa: J'arrive![delay][0x20][close_window][end]</sn:pointer>
     <sn:pointer id="123">[bold]Golbez[normal]: Cecil...
 Prends... Prends ceci!
 Utilise-le...![end]</sn:pointer>
-    <sn:pointer id="124">Rosa: Ça fait tellement longtemps qu'on n'a pas vu tout le monde. [delay][0x18] Ils ne vont plus tarder![new]
+    <sn:pointer id="124">Rosa: Ça fait tellement longtemps qu'on n'a pas vu tout le monde. Ils ne vont plus tarder![new]
 Cecil, dépêche-toi, toi aussi![new]
-Cecil: J'arrive, Rosa.[delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="125">[bold]Cecil[normal]: Je l'ai entendue... j'en suis sûr...
-La voix de mon frère... [delay][0x20] Il a dit...
-Adieu... [delay][0x10][close_window][end]</sn:pointer>
+Cecil: J'arrive, Rosa.[delay][0x30][close_window][end]</sn:pointer>
+    <sn:pointer id="125">[bold]Cecil[normal]: Je l'ai entendue... j'en suis sûr...[delay][0x10]
+La voix de mon frère...[delay][0x10] Il a dit...
+Adieu...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="126">[bold]Edward[normal]: Anna...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="127">[bold]Yang[normal]: Allons-y![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="128">«Mon nom est Zéromus... je hais... tout!!»[new]
