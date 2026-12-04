@@ -52,10 +52,7 @@ géant s'est ramené![end]</sn:pointer>
     <sn:pointer id="21">[bold]FuSoYa[normal]: C'est le cœur du géant, le
 système de contrôle![new]
 [bold]Edge[normal]: La vache, c'est [force_wicked]énorme[force_normal]![new]
-[bold]FuSoYa[normal]: Avant d'attaquer le système
-de contrôle, nous devons détruire le
-système de défense, sinon il réparera
-le système de contrôle![end]</sn:pointer>
+[bold]FuSoYa[normal]: Avant le système de contrôle lui-même, il faut détruire le système de défense, sinon il le réparera![end]</sn:pointer>
     <sn:pointer id="22">Cecil: On a réussi![new]
 Edge: Il ne bouge plus![end]</sn:pointer>
     <sn:pointer id="23">[bold]Golbez[normal]: Comment avez-vous osé arrêter
@@ -148,7 +145,7 @@ Edge![end]</sn:pointer>
     <sn:pointer id="42">[bold]Edge[normal]: ...Hé.[end]</sn:pointer>
     <sn:pointer id="43">[bold]Cecil[normal]: Allons-y![end]</sn:pointer>
     <sn:pointer id="44">[bold]Rosa[normal]: ...[new]
-[bold]Cecil[normal]: Écarte-toi de mon chemin...[new]
+[bold]Cecil[normal]: Laisse-moi passer...[new]
 [bold]Rosa[normal]: Non!
 Tant que tu ne m'emmènes pas,
 je ne bouge pas d'un pouce.[new]
@@ -162,15 +159,15 @@ n'importe quel danger![new]
 [bold]Cecil[normal]: Très bien, Rosa...
 Je vais...
 Je vais te protéger![end]</sn:pointer>
-    <sn:pointer id="45">[bold]Edge[normal]: Toi!![new]
+    <sn:pointer id="45">[bold]Edge[normal]: Toi![new]
 [bold]Rydia[normal]: Je l'ai déjà dit, non?
-C'est le combat de tous.
+C'est notre combat à tous.
 Et puis, je suis la seule à pouvoir
 appeler les Chimères![new]
 [bold]Cecil[normal]: Rydia...
 Très bien...
 Allons-y![new]
-Allons livrer notre combat![end]</sn:pointer>
+C'est notre combat à tous![end]</sn:pointer>
     <sn:pointer id="46">[bold]Cecil[normal]: Rosa et Rydia, vous
 restez ici.
 Nous irons seuls, tous les trois.[force_new]
@@ -479,7 +476,7 @@ D'ici là...[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="113">[bold]Corio[normal]: Qu'y a-t-il? [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="114">«Oh non! La Lune...!»[new]
 [delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="115">[bold]Cecil[normal]: ...!![delay][0x10][close_window][end]</sn:pointer>
+    <sn:pointer id="115">[bold]Cecil[normal]: ...![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="116">[bold]Rosa[normal]: Qu'est-ce qui ne va pas,
 Cecil? [delay][0x10][new]
 [bold]Cecil[normal]: Rien...
@@ -488,7 +485,7 @@ frère...[new]
 [bold]Rosa[normal]: Et que disait-il...?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="117">Vous avez obtenu le cristal![end]</sn:pointer>
     <sn:pointer id="118">Cecil: J'ai dû rêver. Sans doute...[delay][0x20][close_window][end]</sn:pointer>
-    <sn:pointer id="119">Cid: Qu'est-ce qui... Vous êtes encore là, tous les deux?! [delay][0x18] Qu'est-ce que vous fabriquez, un jour pareil?![new]
+    <sn:pointer id="119">Cid: Ben ça alors! Vous êtes encore là, tous les deux?! [delay][0x18] Qu'est-ce que vous fabriquez, un jour pareil?![new]
 Rosa: Pardon, on s'est attardés...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="120">[bold]Cid[normal]: Franchement!
 Vous aurez tout le temps de roucouler
@@ -516,7 +513,7 @@ Adieu... [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="129">FuSoYa: ...Même dans la mort, sa haine n'a fait que grandir![end]</sn:pointer>
     <sn:pointer id="130">Golbez: Zémus... Non, Zéromus! Cette fois, je t'anéantirai de mes propres mains![end]</sn:pointer>
     <sn:pointer id="131">[bold]FuSoYa[normal]: Disparais, Zéromus![end]</sn:pointer>
-    <sn:pointer id="132">Zéromus: ...Souffrez! Périssez! Jusqu'à ce que tout soit anéanti... ma haine ne s'éteindra pas...[new]
+    <sn:pointer id="132">Zéromus: ...Souffrez... Périssez... Jusqu'à ce que tout soit anéanti... ma haine ne s'éteindra pas...[new]
 À votre tour, maintenant... Venez... dans mes ténèbres...![end]</sn:pointer>
     <sn:pointer id="133">[bold]Porom[normal]: Ancien![end]</sn:pointer>
     <sn:pointer id="134">[bold]Palom[normal]: Mon pote et sa bande![end]</sn:pointer>
@@ -526,14 +523,13 @@ Adieu... [delay][0x10][close_window][end]</sn:pointer>
 Portons les prières de tous jusqu'à
 messire Cecil![end]</sn:pointer>
     <sn:pointer id="138">[bold]Yang[normal]: Messire Cecil...![end]</sn:pointer>
-    <sn:pointer id="139">[bold]Edward[normal]: C'est maintenant qu'il faut... le vrai
-courage...![end]</sn:pointer>
+    <sn:pointer id="139">[bold]Edward[normal]: C'est l'heure... du vrai courage...![end]</sn:pointer>
     <sn:pointer id="140">[bold]Cid[normal]: On t'attend tous!![end]</sn:pointer>
     <sn:pointer id="141">[bold]Giotto[normal]: Pour cette terre, aussi![end]</sn:pointer>
     <sn:pointer id="142">[bold]Luca[normal]: Relevez-vous![end]</sn:pointer>
     <sn:pointer id="143">«Nous aussi, nous prions pour vous!»[end]</sn:pointer>
     <sn:pointer id="144">«Revenez sains et saufs!»[end]</sn:pointer>
-    <sn:pointer id="145">[bold]Ancien[normal]: Lune...!
+    <sn:pointer id="145">[bold]Ancien[normal]: Ô Lune...!
 Reçois nos prières...!![end]</sn:pointer>
     <sn:pointer id="146">[bold]Palom[normal]: Tiens bon, mon pote![end]</sn:pointer>
     <sn:pointer id="147">Cecil: Ces deux-là?![new]

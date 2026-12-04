@@ -418,8 +418,8 @@ Soyez sages en m'attendant![end]</sn:pointer>
     <sn:pointer id="117">[bold]Rosa[normal]: Fais attention...[new]
 [bold]Cid[normal]: Ho ho, Rosa!
 Tombe pas amoureuse de moi, hein![end]</sn:pointer>
-    <sn:pointer id="118">[bold]Cecil[normal]: Roi Giotto, où est le cristal
-dans ce château?[new]
+    <sn:pointer id="118">[bold]Cecil[normal]: Roi Giotto, où se trouve le cristal
+de votre château?[new]
 [bold]Giotto[normal]: À vrai dire, il est dans
 une salle secrète, derrière ce trône!
 Moi vivant, personne n'y touchera![end]</sn:pointer>
@@ -436,7 +436,7 @@ Un certain Golbez manipule Baron, et ils viennent s'emparer du cristal![new]
 Roi Fabul: Est-ce vrai?![new]
 Yang: Ces gens sont venus nous prévenir.[new]
 Roi Fabul: Et qui êtes-vous donc?[end]</sn:pointer>
-    <sn:pointer id="124">Cecil: Il n'y a pas de temps à perdre! Renforcez vos défenses![new]
+    <sn:pointer id="124">Cecil: Il n'y a pas de temps à perdre! Il faut renforcer vos défenses, vite![new]
 Roi Fabul: Mais tu as tout d'un chevalier noir de Baron... Puis-je vraiment te faire confiance?[new]
 Yang: Majesté! Ils sont dignes de confiance! Ils m'ont prêté main-forte quand on m'a attaqué.[new]
 Cecil: Chaque seconde compte![new]
@@ -572,7 +572,7 @@ Yang![end]</sn:pointer>
     <sn:pointer id="176">Porom: À toi de jouer, Palom![end]</sn:pointer>
     <sn:pointer id="177">[bold]Palom[normal]: [force_bold]Glace[force_normal]![end]</sn:pointer>
     <sn:pointer id="178">[bold]Palom[normal]: Et voilà le travail![end]</sn:pointer>
-    <sn:pointer id="179">[bold]Golbez[normal]: Viens, Scarmiglione![end]</sn:pointer>
+    <sn:pointer id="179">[bold]Golbez[normal]: Apparais, Scarmiglione![end]</sn:pointer>
     <sn:pointer id="180">Scarmiglione: [italic]Gargl[/italic]... Scarmiglione de la Terre... me voici...[new]
 Golbez: Ce Cecil est dangereux. Mieux vaut s'en occuper tout de suite.[new]
 Par chance, c'est un chevalier noir. Contre tes morts-vivants, son épée perdra de son tranchant. Mais il gravit en ce moment le mont de l'Épreuve.[new]
@@ -607,7 +607,7 @@ Palom: Et moi, c'est Palom! Alors comme ça, tu es Tella! Même à Mysidia, t'es
     <sn:pointer id="190">[bold]Tella[normal]: Des enfants de Mysidia,
 hein.
 Et Edward? Et Rydia?[new]
-[bold]Cecil[normal]: En route pour Baron, Léviathan nous a attaqués...[new]
+[bold]Cecil[normal]: Sur la route de Baron, on s'est fait attaquer par Léviathan...[new]
 [bold]Tella[normal]: ...Ils sont morts?![new]
 [bold]Cecil[normal]: Oui...
 Et Rosa est aux mains de Golbez...[end]</sn:pointer>
@@ -616,7 +616,7 @@ Et Rosa est aux mains de Golbez...[end]</sn:pointer>
 [bold]Cecil[normal]: Mais vous ne partiez pas
 affronter Golbez?[end]</sn:pointer>
     <sn:pointer id="193">Tella: Pour vaincre un adversaire de sa trempe, mes sorts ne suffiront pas.[new]
-Je cherchais Météore, la magie légendaire scellée depuis toujours... et j'ai senti une aura puissante sur cette montagne.[new]
+Je cherchais Météore, un sort légendaire qui a été scellé... et j'ai senti une aura puissante sur cette montagne.[new]
 Météore serait-il caché ici...?[new]
 Porom: Ce sort est dangereux! Maître Tella, à votre âge...[new]
 Tella: C'est vrai, je suis un vieux croûton! Mais même au prix de ma vie... Golbez... c'est moi qui dois l'abattre![new]
@@ -747,15 +747,15 @@ Misérable![new]
 plus de la vie de ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
     <sn:pointer id="232">«Bienvenue dans la tour de Zot!»[end]</sn:pointer>
     <sn:pointer id="233">«Enchantées!»[end]</sn:pointer>
-    <sn:pointer id="234">«Nous sommes le bras droit de Barbariccia du Vent, l'un des quatre Empereurs, maîtresse de cette tour!»[new]
+    <sn:pointer id="234">«Nous sommes le bras droit de Barbariccia du Vent, l'un des quatre Empereurs, qui règne sur cette tour!»[new]
 «Je suis Dog, des trois sœurs Magus!»[new]
 «Et moi, Mag!»[new]
 «Je suis Rag!»[new]
 «Dommage, mais tout s'arrête ici.»[new]
 «Le cristal est à nous.»[new]
-«Avec notre attaque delta, vous pouvez dire adieu à Rosa!»[end]</sn:pointer>
+«Avec notre Attaque Delta, vous pouvez dire adieu à Rosa!»[end]</sn:pointer>
     <sn:pointer id="235">«Impossible!»[new]
-«Notre attaque delta... brisée...»[new]
+«Notre Attaque Delta... brisée...»[new]
 «Grande sœur!»[end]</sn:pointer>
     <sn:pointer id="236">[bold]Golbez[normal]: Bien joué, messieurs.[new]
 [bold]Tella[normal]: Golbez![new]
@@ -772,7 +772,7 @@ Cid: C'est pas ce qu'on avait dit![new]
 Tella: Ignoble jusqu'au bout![new]
 Golbez: Toi, tu ne m'intéresses pas, vieillard.[new]
 Tella: Mais moi, j'ai des comptes à régler avec toi![end]</sn:pointer>
-    <sn:pointer id="238">[bold]Golbez[normal]: Utiliser Météore...
+    <sn:pointer id="238">[bold]Golbez[normal]: Tu as osé lancer Météore...
 Argh![new]
 [bold]Cecil[normal]: Tella![end]</sn:pointer>
     <sn:pointer id="239">[bold]Golbez[normal]: Qu'importe...
@@ -910,7 +910,7 @@ Cid: C'est que... entre les tirs et l'atterrissage en catastrophe, il est un bri
 Yang: Je sens une présence plus loin![end]</sn:pointer>
     <sn:pointer id="275">Caïn: Ça ne s'ouvre pas![new]
 «Hiii ho ho ho!»[end]</sn:pointer>
-    <sn:pointer id="276">«Nous sommes les joyeuses Calcabrina! Poupées effrayantes mais mignonnes! Bande d'idiots! Vous êtes venus vous jeter dans la gueule du loup! On va vous battre et vous offrir en cadeau au seigneur Golbez! Hiii ho ho ho!»[end]</sn:pointer>
+    <sn:pointer id="276">«On est Calcabrina, toujours en joie! Des poupées qui font peur, et trop mignonnes! Bande d'idiots! Vous êtes venus vous jeter dans la gueule du loup! On va vous battre et vous offrir en cadeau au seigneur Golbez! Hiii ho ho ho!»[end]</sn:pointer>
     <sn:pointer id="277">[bold]Cecil[normal]: Quoi?![new]
 «Cela faisait longtemps...»[end]</sn:pointer>
     <sn:pointer id="278">Cecil: Golbez...![new]
@@ -925,7 +925,7 @@ On a battu Golbez![end]</sn:pointer>
 Cecil: Mais... comment as-tu grandi comme ça?[new]
 Rydia: Léviathan m'a avalée et m'a emmenée dans le monde des Chimères.[new]
 Cecil: Le monde des Chimères?[new]
-Rydia: C'est le monde où vivent les Chimères. Là-bas, elles sont devenues mes amies.[new]
+Rydia: C'est là que vivent les Chimères. Elles sont devenues mes amies.[new]
 Je ne peux plus utiliser la magie blanche, mais en contrepartie, j'ai fait des progrès en invocation et en magie noire![force_new]
 Mais dans le monde des Chimères, le temps s'écoule différemment...[new]
 Rosa: C'est pour ça que tu es devenue adulte?[new]
@@ -990,7 +990,7 @@ ma parole![end]</sn:pointer>
     <sn:pointer id="297">Monsieur Cecil! Le patron nous a demandé de fixer ce crochet à l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
     <sn:pointer id="298">«Maintenant, vous pouvez soulever l'aéroglisseur et le transporter!»[new]
 «Aux commandes de l'Enterprise, placez-vous au-dessus de l'aéroglisseur et appuyez sur le bouton de validation pour l'accrocher ou le décrocher!»[new]
-«Vous pouvez aussi aller à la grotte d'Eblana, où se dresse la tour de Babil! Posez l'aéroglisseur sur les hauts-fonds du continent et changez de véhicule!»[end]</sn:pointer>
+«Vous pouvez aussi aller à la grotte d'Eblana, près de la tour de Babil! Posez l'aéroglisseur sur les hauts-fonds du continent et changez de véhicule!»[end]</sn:pointer>
     <sn:pointer id="299">[bold]Cecil[normal]: En fait, Cid...[new]
 «Il déborde d'énergie, il doit vous épuiser, hein? Celui-là, même si on le tuait, il ne mourrait pas! Sur ce, on a du travail par-dessus la tête! Bon courage!»[end]</sn:pointer>
     <sn:pointer id="300">[bold]Homme[normal]: Je t'ai enfin trouvé, Rubicante!
@@ -1047,7 +1047,7 @@ Jamais...[new]
 Edge: La rage... d'un humain...[new]
 Je vais te la montrer![music][0xb][new]
 La rage a révélé les pouvoirs cachés d'Edge! [force_bold]Edge a appris Suiton et Raijin![force_normal][new]
-Rubicante: Oh... ainsi, la rage rend les humains plus forts... Mais même la glace ne traverse pas mon manteau de flammes![end]</sn:pointer>
+Rubicante: Oh... ainsi, la rage rend les humains plus forts... Mais mon manteau de flammes ne craint même pas le froid![end]</sn:pointer>
     <sn:pointer id="311">[bold]Rubicante[normal]: Je vais vous soigner!
 Ensuite, attaquez-moi de toutes vos forces![end]</sn:pointer>
     <sn:pointer id="312">[bold]Rubicante[normal]: Je vois... c'était donc ça...
@@ -1057,7 +1057,7 @@ Vous étiez... de vrais guerriers!
 Adieu...![end]</sn:pointer>
     <sn:pointer id="313">«Jeune maître!»[end]</sn:pointer>
     <sn:pointer id="314">[bold]Edge[normal]: Chambellan!
-Vous tous aussi![new]
+Et vous tous![new]
 [bold]Chambellan[normal]: Nous aussi, nous
 combattrons!
 Où est Rubicante?![end]</sn:pointer>
@@ -1081,8 +1081,8 @@ vous...![new]
 [bold]Edge[normal]: Oui, oui!
 Allez, la suite, c'est mon affaire![new]
 [bold]Chambellan[normal]: Bien, jeune maître! Je garderai le château en votre absence!
-Je vous confie notre jeune maître![new]
-Allez, on rentre![end]</sn:pointer>
+Mes amis, je vous confie notre jeune maître![new]
+Vous autres, on rentre![end]</sn:pointer>
     <sn:pointer id="318">[bold]Tous[normal]: Jeune maître!
 Bonne chance![new]
 [bold]Edge[normal]: Comptez sur moi![end]</sn:pointer>
@@ -1185,7 +1185,7 @@ Le vaisseau magique![music][0xe][end]</sn:pointer>
     <sn:pointer id="346">Ancien: Pendant ma prière, j'ai entendu une voix chaleureuse.[new]
 «Venez sur la Lune...» Quelqu'un vous y attend![new]
 Cecil: Mais comment?![end]</sn:pointer>
-    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà signalé l'endroit!» «On sera vengées!»[new]
+    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà signalé l'endroit!» «On se fera venger!»[new]
 «Seigneur Golbez!»[end]</sn:pointer>
     <sn:pointer id="348">[bold]Edge[normal]: Et... merde![end]</sn:pointer>
     <sn:pointer id="349">Rubicante: Ta force justifie ton assurance... mais tu ne m'égales pas encore. Va t'entraîner![new]
@@ -1250,7 +1250,7 @@ Ancien: Tella! Se battre par haine, c'est courir à sa perte! Et dans ton état,
 Tella: Même si cela doit me détruire! Lui, je ne lui pardonnerai jamais![new]
 Ancien: Je m'en doutais. Tu n'as pas changé.[new]
 Tella: Toi non plus...[new]
-Ancien: Mais messire Cecil, lui aussi, est devenu paladin. Si vous unissez vos forces...![new]
+Ancien: Et puis, messire Cecil est devenu paladin. Si vous unissez vos forces...![new]
 Cecil: Mais pour affronter Golbez, nous devons retourner à Baron et prendre un aéronef...[new]
 Ancien: Bien... Je vais briser le sceau de la Route du Démon![new]
 En tant que paladin, tu peux traverser la Route du Démon! Va à Baron![new]
@@ -1324,7 +1324,7 @@ Edge: Et avec tous les cristaux réunis, impossible d'approcher la tour de Babil
 lumière sur le mont de l'Épreuve, ni ce
 que signifie la légende.[new]
 Mais depuis des générations, on nous dit,
-à nous Mysidiens, de prier au nom de
+à nous Mysidiens, de prier pour que s'accomplisse
 cette légende.[force_new]
 Et de croire en celui qui porte la Lumière
 Sacrée...[new]
@@ -1346,9 +1346,8 @@ Un pouvoir si magnifique![end]</sn:pointer>
 Mais pour cela, nul besoin du pouvoir
 de la Lumière.[new]
 Quant à savoir si la vraie Lumière réside
-en vous... c'est le Dieu des Chimères qui
-en jugera...
-Bahamut![end]</sn:pointer>
+en vous... c'est moi, le Dieu des Chimères...
+Bahamut, qui en jugerai![end]</sn:pointer>
     <sn:pointer id="384">[force_bold]Rydia a appris Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="385">Beigan: Vous êtes sain et sauf![new]
 Cecil: Beigan! Ne me dis pas que toi aussi...[new]
@@ -1412,9 +1411,9 @@ Caïn: En garde![end]</sn:pointer>
     <sn:pointer id="404">Yang: Messire Cecil! C'est à notre tour de vous aider.[new]
 Reposez-vous d'abord, puis trouvons comment la sauver.[new]
 Cecil: Merci, Yang...[end]</sn:pointer>
-    <sn:pointer id="405">Bam![end]</sn:pointer>
+    <sn:pointer id="405">[italic]Bam[/italic]![end]</sn:pointer>
     <sn:pointer id="406">[bold]Cecil[normal]: Arrêtez ça![end]</sn:pointer>
-    <sn:pointer id="407">Veux-tu me voir danser?[close_window][end]</sn:pointer>
+    <sn:pointer id="407">Tu veux me voir danser?[close_window][end]</sn:pointer>
     <sn:pointer id="408">Méchant... Te moquer de moi comme ça![end]</sn:pointer>
     <sn:pointer id="409">Ha![delay][0x5][close_window][end]</sn:pointer>
     <sn:pointer id="410">Roi Fabul: Pardonnez-moi! Vous disiez donc vrai. Mais sans le gros de nos moines...[new]
@@ -1548,7 +1547,7 @@ Avec Caïn, capitaine des chevaliers dragons, il quitta le château de Baron pou
 Les aéronefs, ces vaisseaux qui fendaient le ciel, étaient le rêve des hommes...[force_new]
 Mais leur puissance ne fit pas que réaliser ce rêve...[force_new]
 Elle devint un moyen d'assouvir la cupidité des hommes.[force_new]
-Le pays de Baron devint la plus forte puissance militaire au monde grâce à ses aéronefs, les Ailes Rouges...[force_new]
+Le pays de Baron devint la plus forte puissance militaire au monde grâce à son escadron, les Ailes Rouges...[force_new]
 Mais pourquoi un pays aussi puissant recherchait-il les cristaux?[force_new]
 Et pourquoi les monstres se mirent-ils à apparaître, même en plein jour?[force_new]
 Les cristaux luisaient silencieusement...[end]</sn:pointer>
@@ -1565,8 +1564,8 @@ Allez, je fais un saut là-haut![end]</sn:pointer>
 Je suis avec vous![new]
 [bold]Cecil[normal]: Bien...
 Je compte sur vous![end]</sn:pointer>
-    <sn:pointer id="469">[bold]Palom[normal]: Ce n'est pas fini!
-Tu nous as dit de l'aider![new]
+    <sn:pointer id="469">[bold]Palom[normal]: C'est pas fini du tout!
+Tu nous as dit de l'aider, non?[new]
 [bold]Porom[normal]: Pardonnez-nous![new]
 [bold]Ancien[normal]: Vous deux...
 Si le mont de l'Épreuve vous a
@@ -1616,7 +1615,7 @@ Yang: Aaaagh![end]</sn:pointer>
     <sn:pointer id="483">Porom: Voyez vous-même![new]
 Palom: J'y croyais pas, moi![new]
 Cecil: Comment ça?[new]
-Ancien: Pardonne-moi, mais j'avais chargé Palom et Porom de te surveiller.[new]
+Ancien: Pardonne-moi, mais j'avais chargé ces deux-là de te surveiller.[new]
 Il faut croire que ce n'était pas nécessaire. Bon travail, Palom et Porom![end]</sn:pointer>
     <sn:pointer id="484">[force_bold]Rydia a appris Asura![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="485">[force_bold]Rydia a appris Léviathan![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
