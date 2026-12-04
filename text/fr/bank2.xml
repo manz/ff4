@@ -239,7 +239,7 @@ contre les soldats et le roi, mais il y a plein
 de gens bien, comme vous...[new]
 Papa se dispute tout le temps avec les
 gens de la ville à cause de ça...[end]</sn:string>
-<sn:string index="2">La portance et ses principes[end]</sn:string>
+<sn:string index="2">La flottabilité et ses principes[end]</sn:string>
 <sn:string index="3">Histoire de la construction navale[end]</sn:string>
 <sn:string index="4">Encyclopédie des oiseaux du monde[end]</sn:string>
 <sn:string index="5">Seigneur Cecil?!
@@ -811,8 +811,8 @@ C'est là qu'un monstre m'a blessé![end]</sn:string>
 <sn:string index="3">Vous êtes donc en vie![end]</sn:string>
 <sn:string index="4">Je vais me saouler pour essayer d'oublier
 ce qui s'est passé à Mysidia...[end]</sn:string>
-<sn:string index="5">Sa Majesté n'est plus, vous seul pouvez
-lui succéder à la tête de Baron![end]</sn:string>
+<sn:string index="5">Maintenant que Sa Majesté n'est plus,
+vous seul pouvez lui succéder![end]</sn:string>
 <sn:string index="6">Cette mission m'a laissé un goût amer...[end]</sn:string>
 <sn:string index="7">Golbez a pris les Ailes Rouges![end]</sn:string>
 <sn:string index="8">Les Ailes Rouges ont vraiment touché le fond![end]</sn:string>
@@ -1255,8 +1255,8 @@ Je le vois bien![end]</sn:string>
 </sn:area>
 
 <sn:area id="102">
-<sn:string index="0">Nous faisons des recherches pour être
-utiles au cours des combats.[end]</sn:string>
+<sn:string index="0">Nous poursuivons nos recherches pour
+qu'elles servent vite au combat.[end]</sn:string>
 <sn:string index="1">Le roi était un monstre?
 Et nous n'avons rien vu...
 Nous avons encore beaucoup à
@@ -1896,7 +1896,7 @@ Si tu tiens à Rosa...[new]
 </sn:area>
 
 <sn:area id="200">
-<sn:string index="0">Qui va là!
+<sn:string index="0">Qui va là?
 Ah, ce ne sont que des humains![end]</sn:string>
 <sn:string index="1">C'est ici que tous les survivants se
 cachent.[end]</sn:string>
@@ -2870,8 +2870,7 @@ Partez![end]</sn:string>
 violents![end]</sn:string>
 <sn:string index="7">Nous l'avons trouvé évanoui à l'entrée de notre grotte. Mais depuis, il ne s'est pas réveillé... Pourtant, nous le soignons sans relâche...[new]
 Notre amour ne suffit donc pas...?[end]</sn:string>
-<sn:string index="8">Que feriez-vous si Yang
-mourait?![end]</sn:string>
+<sn:string index="8">Et si Yang mourait, hein?![end]</sn:string>
 <sn:string index="9">[bold]Yang[normal]: Mmh...
 Hmm... est-ce déjà l'heure de
 l'entraînement?
@@ -3026,11 +3025,11 @@ barrière qui scelle le chemin du noyau.[end]</sn:string>
 <sn:string index="7">Le sol au centre de notre cercle mène au noyau où se trouve Zémus, mais...[end]</sn:string>
 <sn:string index="8">La tour de Babil a été détruite, et le
 sceau de Zémus s'est rompu.
-Vous devriez pouvoir l'atteindre.[end]</sn:string>
+Vous devriez pouvoir atteindre Zémus.[end]</sn:string>
 <sn:string index="9">En dessous, des armes terribles qui
 menaçaient jadis les Sélénites sont
 scellées avec Zémus.[end]</sn:string>
-<sn:string index="10">FuSoYa et le fils de KluYa sont entrés il y a un moment... Cela fait longtemps, déjà.[end]</sn:string>
+<sn:string index="10">FuSoYa et le fils de KluYa sont entrés il y a déjà un bon moment...[end]</sn:string>
 <sn:string index="11">Nous parvenons tout juste à neutraliser les ondes mentales que Zémus émet de l'intérieur.[end]</sn:string>
 <sn:string index="12">Une énergie phénoménale règne entre les ondes mentales de Zémus et les nôtres.[end]</sn:string>
 <sn:string index="13">Même FuSoYa... pourra-t-il vaincre Zémus, dont l'esprit s'est tant accru?[end]</sn:string>

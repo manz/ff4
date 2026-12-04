@@ -139,9 +139,7 @@ moins un coup, je serai pas tranquille![new]
     <sn:pointer id="40">[bold]Edge[normal]: Bon, la gamine va rester
 sagement à la maison.[new]
 [bold]Rydia[normal]: Crétin![end]</sn:pointer>
-    <sn:pointer id="41">[bold]Cecil[normal]: Allons-y!
-Caïn!
-Edge![end]</sn:pointer>
+    <sn:pointer id="41">[bold]Cecil[normal]: Caïn, Edge, allons-y![end]</sn:pointer>
     <sn:pointer id="42">[bold]Edge[normal]: ...Hé.[end]</sn:pointer>
     <sn:pointer id="43">[bold]Cecil[normal]: Allons-y![end]</sn:pointer>
     <sn:pointer id="44">[bold]Rosa[normal]: ...[new]
@@ -193,7 +191,7 @@ Sélénites.[new]
 [bold]Edge[normal]: Eh, c'est bien possible![end]</sn:pointer>
     <sn:pointer id="57">[bold]Ancien[normal]: Toi... tu es celui de
 l'autre fois...
-Que viens-tu faire ici, cette fois?[new]
+Que viens-tu donc faire ici, à présent?[new]
 [bold]Cecil[normal]: Je m'appelle Cecil, et je
 commandais l'escadron de Baron.
 Ce jour-là, je n'ai pas eu le courage de
@@ -240,7 +238,7 @@ d'espoir, mais aucun n'en est revenu.[new]
 [bold]Cecil[normal]: ...Oui![new]
 [bold]Ancien[normal]: Mais seul, avec ta lame noire,
 ce sera difficile.
-Je vais t'adjoindre des mages.
+Des mages vont t'accompagner.
 Palom![new]
 Porom![end]</sn:pointer>
     <sn:pointer id="58">«Bienvenue!»[end]</sn:pointer>
@@ -554,7 +552,7 @@ acquis une puissance éternelle.[force_new]
 Si l'invocatrice de Mist m'appelle, je viendrai toujours à ton aide, en Chimère qui terrasse l'ennemi d'un seul coup.[new]
 Mais la loi du monde des Chimères veut
 que je mette ta force à l'épreuve.
-Ne faiblis pas...![end]</sn:pointer>
+Ne te relâche pas...![end]</sn:pointer>
     <sn:pointer id="156">[bold]Roi Baron[normal]: Tu es devenu fort...
 Je te confie Baron... non, le monde![new]
 Moi aussi, en tant qu'Odin, je

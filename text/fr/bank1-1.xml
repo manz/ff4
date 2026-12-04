@@ -147,8 +147,8 @@ Prenez cet anneau et retirez-vous![end]</sn:pointer>
     <sn:pointer id="54">[bold]Cecil[normal]: Désolé de t'avoir embarqué
 dans tout ça, Caïn.[new]
 [bold]Caïn[normal]: Abattons cette Chimère, et
-Sa Majesté nous pardonnera.
-On retrouvera les Ailes Rouges.[new]
+Sa Majesté te pardonnera.
+Tu retrouveras les Ailes Rouges.[new]
 [bold]Cecil[normal]: ...[new]
 [bold]Caïn[normal]: Ne t'en fais pas.
 Je m'occupe des préparatifs.
@@ -511,7 +511,7 @@ Va prendre le cristal.[new]
     <sn:pointer id="148">Rosa: Non, Caïn![new]
 Caïn: ![new]
 Cecil: Recule, Rosa![new]
-Golbez: Tiens... Cette femme compte tant pour toi? Alors je l'emmène. J'aimerais beaucoup te revoir...[force_new]
+Golbez: Tiens... Cette femme compte tant pour toi? Alors je l'emmène. Nous nous reverrons, j'y tiens...[force_new]
 Elle sera le gage de cette promesse.[force_new] Allons-y, Caïn![end]</sn:pointer>
     <sn:pointer id="149">[bold]Caïn[normal]: Tu l'as échappé belle,
 Cecil![end]</sn:pointer>
@@ -696,7 +696,7 @@ en danger![end]</sn:pointer>
 Edward: ...Ne vous inquiétez pas... Juste jusqu'à ma harpe, là-bas... Aïe![new]
 «Vous tenez à peine debout! Ne forcez pas!»[new]
 Edward: Ça ne fait rien... Je suis le seul... qui puisse sauver... Cecil et les autres![end]</sn:pointer>
-    <sn:pointer id="222">Le Murmure porte jusqu'ici la harpe d'Edward![new]
+    <sn:pointer id="222">Le Murmure fait entendre la harpe d'Edward![new]
 Yang: Oh...[new]
 Tella: Cette douce mélodie...[new]
 Cecil: La harpe d'Edward![new]
@@ -818,7 +818,7 @@ j'ai compris... Je...[new]
 ici![end]</sn:pointer>
     <sn:pointer id="252">Rosa: Caïn?![new]
 Cecil: Il est redevenu lui-même.[new]
-Caïn: Pardonne-moi, Rosa... Ce n'était pas seulement son emprise! Je voulais... t'avoir près de moi![end]</sn:pointer>
+Caïn: Pardonne-moi, Rosa... Je n'étais pas seulement manipulé! Je voulais... t'avoir près de moi![end]</sn:pointer>
     <sn:pointer id="253">[bold]Rosa[normal]: Caïn...[new]
 [bold]Caïn[normal]: ...[new]
 [bold]Cecil[normal]: ...[new]
@@ -860,7 +860,7 @@ Caïn: Il s'agit des cristaux...[new]
 Cecil: On nous a pris aussi le cristal de la Terre que Troia nous avait prêté... Il a donc tous les cristaux.[new]
 Caïn: Non, il n'en a que quatre![new]
 Rosa: Mais il n'en existe que quatre...[new]
-Cid: J'en ai entendu parler![new]
+Cid: J'ai entendu des rumeurs![new]
 Rosa: Ne me dis pas que...[new]
 Caïn: Si... les cristaux d'Obscurité![music][0x2d][end]</sn:pointer>
     <sn:pointer id="266">Cid: Les quatre cristaux de ce monde sont, pour ainsi dire, ceux de la surface.[new]
