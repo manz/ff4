@@ -82,8 +82,8 @@ serpents have been showing up lately![end]</sn:string>
 governs this desert.
 I hear the prince is as beautiful as a
 woman, voice and all.[end]</sn:string>
-<sn:string index="6">If you're going to bring a little girl with
-you, you should put her in the back ranks.[end]</sn:string>
+<sn:string index="6">If you're traveling with a child, you
+should put them in the back ranks.[end]</sn:string>
 </sn:area>
 
 <sn:area id="3">
@@ -198,8 +198,7 @@ How did they get here? Well, now...[new] Hmm... I seem to have forgotten...[end]
 <sn:string index="5">I'm really strong!
 But my grandpa's grandpa's grandpa, way back, was even stronger![end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">We have an old well that has been here
-for ages.
+<sn:string index="7">We revere a very old well here.
 They say its depth is beyond measure.[end]</sn:string>
 </sn:area>
 
@@ -1315,8 +1314,8 @@ our country?[end]</sn:string>
 
 <sn:area id="86">
 <sn:string index="0">The Clerics are eight sisters.
-For generations, they have been the
-guardians of the Crystal.[end]</sn:string>
+For generations, they have served the
+Crystal.[end]</sn:string>
 <sn:string index="1">If we lose the Crystal, this land will turn
 back into a wasteland![end]</sn:string>
 <sn:string index="2">This is much better than being ruled by a
@@ -1359,7 +1358,7 @@ but if you get it back for us we can at
 least lend it to you.[end]</sn:string>
 <sn:string index="18">What was that voice just now?[end]</sn:string>
 <sn:string index="19">It's said that he who gathers all the
-Crystals will attain incredible power.[end]</sn:string>
+Crystals will attain a fearsome power.[end]</sn:string>
 <sn:string index="20">The Earth Crystal?
 The Dark Elf stole it, and we don't know what to do.[end]</sn:string>
 <sn:string index="21">The Crystal's power changes depending
@@ -1770,7 +1769,7 @@ Let's hurry![end]</sn:string>
 Hiss...[/italic]'
 [bold]Porom[normal]: Palom!
 You said something, didn't you?[new]
-[bold]Palom[normal]: It wasn't me![end]</sn:string>
+[bold]Palom[normal]: I didn't say anything![end]</sn:string>
 <sn:string index="1">'[italic]Hiss...
 Hiss...[/italic]'
 [bold]Porom[normal]: There you go again![new]
@@ -2208,7 +2207,7 @@ loses all sense...[end]</sn:string>
 </sn:area>
 
 <sn:area id="202">
-<sn:string index="0">Stop our Young Master...[end]</sn:string>
+<sn:string index="0">Hold back our Young Master...[end]</sn:string>
 <sn:string index="1">Our Young Master went after Rubicante![end]</sn:string>
 <sn:string index="2">You're all right, Young Master!
 It's too dangerous to go any further

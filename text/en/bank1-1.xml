@@ -1830,7 +1830,8 @@ Come back, Cain...
 Bring me that crystal...'
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
 
-<sn:pointer id="340">[bold]Cecil[normal]: Ah! They've taken the Dark Crystal![music][0x1f][delay][0x1d][end]</sn:pointer>
+<sn:pointer id="340">[bold]Cecil[normal]: Ah![new]
+[force_bold]The Dark Crystal was stolen![force_normal][music][0x1f][delay][0x1d][end]</sn:pointer>
 
 <sn:pointer id="341">[bold]Edge[normal]: You bastard![new]
 [bold]Rosa[normal]: Cain, what are you doing![new]
@@ -1869,7 +1870,7 @@ moon![new]
 [bold]Cecil[normal]: But how!?[end]</sn:pointer>
 
 <sn:pointer id="347">'How dare you!' 'Ow!!' 'But we've already
-reported this place!' 'He'll avenge us!'
+reported this place!' 'We'll be avenged!'
 'Lord Golbez!'[end]</sn:pointer>
 
 <sn:pointer id="348">[bold]Edge[normal]: D-damn it...![end]</sn:pointer>
@@ -2614,7 +2615,7 @@ Now I see, you wield the Dark Sword!
 Please, lend me a hand![new]
 [bold]Cecil[normal]: What's the problem?[new]
 [bold]Old man[normal]: My daughter Anna was
-tricked by a bard and went off to
+led astray by a bard and went off to
 Damcyan!
 An ominous air hangs over Damcyan![new]
 [bold]Cecil[normal]: Then you are the Sage
