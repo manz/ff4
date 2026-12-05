@@ -83,11 +83,11 @@ black:
         .db 0
 summon:
         move_to(26, 7)
-        .text "Chimère"
+        .text "Invocation"
         .db 0
 ninja:
         move_to(26, 5)  ; over Rituel's cells, its trailing space included
-        .text "Ninja "
+        .text "Ninjutsu"
         .db 0
 mp_needed:
 ; copied at the cost row (magic.s)

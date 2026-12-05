@@ -9,8 +9,8 @@
     <sn:fixed>Sauter</sn:fixed>
     <sn:fixed>Souvenir</sn:fixed>
     <sn:fixed>Chanter</sn:fixed>
-    <sn:fixed>Cacher</sn:fixed>
-    <sn:fixed>Potion</sn:fixed>
+    <sn:fixed>Se cacher</sn:fixed>
+    <sn:fixed>Remède</sn:fixed>
     <sn:fixed>Prière</sn:fixed>
     <sn:fixed>Cibler</sn:fixed>
     <sn:fixed>Charger</sn:fixed>
@@ -29,5 +29,5 @@
     <sn:fixed>Changer</sn:fixed>
     <sn:fixed>Défense</sn:fixed>
     <sn:fixed>Apparaître</sn:fixed>
-    <sn:fixed>Déprotéger</sn:fixed>
+    <sn:fixed>Se dégager</sn:fixed>
 </sn:fixedlist>
