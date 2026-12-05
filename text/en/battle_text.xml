@@ -15,7 +15,7 @@
     <sn:pointer id="12">Lullaby[end]</sn:pointer>
     <sn:pointer id="13">Temptation Song[end]</sn:pointer>
     <sn:pointer id="14">Song of Silence[end]</sn:pointer>
-    <sn:pointer id="15">Not enough potions.[end]</sn:pointer>
+    <sn:pointer id="15">Not enough medicine.[end]</sn:pointer>
     <sn:pointer id="16">The prayer didn't reach heaven[end]</sn:pointer>
     <sn:pointer id="17">Synchronization is disrupted[end]</sn:pointer>
     <sn:pointer id="18">Magic enhanced![end]</sn:pointer>
@@ -55,7 +55,7 @@
     <sn:pointer id="52">Gradually turning to stone!?[end]</sn:pointer>
     <sn:pointer id="53">Poison damage[end]</sn:pointer>
     <sn:pointer id="54">HP regenerated[end]</sn:pointer>
-    <sn:pointer id="55">[0x6]0 Gil dropped![end]</sn:pointer>
+    <sn:pointer id="55">Dropped [0x6]0 Gil![end]</sn:pointer>
     <sn:pointer id="56">Drained of strength, collapsed.[end]</sn:pointer>
     <sn:pointer id="57">Strength concentrated, attack power doubled![end]</sn:pointer>
 </sn:script>

@@ -15,8 +15,8 @@
     <sn:string>Lifts a curse.</sn:string>
     <sn:string>Cures most ailments.</sn:string>
     <sn:string>Rest: restores the party's[0x01][0xd4][0x00]HP and MP.</sn:string>
-    <sn:string>Returns to the last entrance.</sn:string>
-    <sn:string>Teleports to the surface.</sn:string>
+    <sn:string>Returns to the previous floor.</sn:string>
+    <sn:string>Warps out of the dungeon.</sn:string>
     <sn:string>Shows a map of the area.</sn:string>
     <sn:string>Lets the party float.</sn:string>
     <sn:string>A good read!</sn:string>
