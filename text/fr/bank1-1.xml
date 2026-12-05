@@ -274,7 +274,7 @@ dragon de maman?![new]
 que ça tuerait ta mère...[end]</sn:pointer>
     <sn:pointer id="86">Caïn: On dirait que le roi nous a envoyés exterminer les invocateurs de ce village...[new]
 Cecil: Quelle horreur...[new]
-Caïn: ...Pauvre gosse, mais on dirait qu'il faut la tuer aussi.[end]</sn:pointer>
+Caïn: ...Pauvre gosse, mais il va falloir la tuer aussi.[end]</sn:pointer>
     <sn:pointer id="87">Cecil: Caïn![new]
 Caïn: Si on ne le fait pas, c'est nous qu'on tuera![new]
 Cecil: Mais ce n'est qu'une enfant![new]
@@ -365,7 +365,7 @@ Damcyan.
 C'est grâce à lui que nous avons pu te
 soigner.[new]
 Et cette petite... c'est Rydia, de Mist.[new]
-[bold]Rydia[normal]: Tu vas bien?[new]
+[bold]Rydia[normal]: Ça va?[new]
 [bold]Rosa[normal]: Merci, Rydia... Edward...[force_new]
 Si Damcyan a déjà été attaqué...
 le prochain, ce sera...
@@ -511,7 +511,7 @@ Va prendre le cristal.[new]
     <sn:pointer id="148">Rosa: Non, Caïn![new]
 Caïn: ![new]
 Cecil: Recule, Rosa![new]
-Golbez: Tiens... Cette femme compte tant pour toi? Alors je l'emmène. Nous nous reverrons, j'y tiens...[force_new]
+Golbez: Tiens... Cette femme compte tant pour toi? Alors je la prends sous ma garde. Nous nous reverrons, j'y tiens...[force_new]
 Elle sera le gage de cette promesse.[force_new] Allons-y, Caïn![end]</sn:pointer>
     <sn:pointer id="149">[bold]Caïn[normal]: Tu l'as échappé belle,
 Cecil![end]</sn:pointer>
@@ -584,8 +584,8 @@ Scarmiglione: À vos ordres...[end]</sn:pointer>
     <sn:pointer id="181">[bold]Golbez[normal]: Voilà qui devient
 intéressant...
 N'est-ce pas, Caïn?[end]</sn:pointer>
-    <sn:pointer id="182">[bold]Caïn[normal]: Oui...
-Mais ne sous-estimez pas la force de Cecil...[end]</sn:pointer>
+    <sn:pointer id="182">[bold]Caïn[normal]: Bien...
+Mais il ne faudrait pas sous-estimer Cecil...[end]</sn:pointer>
     <sn:pointer id="183">[bold]Caïn[normal]: Laissez-le-moi![end]</sn:pointer>
     <sn:pointer id="184">Golbez: Après ton fiasco de l'autre jour? Contente-toi de surveiller Rosa![end]</sn:pointer>
     <sn:pointer id="185">[bold]Tella[normal]: Toi aussi, tu cherches
@@ -744,7 +744,7 @@ vie de Rosa contre le cristal.[new]
 [bold]Cecil[normal]: Golbez...
 Misérable![new]
 [bold]Golbez[normal]: Si tu tardes, je ne réponds
-plus de la vie de ta chère Rosa...[music][0x19][force_new] Alors, montez![end]</sn:pointer>
+plus de la vie de ta chère Rosa...[music][0x19][force_new] Allez, monte![end]</sn:pointer>
     <sn:pointer id="232">«Bienvenue dans la tour de Zot!»[end]</sn:pointer>
     <sn:pointer id="233">«Enchantées!»[end]</sn:pointer>
     <sn:pointer id="234">«Nous sommes le bras droit de Barbariccia du Vent, l'un des quatre Empereurs, qui règne sur cette tour!»[new]
@@ -763,14 +763,14 @@ plus de la vie de ta chère Rosa...[music][0x19][force_new] Alors, montez![end]<
 [bold]Golbez[normal]: Le cristal d'abord.[new]
 [bold]Cecil[normal]: Rosa n'a rien, j'espère?[new]
 [bold]Golbez[normal]: Bien sûr qu'elle n'a rien.
-À présent, donne-moi le cristal![end]</sn:pointer>
+À présent, le cristal.[end]</sn:pointer>
     <sn:pointer id="237">Vous avez remis le Cristal de la Terre à Golbez![new]
 Cecil: Rends-moi Rosa![new]
 Golbez: Rosa? De quoi parles-tu?[new]
 Cecil: Quoi?![new]
 Cid: C'est pas ce qu'on avait dit![new]
 Tella: Ignoble jusqu'au bout![new]
-Golbez: Toi, tu ne m'intéresses pas, vieillard.[new]
+Golbez: Je n'ai que faire d'un vieillard.[new]
 Tella: Mais moi, j'ai des comptes à régler avec toi![end]</sn:pointer>
     <sn:pointer id="238">[bold]Golbez[normal]: Tu as osé lancer Météore...
 Argh![new]
@@ -875,7 +875,7 @@ Yang: Le monde souterrain?![new]
 Cid: Faudrait creuser un trou pour y aller![new]
 Caïn: En tout cas, Golbez a dit qu'une fois réunis les cristaux de la surface et ceux des profondeurs, de la lumière et des ténèbres,[force_new] le chemin vers la Lune s'ouvrirait.[new]
 Cecil: Le chemin vers la Lune?[new]
-Caïn: Je n'en sais pas plus... mais ceci en serait la clé. Tiens, prends-le.[end]</sn:pointer>
+Caïn: Je n'en sais pas plus... mais ce serait la clé. Tiens, prends-la.[end]</sn:pointer>
     <sn:pointer id="267">Vous avez obtenu la Pierre de magma.
 [bold]Cecil[normal]: Qu'est-ce que c'est?[new]
 [bold]Caïn[normal]: Il paraît qu'en la brandissant au bon endroit, on ouvre le passage vers le monde souterrain...[new]
@@ -985,8 +985,8 @@ Regarde bien Cid, l'ingénieur aéronautique, faire le numéro de sa vie![end]</
 Filez au château de Baron![end]</sn:pointer>
     <sn:pointer id="296">[bold]Rosa[normal]: Cid![new]
 [bold]Rydia[normal]: Pourquoi tout le monde...[new]
-[bold]Caïn[normal]: Ils ont tous hâte de mourir,
-ma parole![end]</sn:pointer>
+[bold]Caïn[normal]: Ils sont tous pressés de mourir,
+ou quoi?![end]</sn:pointer>
     <sn:pointer id="297">Monsieur Cecil! Le patron nous a demandé de fixer ce crochet à l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
     <sn:pointer id="298">«Maintenant, vous pouvez soulever l'aéroglisseur et le transporter!»[new]
 «Aux commandes de l'Enterprise, placez-vous au-dessus de l'aéroglisseur et appuyez sur le bouton de validation pour l'accrocher ou le décrocher!»[new]
@@ -1034,7 +1034,7 @@ Viens...[new]
 [bold]Cecil[normal]: Attention![end]</sn:pointer>
     <sn:pointer id="307">Sylphe: Tu es une invocatrice. Tu peux donc nous appeler! Nous aussi, nous combattrons![new]
 À la place de Yang, qui nous a appris la bonté et la force des humains![new]
-Rydia: Ravie de faire équipe avec vous, les Sylphes! [force_bold]Rydia a appris Sylphe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+Rydia: Je compte sur vous, les Sylphes! [force_bold]Rydia a appris Sylphe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="308">[bold]Edge[normal]: Graaaaaaaaah![new]
 [bold]Rosa[normal]: C'est affreux...![end]</sn:pointer>
     <sn:pointer id="309">[bold]Rubicante[normal]: Ce Lugeie... agir ainsi de son propre chef...![end]</sn:pointer>
@@ -1166,7 +1166,7 @@ le cristal, reviens à moi...»[new]
     <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
 [bold]Rosa[normal]: Caïn!
 Que fais-tu?![new]
-[bold]Golbez[normal]: Ne sous-estimez pas mon sortilège!
+[bold]Golbez[normal]: Vous avez tort de sous-estimer mon sortilège.
 J'attendais ce moment![new]
 La tour de Babil va être achevée!
 Je vais pouvoir aller sur la Lune![force_new]
@@ -1297,7 +1297,7 @@ Caïn: La grotte Scellée porte bien son nom! Même après avoir pris le cristal
 Edge: Alors on va le démolir![end]</sn:pointer>
     <sn:pointer id="375">[bold]Rydia[normal]: On a réussi![new]
 [bold]Edge[normal]: Va te faire voir![end]</sn:pointer>
-    <sn:pointer id="376">Golbez: Ha ha ha ha ha![end]</sn:pointer>
+    <sn:pointer id="376">Golbez: Haaa ha ha ha ha...![end]</sn:pointer>
     <sn:pointer id="377">[bold]Giotto[normal]: Ah!
 Vous voilà de retour!
 Alors, le dernier cristal...[end]</sn:pointer>
@@ -1346,7 +1346,7 @@ Un pouvoir si magnifique![end]</sn:pointer>
 Mais pour cela, nul besoin du pouvoir
 de la Lumière.[new]
 Quant à savoir si la vraie Lumière réside
-en vous... c'est moi, le Dieu des Chimères...
+en vous... c'est moi, le dieu des Chimères...
 Bahamut, qui en jugerai![end]</sn:pointer>
     <sn:pointer id="384">[force_bold]Rydia a appris Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="385">Beigan: Vous êtes sain et sauf![new]
@@ -1378,7 +1378,7 @@ plus nombreux, ces temps-ci.
 Même les bêtes qui étaient paisibles
 se mettent à attaquer...[force_new]
 Ce doit être un présage...[new]
-[bold]Rydia[normal]: Vite, retournons voir Rosa![new]
+[bold]Rydia[normal]: Vite, on retourne voir Rosa![new]
 [bold]Cecil[normal]: Oui, allons-y.[end]</sn:pointer>
     <sn:pointer id="395">Soldat: Oui, mon capitaine![new]
 Soldat: Il y a de plus en plus de monstres ces derniers temps...[new]

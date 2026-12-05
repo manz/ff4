@@ -904,8 +904,8 @@ pas faire ça tout seul![end]</sn:string>
 <sn:string index="8">Tella a quitté le groupe.[end]</sn:string>
 <sn:string index="9">Edward: A... Anna... [italic]snif[/italic]... [italic]snif[/italic]...[end]</sn:string>
 <sn:string index="10">[bold]Rydia[normal]: Pleurnicheur![end]</sn:string>
-<sn:string index="11">[bold]Rydia[normal]: Tu es un homme, hein?
-Un adulte!
+<sn:string index="11">[bold]Rydia[normal]: T'es un homme, non?
+T'es un grand!
 Et pourtant...![new] Moi aussi, je...[new]
 [bold]Cecil[normal]: Rydia...[end]</sn:string>
 <sn:string index="12">[bold]Edward[normal]: Tu as raison... je ne suis qu'un pleurnicheur!
@@ -1450,7 +1450,7 @@ faire fondre cette glace.[new]
 <sn:string index="0">[bold]Edward[normal]: Ces vêtements...
 Ce doit être un moine de Fabul![end]</sn:string>
 <sn:string index="1">[bold]Edward[normal]: Ce monstre est coriace![new]
-[bold]Rydia[normal]: Aidons-le![end]</sn:string>
+[bold]Rydia[normal]: Il faut l'aider![end]</sn:string>
 <sn:string index="2">Moine: Merci de m'avoir tiré de ce mauvais pas. Je suis Yang, le capitaine des moines de Fabul.[new]
 Mes hommes et moi nous entraînions ici, sur le mont Hobs... et soudain, nous avons été attaqués par des hordes de monstres.[new]
 Ils ont tous péri, sauf moi... Des combattants si aguerris...[new]
@@ -2781,7 +2781,7 @@ baleine est venue de la Lune sur cette
 terre...
 Maintenant, elle dort d'un sommeil
 profond au sein d'un dragon.[end]</sn:string>
-<sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le Dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
+<sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
 Seul celui qui saura retourner sa puissance contre lui pourra le vaincre...[end]</sn:string>
 <sn:string index="6">Il y a deux lunes...
 Mais on dit que dans les temps anciens, il
@@ -2980,7 +2980,7 @@ notre part![end]</sn:string>
 </sn:area>
 
 <sn:area id="348">
-<sn:string index="0">Que voulez-vous au Dieu des Chimères?![end]</sn:string>
+<sn:string index="0">Que voulez-vous au dieu des Chimères?![end]</sn:string>
 <sn:string index="1">Eh? Vous n'êtes qu'à moitié...[end]</sn:string>
 <sn:string index="2">Vous êtes les premiers que le seigneur Bahamut ait reconnus![end]</sn:string>
 <sn:string index="3">On dirait qu'un grand destin pèse sur vos épaules.[end]</sn:string>

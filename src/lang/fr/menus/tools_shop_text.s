@@ -23,9 +23,9 @@ puis_je_vous_aider:
 welcome_and_actions:
         .dw 0x0148 - 4
 ; one cursor stop every 6 columns ($01:C37C), as vanilla's かう   うる   でる
-        .text "Achat"
+        .text "Acheter"
         col(6)
-        .text "Vente"
+        .text "Vendre"
         col(12)
         .text "Sortir"
         .db 0
