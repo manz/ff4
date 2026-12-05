@@ -7,6 +7,7 @@ import pytest
 from kintsuki import Button
 
 from _ff4kintsuki import assert_screenshot_matches_golden, kss_path, load_emu_from_kss, tap
+from test_showcase import FRESH_SHOP, _play
 
 GOLDENS = Path(__file__).parent / "goldens" / "menu_labels"
 SPELL_HEADER = (0, 0, 256, 72)  # the school labels' window and the caster's
@@ -32,13 +33,10 @@ def test_the_spell_schools_fit_their_window(member: int, schools: int, request: 
 
 
 def test_the_shop_menu_fits_its_window() -> None:
-    """Acheter, Vendre and Sortir, one cursor stop every 6 columns; redrawn by a trip to the buy list, since the
-    savestate holds the menu as an older build drew it."""
+    """Acheter, Vendre and Sortir, one cursor stop every 6 columns."""
     emu = load_emu_from_kss(kss_path("ff4-buggy-item-shop-press-a.kss"))
     try:
-        emu.run_frames(30)
-        tap(emu, Button.A, gap=60)
-        tap(emu, Button.B, gap=60)
+        _play(emu, FRESH_SHOP, 40)
         assert_screenshot_matches_golden(emu, GOLDENS / "shop.png", region=(0, 0, 256, 80))
     finally:
         emu.close()

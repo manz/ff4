@@ -22,6 +22,11 @@ INTRO = [
 ]
 
 
+# ff4-buggy-item-shop-press-a.kss holds the shop menu as the build that saved it drew it: leave, then talk to the
+# shopkeeper again, so this build draws every window.
+FRESH_SHOP = ["B", "*80", "A", "*110"]
+
+
 def _play(emu: Emu, steps: list[str], gap: int) -> None:
     """Each step taps a button (held 6 frames, then `gap` idle frames) or, as `"*N"`, idles N frames."""
     for step in steps:
@@ -48,7 +53,7 @@ def test_the_opening_dialogue() -> None:
 @pytest.mark.parametrize(("name", "kss", "steps", "gap"), [
     ("field_menu", "ff4-before-field-inventory.kss", ["X", "*60"], 20),
     ("key_item_picker", "ff4-key-inventory.kss", ["A", "A", "*60"], 30),
-    ("shop_sell", "ff4-buggy-item-shop-press-a.kss", ["RIGHT", "A"], 40),
+    ("shop_sell", "ff4-buggy-item-shop-press-a.kss", [*FRESH_SHOP, "RIGHT", "A"], 40),
 ])
 def test_the_screen(name: str, kss: str, steps: list[str], gap: int) -> None:
     emu = load_emu_from_kss(kss_path(kss))
