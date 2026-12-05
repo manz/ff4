@@ -6,11 +6,13 @@ dakuten row is the font's space. The field menu's BG2 tilemap covers those tiles
 """
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import numpy as np
 import pytest
 from _ff4kintsuki import frame_picture, kss_path, load_emu_from_kss, tap
+from katsuji import VwfFont, render
 from kintsuki import Button
 
 STUB = 0x1E00  # bank-0 WRAM: rep #$10, sep #$20, D = $0600 and DB = 0 as in the field, jsr the setup, rtl
@@ -77,6 +79,16 @@ WINDOW_INSIDE = (42, 213)  # the title window's blue, between its borders
 TEXT_BAND = slice(30, 44)
 
 
+TITLE_PX = 8 * int(re.findall(r"PLACE_NAME_LENGTH := (\d+)", Path("src/ingame/places_names_window.s").read_text())[0])
+
+
+def test_every_title_fits_its_window() -> None:
+    """The renderer stops at the window's cells (slot_budget): a wider title would lose its end."""
+    font = VwfFont.decode((PLACE_NAMES.parent / "menu_font.dat").read_bytes())
+    names = PLACE_NAMES.read_bytes().split(b"\x00")
+    assert [i for i, name in enumerate(names) if name and render(font, list(name)).shape[1] > TITLE_PX] == []
+
+
 def _title_offset(index: int) -> int:
     """The `index`th title's offset in place_names."""
     return sum(len(name) + 1 for name in PLACE_NAMES.read_bytes().split(b"\x00")[:index])
@@ -92,7 +104,7 @@ def _gaps(emu) -> tuple[int, int] | None:
     return (int(ink.min()) - left, right - int(ink.max())) if len(ink) else None
 
 
-@pytest.mark.parametrize("index", [19, 83, 109, 120])  # Quincaillerie, Red Cap, Salle de Musique, Sphère centrale
+@pytest.mark.parametrize("index", [19, 27, 83, 109, 120])  # Quincaillerie, the widest, Red Cap, Salle de Musique, Grotte des Sélénites
 def test_a_title_is_centred_to_the_pixel(index: int) -> None:
     """Out of Mysidia and back in, the map load drawing another title: as many blank pixels on each side, give or
     take the odd one. Centred by whole tiles it was off by up to 7."""
