@@ -76,14 +76,14 @@ there are many monsters lurking in the
 Underground Channel.
 Want to see my synchronized swimming?[end]</sn:string>
 <sn:string index="4">The Underground Channel is to the
-northeast, but I hear that eight sea
+northeast, but I hear that eight water
 serpents have been showing up lately![end]</sn:string>
 <sn:string index="5">The castle to the north, Damcyan,
 governs this desert.
 I hear the prince is as beautiful as a
 woman, voice and all.[end]</sn:string>
-<sn:string index="6">If you're going to bring a little girl with
-you, you should put her in the back ranks.[end]</sn:string>
+<sn:string index="6">If you're traveling with a child, you
+should put them in the back ranks.[end]</sn:string>
 </sn:area>
 
 <sn:area id="3">
@@ -198,8 +198,7 @@ How did they get here? Well, now...[new] Hmm... I seem to have forgotten...[end]
 <sn:string index="5">I'm really strong!
 But my grandpa's grandpa's grandpa, way back, was even stronger![end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">We have an old well that has been here
-for ages.
+<sn:string index="7">We revere a very old well here.
 They say its depth is beyond measure.[end]</sn:string>
 </sn:area>
 
@@ -774,8 +773,8 @@ door will open.[end]</sn:string>
 from under the castle.
 Could it be...a curse?[end]</sn:string>
 <sn:string index="2">I hear you brought back the Crystal from Mysidia![end]</sn:string>
-<sn:string index="3">The soldiers working for Golbez
-weren't human...[end]</sn:string>
+<sn:string index="3">None of Golbez's soldiers
+were human...[end]</sn:string>
 <sn:string index="4">...!?
 I...I'm not sleeping![end]</sn:string>
 <sn:string index="5">His Majesty, taken by a monster... How tragic.[end]</sn:string>
@@ -1304,10 +1303,9 @@ We guards are also all women.[end]</sn:string>
 <sn:string index="4">I'm not just some old woman!
 I'm a minister, I'll have you know!
 The Clerics are in the inner chamber.[end]</sn:string>
-<sn:string index="5">A survivor from Damcyan washed ashore
-recently.
-He says that he was the prince or
-something.[end]</sn:string>
+<sn:string index="5">Word is a survivor from Damcyan washed
+ashore.
+He claims to be the prince, apparently...[end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
 <sn:string index="7">Troia has never been drawn into a war.
 If war came, how long could we protect
@@ -1316,8 +1314,8 @@ our country?[end]</sn:string>
 
 <sn:area id="86">
 <sn:string index="0">The Clerics are eight sisters.
-For generations, they have been the
-guardians of the Crystal.[end]</sn:string>
+For generations, they have served the
+Crystal.[end]</sn:string>
 <sn:string index="1">If we lose the Crystal, this land will turn
 back into a wasteland![end]</sn:string>
 <sn:string index="2">This is much better than being ruled by a
@@ -1330,8 +1328,8 @@ How terrible![end]</sn:string>
 <sn:string index="5">The Dark Elf is weak against metal weapons.
 To make up for that weakness, he has
 filled his cave with magnetism.[end]</sn:string>
-<sn:string index="6">We'll entrust you with the Crystal.
-Take care of it![end]</sn:string>
+<sn:string index="6">We will lend you the Crystal.
+Be very careful![end]</sn:string>
 <sn:string index="7">To think that some evil man is gathering
 the Crystals![end]</sn:string>
 <sn:string index="8">The Dark Elf lives in the cave on the
@@ -1360,7 +1358,7 @@ but if you get it back for us we can at
 least lend it to you.[end]</sn:string>
 <sn:string index="18">What was that voice just now?[end]</sn:string>
 <sn:string index="19">It's said that he who gathers all the
-Crystals will attain incredible power.[end]</sn:string>
+Crystals will attain a fearsome power.[end]</sn:string>
 <sn:string index="20">The Earth Crystal?
 The Dark Elf stole it, and we don't know what to do.[end]</sn:string>
 <sn:string index="21">The Crystal's power changes depending
@@ -1474,8 +1472,8 @@ I can tell![end]</sn:string>
 <sn:string index="0">We're researching so we can be useful in
 battle.[end]</sn:string>
 <sn:string index="1">The king was a monster?
-We couldn't sense that...
-We must have much more to learn.[end]</sn:string>
+And none of us saw through it...
+We still have much to learn.[end]</sn:string>
 <sn:string index="2">Some monsters are immune to the basic
 Fire, Ice and Lit spells.
 It seems that there was once stronger
@@ -1537,7 +1535,7 @@ for a thrilling battle![end]</sn:string>
 can save your game.
 Use these places often![end]</sn:string>
 <sn:string index="3">If you can't carry any more items, you
-can give them to the Fat Chocobo in the
+can leave them with the Fat Chocobo in the
 Chocobo Forest![new]
 If you smell a Chocobo, use Gysahl
 Greens![end]</sn:string>
@@ -1771,7 +1769,7 @@ Let's hurry![end]</sn:string>
 Hiss...[/italic]'
 [bold]Porom[normal]: Palom!
 You said something, didn't you?[new]
-[bold]Palom[normal]: It wasn't me![end]</sn:string>
+[bold]Palom[normal]: I didn't say anything![end]</sn:string>
 <sn:string index="1">'[italic]Hiss...
 Hiss...[/italic]'
 [bold]Porom[normal]: There you go again![new]
@@ -2209,7 +2207,7 @@ loses all sense...[end]</sn:string>
 </sn:area>
 
 <sn:area id="202">
-<sn:string index="0">Stop our Young Master...[end]</sn:string>
+<sn:string index="0">Hold back our Young Master...[end]</sn:string>
 <sn:string index="1">Our Young Master went after Rubicante![end]</sn:string>
 <sn:string index="2">You're all right, Young Master!
 It's too dangerous to go any further
@@ -2527,7 +2525,7 @@ powerful as this, Lali![end]</sn:string>
 <sn:string index="0">I'm not making any more swords!
 I can't even find the legendary ore
 Adamantite...[end]</sn:string>
-<sn:string index="1">So this is Adamantite!
+<sn:string index="1">Why, it's Adamantite!
 All right, in thanks, I'll make that old
 sword of yours better than new![end]</sn:string>
 <sn:string index="2">You handed over the Legend Sword.[end]</sn:string>
@@ -2855,8 +2853,8 @@ honor at stake![new]
 <sn:string index="5">[bold]Dr. Lugae[normal]: Grr...
 I'll have my beloved son bring me your
 heads![end]</sn:string>
-<sn:string index="6">[bold]Rydia[normal]: They're going to kill the
-dwarves![end]</sn:string>
+<sn:string index="6">[bold]Rydia[normal]: The dwarves are going to be
+slaughtered![end]</sn:string>
 <sn:string index="7">[bold]Yang[normal]: The Giant Cannon![end]</sn:string>
 <sn:string index="8">[bold]Cain[normal]: We've got to destroy it![end]</sn:string>
 <sn:string index="9">[bold]Lugae[normal]: Curse you!
@@ -2866,7 +2864,7 @@ really am![end]</sn:string>
 <sn:string index="11">[bold]Cecil[normal]: Oh no![new]
 [bold]Doctor[normal]: You!
 Cecil!
-How did you get in here!?[end]</sn:string>
+Since when have you been here!?[end]</sn:string>
 <sn:string index="12">[bold]Cecil[normal]: It looks like some sort of a
 warp mechanism, but we can't use it...[end]</sn:string>
 </sn:area>

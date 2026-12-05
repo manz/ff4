@@ -90,7 +90,7 @@ Do you want to die?![end]</sn:pointer>
 
 <sn:pointer id="21">[bold]FuSoYa[normal]: This is the Giant's Heart, the Control System![new]
 [bold]Edge[normal]: Whoa, it's huge![new]
-[bold]FuSoYa[normal]: We must strike the Defense System before the Control System itself, or it'll just be restored![end]</sn:pointer>
+[bold]FuSoYa[normal]: We must strike the Defense System before the Control System itself, or it will restore the Control System![end]</sn:pointer>
 
 <sn:pointer id="22">[bold]Cecil[normal]: We did it![new]
 [bold]Edge[normal]: It stopped![end]</sn:pointer>
@@ -494,11 +494,11 @@ Farewell... ...brother![end]</sn:pointer>
 <sn:pointer id="79">[bold]Golbez[normal]: ...Thank you...[end]</sn:pointer>
 
 <sn:pointer id="80">[bold]Village Elder[normal]: All right!
-Let's begin today's training.[delay][0x20][new]
-[bold]Porom[normal]: Yes, sir. [delay][0x1c][new]
+Let's begin today's training.[new]
+[bold]Porom[normal]: Yes, sir.[delay][0x30][new]
 [bold]Village Elder[normal]: Hm?
 Where's Palom?[new]
-[bold]Porom[normal]: Not again!![delay][0x1c][close_window][end]</sn:pointer>
+[bold]Porom[normal]: Not again!![delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="81">[bold]Palom[normal]: And then, with my trusty
 Ice spell, up on Mt. Ordeals...[delay][0x20][close_window][end]</sn:pointer>
@@ -509,9 +509,9 @@ The Elder is furious![delay][0x1d][close_window][end]</sn:pointer>
 
 <sn:pointer id="83">[bold]Village Elder[normal]: How many times do I
 have to tell you?
-Acting like that, you've a long way to go before you're another Tellah![delay][0x20][new]
+Acting like that, you've a long way to go before you're another Tellah![new]
 As punishment, you'll copy out your
-spells![delay][0x20][close_window][end]</sn:pointer>
+spells![delay][0x40][close_window][end]</sn:pointer>
 
 <sn:pointer id="84">[bold]Palom[normal]: Aw, come on![delay][0xc][close_window][end]</sn:pointer>
 
@@ -523,9 +523,9 @@ no sense of duty as heir to the throne...[delay][0x19][close_window][end]</sn:po
 <sn:pointer id="87">[bold]Edge[normal]: I know, I know![delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="88">[bold]Chamberlain[normal]: If you knew, you wouldn't
-spend every day chasing skirts![delay][0x20][new]
-[bold]Edge[normal]: Yes, yes![delay][0x18][new]
-[bold]Chamberlain[normal]: Once is enough![delay][0x10][close_window][end]</sn:pointer>
+spend every day chasing skirts![delay][0x30][new]
+[bold]Edge[normal]: Yes, yes![new]
+[bold]Chamberlain[normal]: Once is enough![delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="89">[bold]Edge[normal]: But, Rydia...
 There's no woman in this world as fine
@@ -548,8 +548,8 @@ Humans and Phantoms are just the same.[delay][0x1c][close_window][end]</sn:point
 
 <sn:pointer id="94">[bold]Asura[normal]: The Land of Phantoms has
 a bright future ahead, don't you think?[new]
-[bold]Leviathan[normal]: Mm![delay][0x19] She's a beauty, after
-all![delay][0x20][close_window][end]</sn:pointer>
+[bold]Leviathan[normal]: Mm! She's a beauty, after
+all![delay][0x30][close_window][end]</sn:pointer>
 
 <sn:pointer id="95">[bold]Rydia[normal]: What matters is...the heart.[delay][0x18][close_window][end]</sn:pointer>
 
@@ -564,19 +564,18 @@ you?[delay][0x1e][close_window][end]</sn:pointer>
 <sn:pointer id="98">'Okay!
 Remember, you promised!'[delay][0x10][close_window][end]</sn:pointer>
 
-<sn:pointer id="99">[bold]Edward[normal]: Watch over me from the sky,
-Anna.[new]
+<sn:pointer id="99">[bold]Edward[normal]: Watch over me from the sky.[new]
 I still have the people of Damcyan...![delay][0x19]
 Be good to Tellah up there...[delay][0x18][close_window][end]</sn:pointer>
 
 <sn:pointer id="100">[bold]Yang's wife[normal]: Dear...[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="101">[bold]Yang[normal]: You're a queen now!
-Stop calling me 'Dear'...![delay][0x1d] [new]
+Stop calling me 'Dear'...![delay][0x30][new]
 [bold]Yang's wife[normal]: Even so, I hate all that
-formal stuff![delay][0x18][new]
+formal stuff![new]
 [bold]Yang[normal]: Oops!
-It's time for training![delay][0x18][close_window][end]</sn:pointer>
+It's time for training![delay][0x40][close_window][end]</sn:pointer>
 
 <sn:pointer id="102">[bold]Former King[normal]: Now, now.
 Yang will build us a new Fabul.[delay][0x1e][close_window][end]</sn:pointer>
@@ -631,10 +630,10 @@ The moon is...!'[delay][0x18][close_window][end]</sn:pointer>
 
 <sn:pointer id="115">[bold]Cecil[normal]: ...!![delay][0x18][close_window][end]</sn:pointer>
 
-<sn:pointer id="116">[bold]Rosa[normal]: What's wrong, Cecil? [delay][0x20][new]
+<sn:pointer id="116">[bold]Rosa[normal]: What's wrong, Cecil?[delay][0x10][new]
 [bold]Cecil[normal]: Nothing...
-I thought...I heard my brother's voice...[new]
-[bold]Rosa[normal]: What did he say...?[delay][0x20][close_window][end]</sn:pointer>
+I thought...I heard my brother's voice...[delay][0x30][new]
+[bold]Rosa[normal]: What did he say...?[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="117">You received the Crystal![end]</sn:pointer>
 
@@ -667,15 +666,15 @@ Hurry up![new]
 T-take this...!
 You... must use it...![end]</sn:pointer>
 
-<sn:pointer id="124">[bold]Rosa[normal]: It's been so long since we last saw everyone. [delay][0x20] They should be
+<sn:pointer id="124">[bold]Rosa[normal]: It's been so long since we last saw everyone. They should be
 coming about now!
 Cecil, hurry along![new]
-[bold]Cecil[normal]: I will, Rosa.[delay][0x20][close_window][end]</sn:pointer>
+[bold]Cecil[normal]: I will, Rosa.[delay][0x30][close_window][end]</sn:pointer>
 
 <sn:pointer id="125">[bold]Cecil[normal]: I did hear it...
-I'm sure of it...
-My brother's voice... [delay][0x20] He
-said...'Farewell'...[delay][0x18][close_window][end]</sn:pointer>
+I'm sure of it...[delay][0x10]
+My brother's voice...[delay][0x10] He
+said...'Farewell'...[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="126">[bold]Edward[normal]: Anna...[delay][0x10][close_window][end]</sn:pointer>
 

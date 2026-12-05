@@ -51,8 +51,8 @@
     <sn:pointer id="48">Endormi ![end]</sn:pointer>
     <sn:pointer id="49">Désorienté ![end]</sn:pointer>
     <sn:pointer id="50">Pris de furie ![end]</sn:pointer>
-    <sn:pointer id="51">Se pétrifie peu à peu !?[end]</sn:pointer>
-    <sn:pointer id="52">Se pétrifie peu à peu !?[end]</sn:pointer>
+    <sn:pointer id="51">Se pétrifie peu à peu ?![end]</sn:pointer>
+    <sn:pointer id="52">Se pétrifie peu à peu ?![end]</sn:pointer>
     <sn:pointer id="53">Dégâts de poison[end]</sn:pointer>
     <sn:pointer id="54">Les PV se régénèrent[end]</sn:pointer>
     <sn:pointer id="55">[0x6]0 Gils perdus ![end]</sn:pointer>

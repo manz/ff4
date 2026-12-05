@@ -50,7 +50,7 @@
     <sn:pointer id="47">Il faut frapper en sautant ![end]</sn:pointer>
     <sn:pointer id="48">Roi: Vous aussi ? Si vous tenez tant à mourir...[end]</sn:pointer>
     <sn:pointer id="49">Je vais tous vous réduire en sable infernal ![end]</sn:pointer>
-    <sn:pointer id="50">Edge: Qu'est-ce qui vous arrive !?[end]</sn:pointer>
+    <sn:pointer id="50">Edge: Qu'est-ce qui vous arrive ?![end]</sn:pointer>
     <sn:pointer id="51">Papa ! Maman ![end]</sn:pointer>
     <sn:pointer id="52">Edge: C'est moi ! Hé...[end]</sn:pointer>
     <sn:pointer id="53">Le roi et la reine ont retrouvé la raison ![end]</sn:pointer>
@@ -58,9 +58,9 @@
     <sn:pointer id="55">Nous ne sommes plus humains...[end]</sn:pointer>
     <sn:pointer id="56">Nous sommes des êtres qui ne doivent pas vivre.[end]</sn:pointer>
     <sn:pointer id="57">Reine: Nous n'avons rien à te laisser...[end]</sn:pointer>
-    <sn:pointer id="58">Pourquoi, Caïn !?[end]</sn:pointer>
+    <sn:pointer id="58">Pourquoi, Caïn ?![end]</sn:pointer>
     <sn:pointer id="59">Assez de questions ![end]</sn:pointer>
-    <sn:pointer id="60">Que s'est-il passé !?[end]</sn:pointer>
+    <sn:pointer id="60">Que s'est-il passé ?![end]</sn:pointer>
     <sn:pointer id="61">Tais-toi ![end]</sn:pointer>
     <sn:pointer id="62">Cecil ! Achève-le ![end]</sn:pointer>
     <sn:pointer id="63">Je vais ex-plo-seeer ![end]</sn:pointer>
@@ -146,7 +146,7 @@
     <sn:pointer id="143">Rubicante: Ici, je m'avoue vaincu, mais...[end]</sn:pointer>
     <sn:pointer id="144">Faible en tout.[end]</sn:pointer>
     <sn:pointer id="145">Ça ne devait pas se passer comme ça...[end]</sn:pointer>
-    <sn:pointer id="146">Frapper un pauvre type comme moi !?[end]</sn:pointer>
+    <sn:pointer id="146">Frapper un pauvre type comme moi ?![end]</sn:pointer>
     <sn:pointer id="147">Aïe, pitié ![end]</sn:pointer>
     <sn:pointer id="148">Vas-y, Cecil ![end]</sn:pointer>
     <sn:pointer id="149">Seigneur Zémus... rapport...[end]</sn:pointer>
