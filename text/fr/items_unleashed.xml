@@ -8,13 +8,13 @@
     <sn:fixed>[0x29]Griffe d'enfer</sn:fixed>
     <sn:fixed>[0x29]Griffe de chat</sn:fixed>
     <sn:fixed>[0x2a]Baguette</sn:fixed>
-    <sn:fixed>[0x2a]Baguette glace</sn:fixed>
-    <sn:fixed>[0x2a]Baguette feu</sn:fixed>
-    <sn:fixed>[0x2a]Baguette foudre</sn:fixed>
+    <sn:fixed>[0x2a]Baguette de glace</sn:fixed>
+    <sn:fixed>[0x2a]Baguette de feu</sn:fixed>
+    <sn:fixed>[0x2a]Baguette de foudre</sn:fixed>
     <sn:fixed>[0x2a]Baguette de mue</sn:fixed>
     <sn:fixed>[0x2a]Baguette de fée</sn:fixed>
     <sn:fixed>[0x2a]Baguette d'étoiles</sn:fixed>
-    <sn:fixed>[0x2a]Baguette Lilith</sn:fixed>
+    <sn:fixed>[0x2a]Baguette de Lilith</sn:fixed>
     <sn:fixed>[0x2b]Bâton</sn:fixed>
     <sn:fixed>[0x2b]Bâton de soin</sn:fixed>
     <sn:fixed>[0x2b]Bâton de mithril</sn:fixed>
@@ -88,7 +88,7 @@
     <sn:fixed>[0x38]Flèche sacrée</sn:fixed>
     <sn:fixed>[0x38]Flèche de feu</sn:fixed>
     <sn:fixed>[0x38]Flèche de glace</sn:fixed>
-    <sn:fixed>[0x38]Flèche foudre</sn:fixed>
+    <sn:fixed>[0x38]Flèche de foudre</sn:fixed>
     <sn:fixed>[0x38]Flèche aveuglante</sn:fixed>
     <sn:fixed>[0x38]Flèche de poison</sn:fixed>
     <sn:fixed>[0x38]Flèche muselière</sn:fixed>
@@ -106,7 +106,7 @@
     <sn:fixed>[0x3b]Bouclier de glace</sn:fixed>
     <sn:fixed>[0x3b]Bouclier diamant</sn:fixed>
     <sn:fixed>[0x3b]Bouclier d'Égide</sn:fixed>
-    <sn:fixed>[0x3b]Bouclier Genji</sn:fixed>
+    <sn:fixed>[0x3b]Bouclier de Genji</sn:fixed>
     <sn:fixed>[0x3b]Bouclier de dragon</sn:fixed>
     <sn:fixed>[0x3b]Bouclier de cristal</sn:fixed>
     <sn:fixed>[0x3c]Heaume de fer</sn:fixed>
@@ -116,7 +116,7 @@
     <sn:fixed>[0x3c]Heaume de lumière</sn:fixed>
     <sn:fixed>[0x3c]Heaume de mithril</sn:fixed>
     <sn:fixed>[0x3c]Heaume diamant</sn:fixed>
-    <sn:fixed>[0x3c]Heaume Genji</sn:fixed>
+    <sn:fixed>[0x3c]Heaume de Genji</sn:fixed>
     <sn:fixed>[0x3c]Heaume de dragon</sn:fixed>
     <sn:fixed>[0x3c]Heaume de cristal</sn:fixed>
     <sn:fixed>[0x3c]Chapeau de cuir</sn:fixed>
@@ -138,7 +138,7 @@
     <sn:fixed>[0x3d]Cotte de flammes</sn:fixed>
     <sn:fixed>[0x3d]Armure de glace</sn:fixed>
     <sn:fixed>[0x3d]Armure diamant</sn:fixed>
-    <sn:fixed>[0x3d]Armure Genji</sn:fixed>
+    <sn:fixed>[0x3d]Armure de Genji</sn:fixed>
     <sn:fixed>[0x3d]Cotte de dragon</sn:fixed>
     <sn:fixed>[0x3d]Cotte de cristal</sn:fixed>
     <sn:fixed>[0x3d]Vêtements</sn:fixed>
@@ -164,7 +164,7 @@
     <sn:fixed>[0x3e]Gantelet de mithril</sn:fixed>
     <sn:fixed>[0x3e]Gantelet diamant</sn:fixed>
     <sn:fixed>[0x3e]Gantelet de géant</sn:fixed>
-    <sn:fixed>[0x3e]Gantelet Genji</sn:fixed>
+    <sn:fixed>[0x3e]Gantelet de Genji</sn:fixed>
     <sn:fixed>[0x3e]Gantelet de dragon</sn:fixed>
     <sn:fixed>[0x3e]Gantelet de cristal</sn:fixed>
     <sn:fixed>[0x3e]Brassard de fer</sn:fixed>
