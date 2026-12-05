@@ -28,7 +28,7 @@ load_this_save:
         .text "Cette"
         .db 1
         .dw 0x00EE + 2
-        .text "partie?"
+        .text "partie ?"
         .db 0
 yes_no:
         .dw 0x0172
