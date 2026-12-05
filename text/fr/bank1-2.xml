@@ -57,10 +57,10 @@ sphère centrale![new]
 Edge: Il ne bouge plus![end]</sn:pointer>
     <sn:pointer id="23">[bold]Golbez[normal]: Comment avez-vous osé arrêter
 le géant!![new]
-[bold]FuSoYa[normal]: Toi!![end]</sn:pointer>
+[bold]FuSoYa[normal]: Toi![end]</sn:pointer>
     <sn:pointer id="24">[bold]Golbez[normal]: Qui es-tu, toi?![new]
 [bold]FuSoYa[normal]: Toi!
-Ne sais-tu donc même pas qui tu es?![new]
+Sais-tu seulement qui tu es?![new]
 [bold]Golbez[normal]: Non, arrête!![new]
 [bold]FuSoYa[normal]: Ouvre les yeux![end]</sn:pointer>
     <sn:pointer id="25">[bold]Golbez[normal]: ...Pourquoi étais-je donc
@@ -250,7 +250,7 @@ Le peuple de la planète qui se trouvait entre Mars et Jupiter fut menacé d'ext
 Les survivants s'enfuirent à bord d'un vaisseau vers la Planète Bleue...[new]
 Cecil: La Planète Bleue...?[new]
 FuSoYa: La planète sur laquelle vous vivez. Mais les créatures de votre planète étaient encore en pleine évolution...[force_new]
-Alors nous créâmes une autre lune et y sombrâmes dans un long sommeil...[end]</sn:pointer>
+Alors les nôtres créèrent une autre lune pour y dormir d'un long sommeil...[end]</sn:pointer>
     <sn:pointer id="60">[bold]Edge[normal]: C'est donc ça... les Sélénites.[new]
 [bold]FuSoYa[normal]: Mais l'un des nôtres refusa de
 dormir![force_new]
@@ -261,7 +261,7 @@ nôtres puissent s'y installer.[new]
 [bold]FuSoYa[normal]: ...Je le scellai.
 Mais durant ce long sommeil, son esprit
 ne cessa de gagner en puissance![force_new]
-Sa pensée a rendu plus mauvais encore
+Sa pensée a rendu pires encore
 les êtres malfaisants de votre planète...
 et leur a fait rassembler les cristaux.[end]</sn:pointer>
     <sn:pointer id="61">[bold]Cecil[normal]: Alors Golbez aussi était sous son emprise![new]
@@ -308,7 +308,7 @@ pour déjouer les plans de Zémus...
 Nous devons l'arrêter![force_new]
 Pour la Planète Bleue et pour les
 Sélénites!
-Hâtons-nous vers la tour de Babil d'Eblana![new]
+Hâtez-vous vers la tour de Babil d'Eblana![new]
 [bold]Edge[normal]: La tour de Babil?!
 Mais elle est entourée d'une barrière![end]</sn:pointer>
     <sn:pointer id="64">FuSoYa: Moi, je devrais pouvoir entrer! Le géant de Babil ne doit pas descendre sur la Planète Bleue![new]
@@ -326,16 +326,15 @@ leurs ténèbres, comme votre Planète
 Bleue a sa surface et son monde
 souterrain...[force_new]
 Mais tant qu'il y aura des cœurs
-maléfiques, il y aura aussi des cœurs
+mauvais, il y aura aussi des cœurs
 purs.[force_new]
 Tout comme les vôtres, quand vous avez
 affronté le mal de Zémus...[new]
 [bold]Edge[normal]: Hé, avec tant de compliments,
 je finirais presque par rougir![end]</sn:pointer>
-    <sn:pointer id="67">[bold]Rydia[normal]: Mais de quoi tu parles?!
-C'est presque un miracle que quelqu'un
-comme toi n'ait pas été manipulé par
-Zémus![end]</sn:pointer>
+    <sn:pointer id="67">[bold]Rydia[normal]: Qu'est-ce que tu racontes?!
+Toi, c'est un miracle que Zémus
+ne t'ait pas manipulé![end]</sn:pointer>
     <sn:pointer id="68">[force_bold]Le sage Tella a rejoint l'équipe![force_normal][delay][0x28][close_window][end]</sn:pointer>
     <sn:pointer id="69">«Attends!»[end]</sn:pointer>
     <sn:pointer id="70">[bold]Edge[normal]: Hé hé, c'est que j'aime la
@@ -349,8 +348,8 @@ Rosa: Tout le monde nous attend![end]</sn:pointer>
 Tu as des amis merveilleux.
 J'attendrai avec impatience le jour où
 nous nous reverrons.[end]</sn:pointer>
-    <sn:pointer id="73">[bold]Golbez[normal]: Pourrais-je...
-Pourrais-je partir avec vous?[new]
+    <sn:pointer id="73">[bold]Golbez[normal]: Moi aussi...
+pourrais-je partir avec vous?[new]
 [bold]FuSoYa[normal]: Toi?[new]
 [bold]Golbez[normal]: Oui...
 Je... ne peux pas rentrer.
@@ -453,7 +452,7 @@ Luca: Super![delay][0x30][close_window][end]</sn:pointer>
     <sn:pointer id="110">Giotto: Bon sang! Démolissez-moi ces chars! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="111">[bold]Caïn[normal]: Cecil...
 Rosa...[delay][0x18][new]
-Pour l'heure, je ne suis pas en état de vous féliciter...[new]
+Pour l'instant, je n'ai pas le cœur à vous féliciter...[new]
 Sur ce mont de l'Épreuve, je vais
 parfaire mon art...
 Et quand je serai un chevalier dragon
