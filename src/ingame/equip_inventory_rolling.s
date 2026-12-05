@@ -448,7 +448,7 @@ _equip_fn_draw_window_trampoline:
 
 _equip_run_scroll:
 """
-Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Frame count in `_pad`, as for sell.
+Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Frame count in `aux`, as for sell.
 """
 
 
@@ -456,7 +456,7 @@ Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Fra
     rep #0x10
     sep #0x20
     lda #_EQUIP_SCROLL_FRAMES
-    sta.l equip_rolling._pad
+    sta.l equip_rolling.aux
 ; The row scrolling in, rendered by start_scroll: on screen before it slides in, not popped in at the end.
     jsr.l tfr_bg4_tiles_vblank_trampoline
 
@@ -465,9 +465,9 @@ _equip_scroll_frame:
     ldx.w #equip_rolling
     jsr.l rolling_engine.rolling_engine_update_scroll_frame
     sep #0x20
-    lda.l equip_rolling._pad
+    lda.l equip_rolling.aux
     dec
-    sta.l equip_rolling._pad
+    sta.l equip_rolling.aux
     bne _equip_scroll_frame
     sep #0x20
     rep #0x10

@@ -475,7 +475,7 @@ _fat_fn_draw_window_trampoline:
 
 _fat_run_scroll:
 """
-Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Frame count in `_pad`, as for equip.
+Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Frame count in `aux`, as for equip.
 """
 
 
@@ -483,7 +483,7 @@ Runs one item's scroll to completion in vanilla's 8 frames, then pushes BG4. Fra
     rep #0x10
     sep #0x20
     lda #_FAT_SCROLL_FRAMES
-    sta.l fat_chocobo_rolling._pad
+    sta.l fat_chocobo_rolling.aux
 ; The row scrolling in, rendered by start_scroll: on screen before it slides in, not popped in at the end.
     jsr.l tfr_bg4_tiles_vblank_trampoline
 
@@ -492,9 +492,9 @@ _fat_scroll_frame:
     ldx.w #fat_chocobo_rolling
     jsr.l rolling_engine.rolling_engine_update_scroll_frame
     sep #0x20
-    lda.l fat_chocobo_rolling._pad
+    lda.l fat_chocobo_rolling.aux
     dec
-    sta.l fat_chocobo_rolling._pad
+    sta.l fat_chocobo_rolling.aux
     bne _fat_scroll_frame
     sep #0x20
     rep #0x10

@@ -470,7 +470,7 @@ _sell_run_scroll:
 """
 Runs one item's scroll to completion, blocking 8 frames like vanilla ($01:C8E3 / $01:C91C).
 
-The frame counter lives in `_pad`: `scroll_state` stays set until `rolling_engine_finish_scroll`, so it cannot
+The frame counter lives in `aux`: `scroll_state` stays set until `rolling_engine_finish_scroll`, so it cannot
 end the loop.
 """
 
@@ -479,7 +479,7 @@ end the loop.
     rep #0x10
     sep #0x20
     lda #_SELL_SCROLL_FRAMES
-    sta.l sell_rolling._pad
+    sta.l sell_rolling.aux
 ; The row scrolling in, rendered by start_scroll: on screen before it slides in, not popped in at the end.
     jsr.l tfr_bg3_tiles_vblank_trampoline
 
@@ -488,9 +488,9 @@ _sell_scroll_frame:
     ldx.w #sell_rolling
     jsr.l rolling_engine.rolling_engine_update_scroll_frame
     sep #0x20
-    lda.l sell_rolling._pad
+    lda.l sell_rolling.aux
     dec
-    sta.l sell_rolling._pad
+    sta.l sell_rolling.aux
     bne _sell_scroll_frame
 ; 8-bit A required: a 16-bit A wedges the engine and `TfrBG3TilesVblank`.
     sep #0x20
