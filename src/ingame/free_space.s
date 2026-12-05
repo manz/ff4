@@ -82,14 +82,23 @@ swap_redraw_trampoline:
 main_loop_scroll_check:
 
 
-"""SelectItem input loop ($01:9FF2): runs a scroll frame, skipping input while scrolling."""
+"""
+SelectItem input loop ($01:9FF2): runs a scroll frame, skipping input while scrolling. A row started by a key that
+repeats starts the next one on its landing frame, so a held key slides on with no frame standing still; the first
+row of a press skips that frame's input, as vanilla, and the key repeat delay runs.
+field_menu_rolling.aux: bits 2-3 Up / Down held this iteration (pad $03), bits 0-1 the previous one, bit 7 the
+row in flight was started by a repeating key.
+"""
+    jsr.l note_held_keys_impl
     lda.w field_menu_rolling.scroll_state
     beq _main_loop_do_input
     jsr.w update_scroll_frame
     lda.w field_menu_rolling.scroll_remaining
     bne _main_loop_skip_input
     jsr.w finish_scroll
-    jmp.w _main_loop_skip_input  ; also on the frame the scroll finishes
+    lda.w field_menu_rolling.aux
+    bmi _main_loop_do_input
+    bra _main_loop_skip_input
 _main_loop_do_input:
     jmp.w _select_item_a003  ; past vanilla's Left (column toggle, then up): one column
 _main_loop_skip_input:
@@ -114,6 +123,7 @@ scroll_up_trigger:
     jsr.w start_scroll_up
 _scroll_up_at_top:
     rts
+
 
 menu_entry_hook:
 """Item menu entry."""

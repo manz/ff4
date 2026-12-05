@@ -96,6 +96,18 @@ def test_the_field_list_slides_through_rows() -> None:
     assert ({sum(bands) for bands in seen}, sorted({bands[0] for bands in seen})) == ({160}, [4, 8, 12, 16])
 
 
+def test_a_held_key_slides_the_field_list_every_frame() -> None:
+    """Once the key repeats, the list moves on every frame: the landing frame starts the next row. It stood still for
+    two frames a row (the finish frame skipped input, the start frame didn't step)."""
+    emu = _field_at_the_last_row()
+    try:
+        tops = [bands[0] for bands in _row_bands_while_scrolling(emu, FIELD_TABLE, 60)]
+    finally:
+        emu.close()
+    repeating = tops[tops.index(12, 8):]  # past the first press's row and the key repeat delay
+    assert [i for i in range(1, len(repeating)) if repeating[i] == repeating[i - 1]] == [], repeating
+
+
 def test_the_fat_chocobo_list_slides_through_rows() -> None:
     emu = _fat_chocobo_at_the_last_row()
     try:

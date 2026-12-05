@@ -469,9 +469,58 @@ _scroll_still_active:
     sec
     rts
 
+note_held_keys_impl:
+"""
+Field item loop ($01:9FF2), every iteration: field_menu_rolling.aux bits 2-3 = Up / Down held now (pad $03, menu
+D = $0100), bits 0-1 = held the iteration before; bit 7 kept.
+"""
+    php
+    sep #0x20
+    lda.b 0x03
+    and #0x0C
+    pha
+    lda.w field_menu_rolling.aux
+    and #0x0C
+    lsr
+    lsr
+    ora 1, s
+    sta 1, s
+    lda.w field_menu_rolling.aux
+    and #0x80
+    ora 1, s
+    sta.w field_menu_rolling.aux
+    pla
+    plp
+    rtl
+
+note_repeat_impl:
+"""
+A row just started: A = its key's bit in field_menu_rolling.aux bits 0-1. Bit 7 set when that key was already held
+the iteration before (the key repeats), cleared on a first press.
+"""
+    php
+    sep #0x20
+    and.w field_menu_rolling.aux
+    beq _note_first_press
+    lda.w field_menu_rolling.aux
+    ora #0x80
+    sta.w field_menu_rolling.aux
+    plp
+    rtl
+
+_note_first_press:
+    lda.w field_menu_rolling.aux
+    and #0x7F
+    sta.w field_menu_rolling.aux
+    plp
+    rtl
+
 start_scroll_down_impl:
 """Starts the engine's scroll-down."""
     php
+    sep #0x20
+    lda #0x01  ; Down's previous-iteration bit
+    jsl note_repeat_impl
     rep #0x10
     lda.l inventory_scroll_pos
     ldx.w #field_menu_rolling
@@ -482,6 +531,9 @@ start_scroll_down_impl:
 start_scroll_up_impl:
 """Starts the engine's scroll-up."""
     php
+    sep #0x20
+    lda #0x02  ; Up's previous-iteration bit
+    jsl note_repeat_impl
     rep #0x10
     lda.l inventory_scroll_pos
     ldx.w #field_menu_rolling
@@ -519,6 +571,7 @@ The ring itself is initialised later, by the patched JSR at $01:9F7B.
     stz.w field_menu_rolling.scroll_state
     stz.w field_menu_rolling.scroll_remaining
     stz.w field_menu_rolling.scroll_direction
+    stz.w field_menu_rolling.aux
     stz.w field_menu_rolling.transfer_pending
     stz.w field_menu_rolling.hdma_copy_pending
     stz.w field_menu_rolling.scroll_anim_offset
