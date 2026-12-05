@@ -24,7 +24,7 @@
     <sn:fixed>Sahuagin</sn:fixed>
     <sn:fixed>Leszi</sn:fixed>
     <sn:fixed>Chrysalide</sn:fixed>
-    <sn:fixed>Capitaine gobelin</sn:fixed>
+    <sn:fixed>Gobelin coiffé</sn:fixed>
     <sn:fixed>Lézard noir</sn:fixed>
     <sn:fixed>Adamankhélone</sn:fixed>
     <sn:fixed>Domovoï</sn:fixed>
@@ -38,7 +38,7 @@
     <sn:fixed>Squelette</sn:fixed>
     <sn:fixed>Cocatrice</sn:fixed>
     <sn:fixed>Gargouille</sn:fixed>
-    <sn:fixed>Rukhinet</sn:fixed>
+    <sn:fixed>Bébé Rudra</sn:fixed>
     <sn:fixed>Belphégor</sn:fixed>
     <sn:fixed>Zu</sn:fixed>
     <sn:fixed>Amibe</sn:fixed>
@@ -97,7 +97,7 @@
     <sn:fixed>Matriarche lamia</sn:fixed>
     <sn:fixed>Crapaudin</sn:fixed>
     <sn:fixed>Mors</sn:fixed>
-    <sn:fixed>Rukh</sn:fixed>
+    <sn:fixed>Rudra</sn:fixed>
     <sn:fixed>Sorcier</sn:fixed>
     <sn:fixed>Ogre fou</sn:fixed>
     <sn:fixed>Poupée du diable</sn:fixed>
@@ -151,10 +151,10 @@
     <sn:fixed>Ahriman</sn:fixed>
     <sn:fixed>Lunosaure</sn:fixed>
     <sn:fixed>Tête chercheuse</sn:fixed>
-    <sn:fixed>Sage obscur</sn:fixed>
+    <sn:fixed>Mage obscur</sn:fixed>
     <sn:fixed>Bahamut obscur</sn:fixed>
     <sn:fixed>Procaryote</sn:fixed>
-    <sn:fixed>Ogopogo</sn:fixed>
+    <sn:fixed>Tidaliathan</sn:fixed>
     <sn:fixed>Dragon bleu</sn:fixed>
     <sn:fixed>Dragon doré</sn:fixed>
     <sn:fixed>Électrodragon</sn:fixed>
@@ -178,7 +178,7 @@
     <sn:fixed>Rag</sn:fixed>
     <sn:fixed>Golbez</sn:fixed>
     <sn:fixed>Barbariccia</sn:fixed>
-    <sn:fixed>Calca</sn:fixed>
+    <sn:fixed>Calco</sn:fixed>
     <sn:fixed>Calcabrina</sn:fixed>
     <sn:fixed>Golbez</sn:fixed>
     <sn:fixed>Dragon obscur</sn:fixed>

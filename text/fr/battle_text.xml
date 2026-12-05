@@ -8,7 +8,7 @@
     <sn:pointer id="5">Fuite ![end]</sn:pointer>
     <sn:pointer id="6">Victoire ![end]</sn:pointer>
     <sn:pointer id="7">Je me souviens ![end]</sn:pointer>
-    <sn:pointer id="8">Non, ce n'est pas ça[end]</sn:pointer>
+    <sn:pointer id="8">Non, pas celui-là...[end]</sn:pointer>
     <sn:pointer id="9">Hmm... rien ne me revient.[end]</sn:pointer>
     <sn:pointer id="10">Je ne peux pas parler[end]</sn:pointer>
     <sn:pointer id="11">Chant du crapaud[end]</sn:pointer>
@@ -16,7 +16,7 @@
     <sn:pointer id="13">Chant de séduction[end]</sn:pointer>
     <sn:pointer id="14">Chant du silence[end]</sn:pointer>
     <sn:pointer id="15">Pas assez de potions.[end]</sn:pointer>
-    <sn:pointer id="16">La prière n'a pas été entendue[end]</sn:pointer>
+    <sn:pointer id="16">La prière n'a pas atteint le ciel[end]</sn:pointer>
     <sn:pointer id="17">La synchro est rompue[end]</sn:pointer>
     <sn:pointer id="18">Puissance magique accrue ![end]</sn:pointer>
     <sn:pointer id="19">Le monstre panique ![end]</sn:pointer>
@@ -35,7 +35,7 @@
     <sn:pointer id="32">[0x6]1 points d'expérience gagnés ![end]</sn:pointer>
     <sn:pointer id="33">[0x6]2 passe au niveau supérieur ![end]</sn:pointer>
     <sn:pointer id="34">Impossible de fuir ![end]</sn:pointer>
-    <sn:pointer id="35">[0x6]4 appris ![end]</sn:pointer>
+    <sn:pointer id="35">Sort appris : [0x6]4 ![end]</sn:pointer>
     <sn:pointer id="36">Le groupe a été anéanti...[end]</sn:pointer>
     <sn:pointer id="37">Hors de combat ![end]</sn:pointer>
     <sn:pointer id="38">Pétrifié ![end]</sn:pointer>
@@ -50,12 +50,12 @@
     <sn:pointer id="47">Paralysé ![end]</sn:pointer>
     <sn:pointer id="48">Endormi ![end]</sn:pointer>
     <sn:pointer id="49">Désorienté ![end]</sn:pointer>
-    <sn:pointer id="50">Pris de furie ![end]</sn:pointer>
+    <sn:pointer id="50">Berserk ![end]</sn:pointer>
     <sn:pointer id="51">Se pétrifie peu à peu ?![end]</sn:pointer>
     <sn:pointer id="52">Se pétrifie peu à peu ?![end]</sn:pointer>
     <sn:pointer id="53">Dégâts de poison[end]</sn:pointer>
     <sn:pointer id="54">Les PV se régénèrent[end]</sn:pointer>
     <sn:pointer id="55">[0x6]0 Gils perdus ![end]</sn:pointer>
-    <sn:pointer id="56">Vidé de ses forces, il s'est effondré.[end]</sn:pointer>
+    <sn:pointer id="56">À bout de forces, hors de combat.[end]</sn:pointer>
     <sn:pointer id="57">Force concentrée : attaque doublée ![end]</sn:pointer>
 </sn:script>

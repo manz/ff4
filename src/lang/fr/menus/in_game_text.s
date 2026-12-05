@@ -83,11 +83,11 @@ black:
         .db 0
 summon:
         move_to(26, 7)
-        .text "Chimère"
+        .text "Invocation"
         .db 0
 ninja:
         move_to(26, 5)  ; over Rituel's cells, its trailing space included
-        .text "Ninja "
+        .text "Ninjutsu"
         .db 0
 mp_needed:
 ; copied at the cost row (magic.s)
@@ -262,13 +262,13 @@ char_stats:
         .text "Talents"
         .db 1
         .dw 0x03C2
-        .text "Vigueur"
+        .text "Force"
         .db 1
         .dw 0x0442
         .text "Agilité"
         .db 1
         .dw 0x04C2
-        .text "Vitesse"
+        .text "Vitalité"
         .db 1
         .dw 0x0542
         .text "Esprit"
@@ -281,19 +281,19 @@ char_stats:
         .text "Attaque"
         .db 1
         .dw 0x03DA
-        .text "Attaque%"
+        .text "Précision"
         .db 1
         .dw 0x045A
         .text "Défense"
         .db 1
         .dw 0x04DA
-        .text "Défense%"
+        .text "Esquive"
         .db 1
         .dw 0x055A
         .text "Déf Mag"
         .db 1
         .dw 0x05DA
-        .text "Déf Mag%"
+        .text "Esq. mag"
         .db 0
     }
 }
@@ -319,7 +319,7 @@ config:
         .text "Vitesse du combat"
         .db 0x01
         .dw 0x021E
-        .text "Vite"
+        .text "Rapide"
         col(7)
         .text "Lent"
         .db 0x01
@@ -335,7 +335,7 @@ config:
         .text "Mono"
         .db 0x01
         .dw 0x0344
-        .text "Contrôle"
+        .text "Manette"
         .db 0x01
         .dw 0x035E
         .text "Normal"
@@ -396,7 +396,7 @@ controls:
         .text "Contrôles personnalisés"
         .db 0x01
         .dw 0x0204
-        .text "Action"
+        .text "Valider"
         .db 0x01
         .dw 0x0284
         .text "Annuler"
@@ -417,7 +417,7 @@ button_actions:
 """What L and Start can do (vanilla's None / Yes / No / Menu): the cursor stops at columns 0, 5, 10 and 15."""
         .text "Aucun"
         col(5)
-        .text "Action"
+        .text "Valider"
         col(10)
         .text "Annuler"
         col(15)
@@ -466,10 +466,10 @@ two_hands:
         .text "Arme à deux mains."
         .db 1
         move_to(10, 17)
-        .text "Aucun autre objet"
+        .text "L'autre main"
         .db 1
         move_to(10, 19)
-        .text "ne peut s'équiper."
+        .text "doit rester libre."
         .db 0
     }
 }
@@ -538,7 +538,7 @@ cantuse:
         .db 0
 cant_use_magic:
         menu_window_move_text(7, 12, 14, 1)
-        .text "Ne peut utiliser la magie"
+        .text "Magie impossible."
         .db 0
     }
 

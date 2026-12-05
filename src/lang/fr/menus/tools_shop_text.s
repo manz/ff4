@@ -32,7 +32,7 @@ welcome_and_actions:
 que_desirez_vous:
 """Owner prompt, drawn in the small-VWF description region."""
         .dw 0x0052
-        .text "Que désirez vous ?  "
+        .text "Que désirez-vous ?  "
         .db 0
 quantity:
         .dw 0x0144
@@ -59,7 +59,7 @@ inventory_full:
 not_enough_gils:
         menu_window(5, 10, 16, 4)
         move_to(6, 11)
-        .text "Vous n\'avez pas"
+        .text "Pas assez"
         .db 1
         move_to(6, 13)
         .text "de Gils."
