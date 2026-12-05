@@ -8,10 +8,10 @@ And everyone who stands up to him ends up
 like Cid...[end]</sn:string>
 <sn:string index="2">Lord Cecil!
 Avenge the King![end]</sn:string>
-<sn:string index="3">Teaching soldiers the dark sword! What is the King thinking![end]</sn:string>
+<sn:string index="3">Teaching soldiers the Dark Sword! What is the King thinking![end]</sn:string>
 <sn:string index="4">The King has done us so much harm...
 It's as if he's become a different man![end]</sn:string>
-<sn:string index="5">So you were that dark knight!
+<sn:string index="5">So you were that Dark Knight!
 Look how splendid you are now![end]</sn:string>
 <sn:string index="6">Meddling with Mist is bound to bring
 trouble![end]</sn:string>
@@ -21,10 +21,10 @@ I hear he's looking into something.[new]
 He must be at the inn...[end]</sn:string>
 <sn:string index="8">I hear the King had been replaced by a monster.
 And he has no heir, either...[end]</sn:string>
-<sn:string index="9">Whoa, a dark knight!
+<sn:string index="9">Whoa, a Dark Knight!
 Scary!
 But kind of cool...[end]</sn:string>
-<sn:string index="10">I wonder if that dark knight is really
+<sn:string index="10">I wonder if that Dark Knight is really
 dead...
 I kind of liked him![end]</sn:string>
 <sn:string index="11">So it really was you, Lord Cecil!
@@ -35,14 +35,14 @@ into the castle.
 But it's sealed now.[end]</sn:string>
 <sn:string index="13">It's the first time since Baron was
 founded that it has no king...[end]</sn:string>
-<sn:string index="14">The dark knight!
+<sn:string index="14">The Dark Knight!
 I-I never said a word against the King!
 I know, I'll show you something nice![new]
 Okay?[end]</sn:string>
 <sn:string index="15">The King has been really harsh lately...
 And I'm not allowed to dance.
 Disappointed?[end]</sn:string>
-<sn:string index="16">So you were that dark knight!
+<sn:string index="16">So you were that Dark Knight!
 I never knew you were so handsome!
 Come on, let's dance![end]</sn:string>
 </sn:area>
@@ -117,7 +117,7 @@ back.[end]</sn:string>
 <sn:string index="15">This doesn't mean that I've forgiven you![end]</sn:string>
 <sn:string index="16">Eek!
 It's Baron's...
-dark knight!![end]</sn:string>
+Dark Knight!![end]</sn:string>
 <sn:string index="17">Eek!
 You're going to become a Paladin?
 You're joking, right?[end]</sn:string>
@@ -263,7 +263,7 @@ Who the hell are you!?[end]</sn:string>
 <sn:area id="13">
 <sn:string index="0">[bold]Cid[normal]: [italic]Zzz...Zzz...[/italic]
 I've finished the new model engine!
-snort...snort...[end]</sn:string>
+[italic]snort...snort...[/italic][end]</sn:string>
 <sn:string index="1">Dad pulled another all-nighter!
 He still thinks he's young...
 Please say something to him, Lord Cecil.[new]
@@ -374,7 +374,7 @@ Please visit us again![end]</sn:string>
 <sn:string index="0">What do you want this time!?[end]</sn:string>
 <sn:string index="1">Mt. Ordeals?
 Going there is pointless![end]</sn:string>
-<sn:string index="2">Never forgive Baron for taking our crystal and our people![end]</sn:string>
+<sn:string index="2">Never forgive Baron for taking our Crystal and our people![end]</sn:string>
 <sn:string index="3">I can't believe you...
 You've become...[end]</sn:string>
 <sn:string index="4">Our friends!
@@ -698,7 +698,7 @@ don't want to turn airships into killing
 machines![new]
 The townsfolk are puzzled too...[new]
 In any case, you be careful now, hear!
-Your dark sword will finish off a Phantom
+Your Dark Sword will finish off a Phantom
 in one blow![new]
 I'm going home.
 I haven't been home lately, and my
@@ -893,7 +893,7 @@ Come on, it's this way![end]</sn:string>
 <sn:string index="15">[bold]King Baron[normal]: Indeed!
 I am one of Golbez's Elemental Lords,
 Cagnazzo of Water![end]</sn:string>
-<sn:string index="16">Received the Bomb Ring.[end]</sn:string>
+<sn:string index="16">You received the Bomb Ring![end]</sn:string>
 </sn:area>
 
 <sn:area id="45">
@@ -1211,7 +1211,7 @@ There should be a ship waiting for you
 there.[end]</sn:string>
 <sn:string index="6">[bold]Cecil[normal]: I guess I'll take a nap in the
 King's bed![end]</sn:string>
-<sn:string index="7">Received Deathbringer![end]</sn:string>
+<sn:string index="7">You received Deathbringer![end]</sn:string>
 </sn:area>
 
 <sn:area id="80">
@@ -1259,13 +1259,13 @@ He's...[end]</sn:string>
 that...
 Oh, I've got something in my eye...[end]</sn:string>
 <sn:string index="5">Honestly, how pathetic! Go give him a good whack with this and knock some sense into him![end]</sn:string>
-<sn:string index="6">Received the Frying Pan of Love![end]</sn:string>
+<sn:string index="6">You received the Frying Pan of Love![end]</sn:string>
 <sn:string index="7">What?
 My husband's in the underworld?[end]</sn:string>
 <sn:string index="8">Oh, thanks for coming all this way.
 This is all I've got to thank you with, but
 it should come in handy somehow.[end]</sn:string>
-<sn:string index="9">Received the Cleaver![end]</sn:string>
+<sn:string index="9">You received the Cleaver![end]</sn:string>
 <sn:string index="10">Don't worry about me!
 Tell him to hurry up, get well and get
 back to fighting![end]</sn:string>
@@ -1389,7 +1389,7 @@ I'll take you to Rosa.[end]</sn:string>
 </sn:area>
 
 <sn:area id="88">
-<sn:string index="0">Lord Edward needs complete rest.
+<sn:string index="0">Prince Edward needs complete rest.
 Me?
 I'm a nurse.
 The doctor's over there.[end]</sn:string>
@@ -1965,10 +1965,10 @@ story![end]</sn:string>
 searching for!
 All right, I'll give you a little bit of this
 ore![new]
-Received Adamantite![music][0x29][delay][0x28][end]</sn:string>
+You received Adamantite![music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="3">Th...this is...the legendary Pink Tail!
 All right, I'll give you this too!
-Received Adamant Armor![music][0x29][delay][0x28][end]</sn:string>
+You received Adamant Armor![music][0x29][delay][0x28][end]</sn:string>
 </sn:area>
 
 <sn:area id="161">
@@ -2487,21 +2487,21 @@ Potions, Antidotes, and Tents![end]</sn:string>
 <sn:string index="2">Hi-ho!
 The castle's been in an uproar lately...
 did something happen?[end]</sn:string>
-<sn:string index="3">Y'all came from the surface?
-So there really is a surface world after
+<sn:string index="3">Y'all came from the upper world?
+So there really is an upper world after
 all![end]</sn:string>
 <sn:string index="4">Didja know?
 They say the cave on the island to the
 northwest leads to the Land of Phantoms.
 Scary![end]</sn:string>
-<sn:string index="5">I hear that the ocean on the surface is
+<sn:string index="5">I hear that the ocean in the upper world is
 blue.
 Creepy![end]</sn:string>
 </sn:area>
 
 <sn:area id="258">
 <sn:string index="0">This is the house of the best blacksmith
-in the world, Master Kukuro, Lali.[end]</sn:string>
+in the world, Master Kokkol, Lali.[end]</sn:string>
 <sn:string index="1">The Master's lost his will to work and
 does nothing but sleep, Lali.[end]</sn:string>
 <sn:string index="2">The Master's full of life again, Lali![end]</sn:string>
@@ -2571,7 +2571,7 @@ Glad you're all right![end]</sn:string>
 <sn:string index="3">King Giott's waiting for you![end]</sn:string>
 <sn:string index="4">We're the rescue team!
 We may not look it, but we're girls![end]</sn:string>
-<sn:string index="5">The other day the hole to the surface caved in! What a mess! That's when we rescued some weird old man.[new] He's in bed in the infirmary now.[end]</sn:string>
+<sn:string index="5">The other day the hole to the upper world caved in! What a mess! That's when we rescued some weird old man.[new] He's in bed in the infirmary now.[end]</sn:string>
 <sn:string index="6">I'm Luca!
 My dolls have disappeared.
 Have you seen them?[end]</sn:string>
@@ -2639,7 +2639,7 @@ The fate of everything is in your hands![end]</sn:string>
 <sn:string index="11">They say that necklace is a keepsake
 from her late mother, the Queen.[end]</sn:string>
 <sn:string index="12">Near the Sealed Cave is the continent of
-Tomera where more dwarves live!
+Tomra where more dwarves live!
 But we can't get there because of the
 lava![end]</sn:string>
 <sn:string index="13">If you can fly, you should be able to go

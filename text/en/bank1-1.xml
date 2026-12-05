@@ -4,7 +4,7 @@
 
 <sn:pointer id="1">Received [item]![end]</sn:pointer>
 
-<sn:pointer id="2">You receive [gils] Gil![end]</sn:pointer>
+<sn:pointer id="2">Received [gils] Gil![end]</sn:pointer>
 
 <sn:pointer id="3">Monsters![end]</sn:pointer>
 
@@ -95,7 +95,7 @@ We are about to arrive at Baron.[new]
 Captain as well...[new]
 [bold]Soldier[normal]: Even if we were ordered to do
 so...[new]
-[bold]Soldier[normal]: Taking the crystal from innocent
+[bold]Soldier[normal]: Taking the Crystal from innocent
 people is...[end]</sn:pointer>
 
 <sn:pointer id="33">[bold]Soldier[normal]: But Captain![new]
@@ -150,7 +150,7 @@ grown distrustful of you...[new]
 [bold]King Baron[normal]: Truly?
 Well done, Captain of the Guards!
 Thank you for letting me know!
-But all that matters is the crystal...[new]
+But all that matters is the Crystal...[new]
 Call in Cecil.[new]
 [bold]Beigan[normal]: Yes, my liege.[end]</sn:pointer>
 
@@ -159,10 +159,10 @@ awaits.
 Please enter.[end]</sn:pointer>
 
 <sn:pointer id="43">[bold]King Baron[normal]: Well done, Cecil.
-So, where is the crystal?[new]
+So, where is the Crystal?[new]
 [bold]Cecil[normal]: My lord, I have it.[end]</sn:pointer>
 
-<sn:pointer id="44">You gave the King the Water Crystal.[end]</sn:pointer>
+<sn:pointer id="44">You handed over the Water Crystal to the King.[end]</sn:pointer>
 
 <sn:pointer id="45">[bold]Beigan[normal]: Hmm...It appears to be genuine.[new]
 [bold]King Baron[normal]: Excellent!
@@ -626,7 +626,7 @@ children![end]</sn:pointer>
 Don't be falling for me now![end]</sn:pointer>
 
 <sn:pointer id="118">[bold]Cecil[normal]: King Giott.
-Where is the crystal in this castle?[new]
+Where is the Crystal in this castle?[new]
 [bold]Giott[normal]: Truth be told, it's in a secret room
 behind this very throne!
 Nobody's touching it while I still draw
@@ -647,7 +647,7 @@ airships...[end]</sn:pointer>
 <sn:pointer id="123">[bold]King Fabul[normal]: Yang, you're back![new]
 [bold]Yang[normal]: Yes, sire. Your Majesty, a man
 called Golbez is mobilizing the forces of Baron
-to take our crystal![new]
+to take our Crystal![new]
 [bold]King Fabul[normal]: What!?
 Can this be so?[new]
 [bold]Yang[normal]: These people came to let us
@@ -669,7 +669,7 @@ attacked...[new]
 Fabul.[new]
 [bold]King Fabul[normal]: Prince Edward![new]
 [bold]Edward[normal]: Damcyan has already been
-attacked and our crystal stolen!
+attacked and our Crystal stolen!
 My father... my mother... the woman I
 loved... all gone...![new]
 Would you have Fabul share Damcyan's
@@ -727,7 +727,7 @@ We'll draw the enemy in here and...[end]</sn:pointer>
 
 <sn:pointer id="137">[bold]Yang[normal]: The door is locked!
 We've got to hold them here![new]
-[bold]Cecil[normal]: Where's the crystal?![new]
+[bold]Cecil[normal]: Where's the Crystal?![new]
 [bold]Yang[normal]: Up above![end]</sn:pointer>
 
 <sn:pointer id="138">[bold]Yang[normal]: What are you doing!?[new]
@@ -796,7 +796,7 @@ longer, Cecil![end]</sn:pointer>
 [bold]Edward[normal]: Thank you, Rydia.
 But Rosa... has been kidnapped...[new]
 [bold]Yang[normal]: ...We couldn't protect the
-crystal...[new]
+Crystal...[new]
 [bold]Cecil[normal]: Rosa...[end]</sn:pointer>
 
 <sn:pointer id="154">[bold]Rydia[normal]: Hey!
@@ -1186,7 +1186,7 @@ Attack...' 'Big sister!'[end]</sn:pointer>
 [bold]Golbez[normal]: Of course she is.
 Now, give me the Crystal.[end]</sn:pointer>
 
-<sn:pointer id="237">You gave the Earth Crystal to
+<sn:pointer id="237">You handed over the Earth Crystal to
 Golbez![new]
 [bold]Cecil[normal]: Give Rosa back![new]
 [bold]Golbez[normal]: Rosa?
@@ -1203,7 +1203,7 @@ Argh![new]
 [bold]Cecil[normal]: Tellah![end]</sn:pointer>
 
 <sn:pointer id="239">[bold]Golbez[normal]: However...
-I have the crystal!
+I have the Crystal!
 We withdraw, Cain![end]</sn:pointer>
 
 <sn:pointer id="240">[bold]Cain[normal]: ...[new]
@@ -1332,7 +1332,7 @@ about.[end]</sn:pointer>
 [bold]Cain[normal]: It concerns the Crystals.[new]
 [bold]Cecil[normal]: The Earth Crystal we borrowed
 from Troia was taken too... which means
-he now has all the crystals.[new]
+he now has all the Crystals.[new]
 [bold]Cain[normal]: No, he only has four of them![new]
 [bold]Rosa[normal]: But four is all of them...[new]
 [bold]Cid[normal]: I've heard rumors about that![new]
@@ -1340,8 +1340,8 @@ he now has all the crystals.[new]
 [bold]Cain[normal]: Right...
 The Dark Crystals![end]</sn:pointer>
 
-<sn:pointer id="266">[bold]Cid[normal]: The four crystals of this world are, you might say, the crystals of the surface...[new]
-[bold]Yang[normal]: Then there are crystals of the other side...?[new]
+<sn:pointer id="266">[bold]Cid[normal]: The four Crystals of this world are, you might say, the Crystals of the surface...[new]
+[bold]Yang[normal]: Then there are Crystals of the other side...?[new]
 [bold]Cecil[normal]: So those are the Dark Crystals![new]
 [bold]Cain[normal]: Right.
 Which means Golbez has only half of them so far![new]
@@ -1356,7 +1356,7 @@ Where are they?[new]
 [bold]Cid[normal]: You'd have to dig a hole to
 get there![new]
 [bold]Cain[normal]: At any rate, Golbez said that
-when the crystals of the surface and below,
+when the Crystals of the surface and below,
 of Light and Darkness, are all gathered,[force_new]
 the way to the moon would open.[new]
 [bold]Cecil[normal]: The way to the moon?[new]
@@ -1364,7 +1364,7 @@ the way to the moon would open.[new]
 means... but this seems to be the key.
 Here, take it.[end]</sn:pointer>
 
-<sn:pointer id="267">Received the Magma Stone.
+<sn:pointer id="267">You received the Magma Stone!
 [bold]Cecil[normal]: What's this?[new]
 [bold]Cain[normal]: Held up in the right place,
 this stone apparently opens the way to
@@ -1393,7 +1393,7 @@ still safe?[new]
 [bold]Giott[normal]: Unfortunately, they've already
 gotten two of the four.[new]
 [bold]Yang[normal]: So we were too late...[new]
-[bold]Giott[normal]: But the crystal in this castle is still
+[bold]Giott[normal]: But the Crystal in this castle is still
 safe.
 Our Dwarf tanks managed to drive them back.[new]
 [bold]Rosa[normal]: So those were your tanks
@@ -1431,14 +1431,14 @@ a present!'
 day.
 But the one who cast Meteor is gone now.[new]
 In return for that day, I will tell you
-why I gather the crystals.[force_new]
+why I gather the Crystals.[force_new]
 Light and Darkness together, eight
-crystals...[new]
+Crystals...[new]
 They are the key that revives the Tower
 of Babil, the sealed way to the moon.[force_new]
 On the moon, they say, lies a power
 beyond our understanding.[new]
-This crystal makes seven...
+This Crystal makes seven...
 Only one remains.
 And I have you to thank for it.[new]
 It would be rude not to repay you.[force_new]
@@ -1481,7 +1481,7 @@ Rydia joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer
 
 <sn:pointer id="281">'I will...not...die!'[end]</sn:pointer>
 
-<sn:pointer id="282">[bold]Cecil[normal]: He took the crystal![end]</sn:pointer>
+<sn:pointer id="282">[bold]Cecil[normal]: He took the Crystal![end]</sn:pointer>
 
 <sn:pointer id="283">Do you have the permission of the
 Clerics?[end]</sn:pointer>
@@ -1602,7 +1602,7 @@ All of them... all of them![new]
 powerful of the Elemental Lords.
 We don't know whether or not we stand
 a chance![new]
-But we have to take the crystals back
+But we have to take the Crystals back
 from them![new]
 [bold]Edge[normal]: ...Okay, okay...
 I can't say no with a pretty girl like her
@@ -1828,7 +1828,7 @@ Will you cross swords with me?[end]</sn:pointer>
 
 <sn:pointer id="339">'Cain...
 Come back, Cain...
-Bring me that crystal...'
+Bring me that Crystal...'
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
 
 <sn:pointer id="340">[bold]Cecil[normal]: Ah![new]
@@ -1897,7 +1897,7 @@ You're pretty cute yourself![end]</sn:pointer>
 
 <sn:pointer id="354">[bold]Edge[normal]: Awright!
 Let's go take Golbez down![new]
-[bold]Rydia[normal]: We're getting the crystals
+[bold]Rydia[normal]: We're getting the Crystals
 back![new]
 [bold]Edge[normal]: I know, I know!
 Come on, let's go![end]</sn:pointer>
@@ -1909,7 +1909,7 @@ I avenged you![end]</sn:pointer>
 
 <sn:pointer id="356">[bold]Giott[normal]: Oh, we've been waiting for you![end]</sn:pointer>
 
-<sn:pointer id="357">[bold]Giott[normal]: So, did you get the crystals back?[new]
+<sn:pointer id="357">[bold]Giott[normal]: So, did you get the Crystals back?[new]
 [bold]Cecil[normal]: Well, the thing is...[new]
 [bold]Giott[normal]: I see...
 Golbez is trying to force open the
@@ -1988,7 +1988,7 @@ Paladin Cecil![new]
 necklace is the key that opens the
 entrance to the Sealed Cave!
 Without this, no one can enter the cave![new]
-You must protect the last crystal at all
+You must protect the last Crystal at all
 costs![end]</sn:pointer>
 
 <sn:pointer id="365">[bold]Cecil[normal]: We'll do our best![end]</sn:pointer>
@@ -2015,9 +2015,9 @@ Is he under your thumb, Rydia?[new]
 what about Golbez!?[new]
 [bold]Cecil[normal]: We defeated the Elemental
 Lords, but he has gathered all the
-crystals but the last one...[new]
+Crystals but the last one...[new]
 [bold]Rosa[normal]: We want to go get the last
-crystal, but the Enterprise is on the
+Crystal, but the Enterprise is on the
 surface.[new]
 [bold]Cain[normal]: The airship we took from the
 enemy can't fly over lava.[new]
@@ -2035,7 +2035,7 @@ Give me a hand, you lot![end]</sn:pointer>
 [bold]Cain[normal]: I'm all right...
 I've come back to my senses![end]</sn:pointer>
 
-<sn:pointer id="371">[bold]Cain[normal]: Now all the crystals
+<sn:pointer id="371">[bold]Cain[normal]: Now all the Crystals
 are gathered!
 The way to the moon will open![new]
 [bold]Edge[normal]: Wait, damn you!![end]</sn:pointer>
@@ -2049,7 +2049,7 @@ The way to the moon will open![new]
 [bold]Rydia[normal]: It's moving![new]
 [bold]Cain[normal]: This is the Sealed Cave,
 after all.
-Even with the crystal in hand, we can't
+Even with the Crystal in hand, we can't
 let our guard down![new]
 [bold]Edge[normal]: Then we'll just smash it![end]</sn:pointer>
 
@@ -2060,7 +2060,7 @@ let our guard down![new]
 
 <sn:pointer id="377">[bold]Giott[normal]: Oh!
 You've returned!
-The last crystal...[end]</sn:pointer>
+The last Crystal...[end]</sn:pointer>
 
 <sn:pointer id="378">[bold]Cecil[normal]: Well, the thing is...[new]
 [bold]Giott[normal]: What!?
@@ -2086,7 +2086,7 @@ Mysidia!
 You must hurry to Mysidia![new]
 [bold]Rosa[normal]: But the way to the surface is
 closed![new]
-[bold]Edge[normal]: And with all the crystals
+[bold]Edge[normal]: And with all the Crystals
 gathered we can't get near the Tower of
 Babil![end]</sn:pointer>
 
@@ -2351,7 +2351,7 @@ What's this?[end]</sn:pointer>
 
 <sn:pointer id="441">[bold]Soldier[normal]: We of the Red Wings are a proud airship corps! And here we are, robbing the defenseless![end]</sn:pointer>
 
-<sn:pointer id="442">You got the Earth Crystal![music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="442">You received the Earth Crystal![music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="443">[bold]Cid[normal]: It's okay...
 They've got me and the Enterprise!
@@ -2371,7 +2371,7 @@ Elf...[end]</sn:pointer>
 [bold]Edward[normal]: In my place...
 Please take it...[end]</sn:pointer>
 
-<sn:pointer id="446">You got the Whisperweed.[end]</sn:pointer>
+<sn:pointer id="446">You received the Whisperweed![end]</sn:pointer>
 
 <sn:pointer id="447">[bold]Cecil[normal]: I have it here!
 Where's Rosa!?[new]
@@ -2457,9 +2457,9 @@ became a means to feed greed.[force_new] The country of
 Baron became the world's strongest
 military power through its squadron, the Red Wings...[force_new] But why would
 such a powerful country seek
-out the crystals?[force_new] And why
+out the Crystals?[force_new] And why
 had so many monsters begun to appear in broad
-daylight?[force_new] The crystals shed their
+daylight?[force_new] The Crystals shed their
 light silently...[end]</sn:pointer>
 
 <sn:pointer id="465">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
@@ -2473,7 +2473,7 @@ I need to return to the surface to plate
 the hull with Mithril...
 All righty then, I'll get going![end]</sn:pointer>
 
-<sn:pointer id="467">You got the Dark Crystal![music][0x29][delay][0x24][end]</sn:pointer>
+<sn:pointer id="467">You received the Dark Crystal![music][0x29][delay][0x24][end]</sn:pointer>
 
 <sn:pointer id="468">[bold]Cecil[normal]: But...[new]
 [bold]Palom[normal]: You should know our power
@@ -2654,7 +2654,7 @@ This Tower of Babil pierces the earth,
 linking the surface and the
 underworld...[new]
 Rubicante has already moved the
-crystals to the surface![new]
+Crystals to the surface![new]
 The Dwarves will be wiped out by the
 Giant Cannon I built...
 Hya hya hyaaa![end]</sn:pointer>
