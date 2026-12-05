@@ -36,10 +36,9 @@ But it's sealed now.[end]</sn:string>
 <sn:string index="13">It's the first time since Baron was
 founded that it has no king...[end]</sn:string>
 <sn:string index="14">The dark knight!
-N-no...s-s-sir, I said nothing against
-the King!
-I...I'll dance for you.[new]
-Is that all right?[end]</sn:string>
+I-I never said a word against the King!
+I know, I'll show you something nice![new]
+Okay?[end]</sn:string>
 <sn:string index="15">The King has been really harsh lately...
 And I'm not allowed to dance.
 Disappointed?[end]</sn:string>
@@ -83,7 +82,7 @@ governs this desert.
 I hear the prince is as beautiful as a
 woman, voice and all.[end]</sn:string>
 <sn:string index="6">If you're traveling with a child, you
-should put them in the back ranks.[end]</sn:string>
+should put them in the back row.[end]</sn:string>
 </sn:area>
 
 <sn:area id="3">
@@ -186,9 +185,9 @@ It won't come off![end]</sn:string>
 <sn:area id="6">
 <sn:string index="0">This is Agart, the village of those with
 dwarven blood.[end]</sn:string>
-<sn:string index="1">According to legend, everything consists
-of a front and a back.
-Yes, this world is no exception...[end]</sn:string>
+<sn:string index="1">Village lore says everything has an
+upper side and an underside.
+Yes, even this world...[end]</sn:string>
 <sn:string index="2">Am I such a shrimp because I'm descended from dwarves?
 I wish I came from ogres...[end]</sn:string>
 <sn:string index="3">Eh?
@@ -239,8 +238,8 @@ somewhere.[end]</sn:string>
 <sn:string index="5">Mr. Cecil, want a drink?
 It's on the house!
 Make yourself at home![end]</sn:string>
-<sn:string index="6">It...it's Cecil of the Red Wings!
-I...I've done nothing wrong!
+<sn:string index="6">Oh! L-Lord Cecil of the Red Wings!
+I-I've done nothing wrong!
 I pay my taxes, too...[end]</sn:string>
 <sn:string index="7">The soldiers from the castle are doing
 whatever they please at the bar![end]</sn:string>
@@ -308,9 +307,9 @@ anywhere again![new]
 I shouldn't have let you become a White
 Mage at all.[new]
 [bold]Rosa[normal]: No, Mom!
-It was good that I did!
-Cecil's a fighter, so I can provide
-him support![new]
+I'm glad I did!
+As a White Mage, I can lend Cecil
+my strength![new]
 And you fought alongside Dad as a White
 Mage long ago![new]
 [bold]Rosa's mother[normal]: Rosa... You're right... Your late father was a fine knight, too.
@@ -353,7 +352,7 @@ really pep up business.[end]</sn:string>
 this village.
 She was delirious with fever and kept
 calling out 'Cecil, Cecil...!'[end]</sn:string>
-<sn:string index="1">So you're that Cecil who she was
+<sn:string index="1">So you're the Cecil she kept
 calling for.
 Take care of her![end]</sn:string>
 <sn:string index="2">In order to cure the desert fever, you
@@ -396,14 +395,14 @@ journey.
 Here, have a drink![end]</sn:string>
 <sn:string index="11">You a Paladin?
 Ha!
-Hell, I can be one too![end]</sn:string>
+Then even I could be one![end]</sn:string>
 <sn:string index="12">Good heavens!
 You really did it![end]</sn:string>
 <sn:string index="13">P-p-p-please forgive me![end]</sn:string>
 <sn:string index="14">P-p-p-please forgi...
 Huh?
 You're going to climb Mt. Ordeals?[end]</sn:string>
-<sn:string index="15">Wow, you surely look splendid![end]</sn:string>
+<sn:string index="15">My, what a splendid sight you are![end]</sn:string>
 <sn:string index="16">[bold]Cecil[normal]: Ack![end]</sn:string>
 <sn:string index="17">I slipped a little poison into your
 drink!
@@ -428,7 +427,7 @@ basis of everything.[end]</sn:string>
 <sn:string index="5">T[end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
 <sn:string index="7">The Village Elder forgives everything.
-But I will not forgive you...[end]</sn:string>
+But I can't bring myself to forgive you...[end]</sn:string>
 <sn:string index="8">If you become a Paladin, I will trust you.[end]</sn:string>
 <sn:string index="9">We'll try to trust you too![end]</sn:string>
 <sn:string index="10">This is the House of Prayer.
@@ -520,7 +519,7 @@ Get out of here![end]</sn:string>
 
 <sn:area id="25">
 <sn:string index="0">Next time, I want a fur coat.[end]</sn:string>
-<sn:string index="1">Sir, do you have enough money?
+<sn:string index="1">Got enough money, friend?
 It gets pretty expensive from here on.[end]</sn:string>
 <sn:string index="2">This old man talks of nothing but old war
 stories!
@@ -538,7 +537,7 @@ I'll buy you whatever you want![end]</sn:string>
 </sn:area>
 
 <sn:area id="26">
-<sn:string index="0">Kya!
+<sn:string index="0">Eek!
 Stay out of the dressing room![end]</sn:string>
 <sn:string index="1">T[end]</sn:string>
 <sn:string index="2">Welcome.
@@ -574,11 +573,11 @@ They can only land in forests,
 unfortunately.[end]</sn:string>
 <sn:string index="1">Black Chocobos always remember their
 way back home, and will return there.
-But, after all, since they're feral animals,
-they run away after only one trip.[end]</sn:string>
+But they're wild things, so they run
+off after one round trip.[end]</sn:string>
 <sn:string index="2">New Chocobo Species Discovered! Black
 Chocobos! -Troia Newspaper[end]</sn:string>
-<sn:string index="3">Kyun, Kyun[end]</sn:string>
+<sn:string index="3">Kweee... kweee...[end]</sn:string>
 <sn:string index="4">T[end]</sn:string>
 <sn:string index="5">Chocobos are cute, but...
 phew... they kinda stink![end]</sn:string>
@@ -704,15 +703,14 @@ in one blow![new]
 I'm going home.
 I haven't been home lately, and my
 daughter's been nagging me about it![end]</sn:string>
-<sn:string index="13">Have you seen our boss, Cid
-around?[new]
+<sn:string index="13">Have you seen our boss,
+Cid?[new]
 He went off thinking about
 God-knows-what, leaving the airship
 maintenance to us.[end]</sn:string>
 <sn:string index="14">Boss!
 And Mr. Cecil too![end]</sn:string>
-<sn:string index="15">Looks like Boss is acting same as usual,
-doesn't it?[end]</sn:string>
+<sn:string index="15">I bet the boss is the same as ever![end]</sn:string>
 <sn:string index="16">Man, another all-nighter today...[new]
 Ah!
 D...don't tell the boss!
@@ -798,8 +796,8 @@ king lately...[end]</sn:string>
 <sn:string index="1">Lord Cecil!
 Please take the throne![end]</sn:string>
 <sn:string index="2">I don't like that Beigan one bit![end]</sn:string>
-<sn:string index="3">Even without a king, Baron's
-indestructible!
+<sn:string index="3">Even without a king, Baron will
+never fall!
 But without the Red Wings...[end]</sn:string>
 <sn:string index="4">I believe in His Majesty![end]</sn:string>
 <sn:string index="5">Lord Cecil, avenge the King![end]</sn:string>
@@ -845,14 +843,14 @@ You're alive!
 You had me so worried![new]
 [bold]Cecil[normal]: Sorry...[new]
 [bold]Cid[normal]: Where's Rosa!?
-She ran after you...[new]
+She ran off sayin' you were alive...[new]
 [bold]Cecil[normal]: Golbez kidnapped her...[new]
 [bold]Cid[normal]: What?!
 Even though you were there to protect
 her?
 But that Golbez...[new]
-Not only is he abusin' my airships, but
-Rosa too!?[end]</sn:string>
+Usin' my airships for his dirty work,
+and now he's got Rosa too![end]</sn:string>
 <sn:string index="4">[bold]Tellah[normal]: That girl's in danger!
 Quickly, take us to the airship![end]</sn:string>
 <sn:string index="5">[bold]Cid[normal]: Who's this old geezer?[new]
@@ -913,8 +911,8 @@ Cagnazzo of Water![end]</sn:string>
 <sn:string index="7">T[end]</sn:string>
 <sn:string index="8">T[end]</sn:string>
 <sn:string index="9">T[end]</sn:string>
-<sn:string index="10">Baron's treasure is stored beyond here!
-Off limits![end]</sn:string>
+<sn:string index="10">Baron's ancestral treasures are kept
+here. No entry, please.[end]</sn:string>
 </sn:area>
 
 <sn:area id="47">
@@ -1030,15 +1028,14 @@ created from the secretions of the Antlion
 when it lays its eggs.[new]
 Its cave is to the east, but we must
 cross the shallows to get there.
-There is a Hovercraft in Damcyan that
+There is a hovercraft in Damcyan that
 can cross the shallows.[new]
 It can also cross the shoals back to
 Kaipo.[end]</sn:string>
 <sn:string index="3">We're the only survivors.
 Maybe we can retreat to Kaipo...[new]
-We can use the hovercraft and go
-through the shallows by the west shore
-to get there.[end]</sn:string>
+With a hovercraft, we could cross the
+shallows off the west shore, but...[end]</sn:string>
 <sn:string index="4">Perhaps we can retreat to Fabul...
 But the path to Fabul through Mt.
 Hobs has been blocked by a thick layer of
@@ -1180,8 +1177,8 @@ I want to start my training soon too![end]</sn:string>
 
 <sn:area id="79">
 <sn:string index="0">[bold]King Fabul[normal]: What a disaster...
-But we've got to reorganize and
-strengthen our defenses!
+But we must regroup and shore up
+our defenses!
 Don't worry about me.[new]
 You should get some rest for the time
 being.[end]</sn:string>
@@ -1251,8 +1248,9 @@ I'm your wife, after all![new]
 A soldier from Baron came, but I
 whacked him over the head with my
 frying pan![end]</sn:string>
-<sn:string index="2">Don't just sit around here!
-Go kill the bad guys and then return![end]</sn:string>
+<sn:string index="2">Quit loafin' around!
+Go thrash those bad guys good, then
+come home![end]</sn:string>
 <sn:string index="3">Yang is dead?
 Yeah, right!
 He's not someone who dies easily!
@@ -1262,8 +1260,8 @@ that...
 Oh, I've got something in my eye...[end]</sn:string>
 <sn:string index="5">Honestly, how pathetic! Go give him a good whack with this and knock some sense into him![end]</sn:string>
 <sn:string index="6">Received the Frying Pan of Love![end]</sn:string>
-<sn:string index="7">Yang?!
-He's underground?[end]</sn:string>
+<sn:string index="7">What?
+My husband's in the underworld?[end]</sn:string>
 <sn:string index="8">Oh, thanks for coming all this way.
 This is all I've got to thank you with, but
 it should come in handy somehow.[end]</sn:string>
@@ -1363,10 +1361,10 @@ Crystals will attain a fearsome power.[end]</sn:string>
 The Dark Elf stole it, and we don't know what to do.[end]</sn:string>
 <sn:string index="21">The Crystal's power changes depending
 on who it is that possesses it!
-If an evil person has it then it would have
-terrible repercussions![end]</sn:string>
+In evil hands, it becomes something
+terrible![end]</sn:string>
 <sn:string index="22">If the rumor that there are more than
-four Crystals is true, then there still is
+four Crystals is true, then there's still
 hope left.[end]</sn:string>
 <sn:string index="23">Troia is governed by us, the eight
 Clerics.
@@ -1402,7 +1400,7 @@ he's very weak.[end]</sn:string>
 You must save Rosa![end]</sn:string>
 <sn:string index="3">We have an injured patient here.
 Please be quiet![end]</sn:string>
-<sn:string index="4">Do my part for me too... please.[end]</sn:string>
+<sn:string index="4">Fight for me too... please.[end]</sn:string>
 <sn:string index="5">Master Tellah!? Why...? Everyone around me...[end]</sn:string>
 <sn:string index="6">Yang too...
 If...if only I were stronger...[end]</sn:string>
@@ -1474,8 +1472,8 @@ battle.[end]</sn:string>
 <sn:string index="1">The king was a monster?
 And none of us saw through it...
 We still have much to learn.[end]</sn:string>
-<sn:string index="2">Some monsters are immune to the basic
-Fire, Ice and Lit spells.
+<sn:string index="2">Some monsters are too much for basic
+Fire, Ice and Lit alone.
 It seems that there was once stronger
 magic than that...[end]</sn:string>
 <sn:string index="3">So the ancient magic Meteor did exist![end]</sn:string>
@@ -1539,7 +1537,8 @@ can leave them with the Fat Chocobo in the
 Chocobo Forest![new]
 If you smell a Chocobo, use Gysahl
 Greens![end]</sn:string>
-<sn:string index="4">The man over there is Namingway.
+<sn:string index="4">The man over there is Mr. Namingway,
+a civil servant.
 If you want to change your name, just
 ask him![end]</sn:string>
 <sn:string index="5">If you fight hopeless battles, you'll just
@@ -1719,7 +1718,7 @@ Quickly, we must go to Fabul![end]</sn:string>
 up in all this...[new]
 [bold]Cecil[normal]: This is our fight too![new]
 [bold]Edward[normal]: I'm the Prince of Damcyan.[new]
-[bold]Cecil[normal]: Rosa and I were from
+[bold]Cecil[normal]: Rosa and I served
 Baron.
 And this girl...[new]
 I was deceived by the King of Baron and
@@ -1820,7 +1819,7 @@ so it has no effect...[end]</sn:string>
 <sn:string index="10">[bold]Cid[normal]: This is now a battle of
 vengeance!
 Bring out the Enterprise![end]</sn:string>
-<sn:string index="11">[bold]Tellah[normal]: Too hasty, you two...!
+<sn:string index="11">[bold]Tellah[normal]: You rash children...!
 Hold on!
 Esuna![end]</sn:string>
 <sn:string index="12">His Majesty is angry at you.
@@ -2207,7 +2206,7 @@ loses all sense...[end]</sn:string>
 </sn:area>
 
 <sn:area id="202">
-<sn:string index="0">Hold back our Young Master...[end]</sn:string>
+<sn:string index="0">Please, stop the Young Master...[end]</sn:string>
 <sn:string index="1">Our Young Master went after Rubicante![end]</sn:string>
 <sn:string index="2">You're all right, Young Master!
 It's too dangerous to go any further
@@ -2229,7 +2228,7 @@ right now![end]</sn:string>
 <sn:area id="206">
 <sn:string index="0">The Young Master will kill the enemy for
 sure![end]</sn:string>
-<sn:string index="1">Just because the Young Master was away, the King and Queen...[end]</sn:string>
+<sn:string index="1">All because the Young Master was away... the King and Queen...[end]</sn:string>
 <sn:string index="2">I'm going to protect my mom!
 She's got my little brother or sister inside
 of her![end]</sn:string>
@@ -2269,8 +2268,8 @@ can do![end]</sn:string>
 [bold]Tellah[normal]: A white flag?[end]</sn:string>
 <sn:string index="2">[bold]Yang[normal]: Sir Cecil...[new]
 [bold]Cid[normal]: That Cain...![end]</sn:string>
-<sn:string index="3">[bold]Cecil[normal]: Let's go to Troia!
-Cid, head northwest![end]</sn:string>
+<sn:string index="3">[bold]Cecil[normal]: Let's go to Troia...
+Cid, steer northwest...![end]</sn:string>
 </sn:area>
 
 <sn:area id="209">
@@ -2398,7 +2397,7 @@ nothing but trouble![end]</sn:string>
 
 <sn:area id="236">
 <sn:string index="0">T[end]</sn:string>
-<sn:string index="1">If your journey is long, don't forget your
+<sn:string index="1">If you're traveling far, don't forget your
 Potions, Antidotes, and Tents![end]</sn:string>
 </sn:area>
 
@@ -2483,11 +2482,11 @@ Potions, Antidotes, and Tents![end]</sn:string>
 </sn:area>
 
 <sn:area id="257">
-<sn:string index="0">Hey, where did y'all come from?[end]</sn:string>
+<sn:string index="0">Well, I'll be! Where'd y'all come from?[end]</sn:string>
 <sn:string index="1">Lali-ho? Nah, 'round here it's Hi-ho![end]</sn:string>
 <sn:string index="2">Hi-ho!
-Recently there's been a lot of commotion
-at the castle... did something happen?[end]</sn:string>
+The castle's been in an uproar lately...
+did something happen?[end]</sn:string>
 <sn:string index="3">Y'all came from the surface?
 So there really is a surface world after
 all![end]</sn:string>
@@ -2517,7 +2516,7 @@ You received Excalibur![music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="6">Thanks to you, I've finally gotten back my
 will to work.[end]</sn:string>
 <sn:string index="7">Wow!
-Master could even make a sword as
+The Master even made a sword as
 powerful as this, Lali![end]</sn:string>
 </sn:area>
 
@@ -2533,8 +2532,8 @@ sword of yours better than new![end]</sn:string>
 </sn:area>
 
 <sn:area id="260">
-<sn:string index="0">There are Sylphs in the cave far to the
-northwest![end]</sn:string>
+<sn:string index="0">There's a cave way up northwest where
+fairies called Sylphs live![end]</sn:string>
 <sn:string index="1">The Sylphs are so timid!
 Even though we're nice![end]</sn:string>
 </sn:area>
@@ -2560,19 +2559,19 @@ But y'all seem to be pretty nice![end]</sn:string>
 <sn:string index="4">Nothing unusual here![end]</sn:string>
 <sn:string index="5">All fine over here too![end]</sn:string>
 <sn:string index="6">Golbez retreated![end]</sn:string>
-<sn:string index="7">Is the upper world filled with evil men?[end]</sn:string>
+<sn:string index="7">Lots of bad guys up there?[end]</sn:string>
 </sn:area>
 
 <sn:area id="264">
 <sn:string index="0">Lali-ho is the greeting of the Dwarves![end]</sn:string>
-<sn:string index="1">Everyone together now! 3-2-1!
+<sn:string index="1">All together now! One, two...
 Lali-ho![end]</sn:string>
 <sn:string index="2">Lali-ho!
 Glad you're all right![end]</sn:string>
 <sn:string index="3">King Giott's waiting for you![end]</sn:string>
 <sn:string index="4">We're the rescue team!
 We may not look it, but we're girls![end]</sn:string>
-<sn:string index="5">The other day the hole to the surface caved in! What a mess! That's when we rescued some weird old man.[new] He's in bed in the medical room now.[end]</sn:string>
+<sn:string index="5">The other day the hole to the surface caved in! What a mess! That's when we rescued some weird old man.[new] He's in bed in the infirmary now.[end]</sn:string>
 <sn:string index="6">I'm Luca!
 My dolls have disappeared.
 Have you seen them?[end]</sn:string>
@@ -2610,8 +2609,8 @@ seven Crystals?[new]
 [bold]Yang[normal]: You would have us sneak into
 the enemy's stronghold!?[new]
 [bold]Giott[normal]: Don't worry!
-I'll have our Tank Force attack the Tower!
-During the diversion, go in and grab the
+Our Tank Force will draw the enemy off!
+While they're distracted, take back the
 Crystals![new]
 Now is our only chance, while Golbez
 is gone![end]</sn:string>
@@ -2620,10 +2619,10 @@ is gone![end]</sn:string>
 [bold]Rosa[normal]: It would be quite dangerous.[new]
 [bold]Yang[normal]: But you know what they say...
 Nothing ventured, nothing gained.[new]
-[bold]Cain[normal]: Our only chance would be now
-while Golbez is elsewhere.[new]
+[bold]Cain[normal]: Now, with Golbez away, is
+our only chance.[new]
 [bold]Cecil[normal]: All right then...[end]</sn:string>
-<sn:string index="6">[bold]Cecil[normal]: We'll do it![end]</sn:string>
+<sn:string index="6">[bold]Cecil[normal]: We'll give it a try![end]</sn:string>
 <sn:string index="7">[bold]Giott[normal]: I'm counting on you!
 Under the castle is the entrance to a
 secret passage![new]
@@ -2659,8 +2658,8 @@ Promise![end]</sn:string>
 <sn:string index="0">Fat Chocobo!?
 How rude!!
 It's called the Bird God here![end]</sn:string>
-<sn:string index="1">Here a glorious bird, who will keep
-anything for you, appears![end]</sn:string>
+<sn:string index="1">A wonderful being appears here who'll
+keep anything for you![end]</sn:string>
 <sn:string index="2">Nobody is allowed past this wall without
 the King's permission![end]</sn:string>
 <sn:string index="3">You have the King's permission?
@@ -2670,7 +2669,7 @@ Then you may pass![end]</sn:string>
 <sn:area id="267">
 <sn:string index="0">Lali-ho![end]</sn:string>
 <sn:string index="1">Be careful![end]</sn:string>
-<sn:string index="2">There's a really nasty, powerful gun in
+<sn:string index="2">There's a scary-big cannon in
 the Tower of Babil![end]</sn:string>
 <sn:string index="3">The monsters in the underworld are
 strong!
@@ -2718,7 +2717,7 @@ Can you humans use them?[end]</sn:string>
 </sn:area>
 
 <sn:area id="274">
-<sn:string index="0">This is the medical room.[end]</sn:string>
+<sn:string index="0">This is the infirmary![end]</sn:string>
 <sn:string index="1">Dwarves are tough!
 But sometimes we get hurt too![end]</sn:string>
 <sn:string index="2">That man is unusually energetic for an old
@@ -2774,8 +2773,8 @@ skilled![end]</sn:string>
 
 <sn:area id="283">
 <sn:string index="0">You guys are fighting Golbez too?
-Please take the treasure here! Good luck![end]</sn:string>
-<sn:string index="1">King Giott sent his permission personally!
+Take the treasure here! Good luck![end]</sn:string>
+<sn:string index="1">King Giott gave his permission!
 Use the treasure well![end]</sn:string>
 </sn:area>
 
@@ -2832,12 +2831,12 @@ It'sh shpinnin' more and more! Now I'm really Lali-hammered![end]</sn:string>
 <sn:area id="296">
 <sn:string index="0">[bold]Doctor[normal]: Lord Rubicante, be careful.[new]
 [bold]Rubicante[normal]: Don't worry.
-The castle of Ninjas, Eblana, has already
-fallen.[new]
+Eblana and its so-called ninjutsu have
+already fallen.[new]
 I'm leaving the tower to you while I'm
 out.[end]</sn:string>
 <sn:string index="1">[bold]Doctor[normal]: Hya hya hya!
-Neither Lord Golbez nor Rubicante are
+Neither Lord Golbez nor Rubicante is
 here!
 I'm the one in charge now![new]
 [bold]Rydia[normal]: What a weirdo...[end]</sn:string>
@@ -2845,16 +2844,16 @@ I'm the one in charge now![new]
 <sn:string index="3">[bold]Cain[normal]: Heh. Rubicante isn't here!
 Do you think you can beat us?[end]</sn:string>
 <sn:string index="4">[bold]Doctor[normal]: Keee! Don't mock me!
-I may not have made it into the Elemental Lords,
-but I am Lugae, Lord Golbez's brain![new]
+I wasn't made one of the Elemental Lords,
+but they call me Lord Golbez's brain![new]
 I'll defend this Tower of Babil with my
 honor at stake![new]
 [bold]Cain[normal]: Don't make me laugh![end]</sn:string>
 <sn:string index="5">[bold]Dr. Lugae[normal]: Grr...
-I'll have my beloved son bring me your
-heads![end]</sn:string>
-<sn:string index="6">[bold]Rydia[normal]: The dwarves are going to be
-slaughtered![end]</sn:string>
+My beloved son, my own creation, will
+have your heads![end]</sn:string>
+<sn:string index="6">[bold]Rydia[normal]: The dwarves are gonna get
+hurt![end]</sn:string>
 <sn:string index="7">[bold]Yang[normal]: The Giant Cannon![end]</sn:string>
 <sn:string index="8">[bold]Cain[normal]: We've got to destroy it![end]</sn:string>
 <sn:string index="9">[bold]Lugae[normal]: Curse you!
@@ -2864,9 +2863,9 @@ really am![end]</sn:string>
 <sn:string index="11">[bold]Cecil[normal]: Oh no![new]
 [bold]Doctor[normal]: You!
 Cecil!
-Since when have you been here!?[end]</sn:string>
-<sn:string index="12">[bold]Cecil[normal]: It looks like some sort of a
-warp mechanism, but we can't use it...[end]</sn:string>
+When did you get in here!?[end]</sn:string>
+<sn:string index="12">[bold]Cecil[normal]: It looks like some sort of
+warp device, but we can't use it...[end]</sn:string>
 </sn:area>
 
 <sn:area id="297">
@@ -2883,14 +2882,14 @@ Whoops...[end]</sn:string>
 monsters you're fighting.
 If there's one you particularly like, please
 let me know which one![end]</sn:string>
-<sn:string index="3">I'm Taka, the Dot maker!
+<sn:string index="3">I'm Taka, the pixel guy!
 I'm aiming to become the legendary Super
-Dot Man.
+Pixel Dude.
 By the time this game's done, I probably
 will be![end]</sn:string>
 <sn:string index="4">Graphics -
-[bold]Ryouko Tanaka[normal]: This will be my final
-production.
+[bold]Ryouko Tanaka[normal]: This turned out to be my
+last game.
 I hope you like it![end]</sn:string>
 <sn:string index="5">Graphics -
 [bold]Hiromi Nakada[normal]: ...So basically, I'm left as
@@ -2923,14 +2922,14 @@ Well then, what should I do now?
 For some real excitement, that has to
 be the best, right!?[end]</sn:string>
 <sn:string index="1">Sound Effects -
-[bold]Akira Ueda[normal]: Aki Yama-san, Takemotchi
+[bold]Akira Ueda[normal]: Aki, Yama-san, Takemotchi,
 Shin-kun, Kazu-kun, everyone else, are
 you watching?
 I made a few sounds.[new]
 Come again![end]</sn:string>
 <sn:string index="2">Music Composition -
 [bold]Nobuo Uematsu[normal]: Hm!
-From looking at you, you hide quite a talent for music.
+Look at you... you've a hidden gift for music.
 Shall I teach you to play this clarinet
 from distant lands?[end]</sn:string>
 <sn:string index="3">Sound Effects -
@@ -3008,8 +3007,8 @@ Return to the moon![end]</sn:string>
 But it doesn't look like we're gonna get
 to!
 We're counting on you, bro![end]</sn:string>
-<sn:string index="2">You've become such a fantastic Paladin!
-We really weren't mistaken in helping you
+<sn:string index="2">You've become such a splendid Paladin!
+We were right to do what we did
 back then![end]</sn:string>
 <sn:string index="3">The fate of everything living on this Earth
 rests with you![end]</sn:string>
@@ -3017,10 +3016,10 @@ rests with you![end]</sn:string>
 <sn:string index="5">It appears it is your destiny to confront
 this.
 I pray for your safety![end]</sn:string>
-<sn:string index="6">How come you won't take me along!
-Really...
-Listen, you!
-You come back alive![end]</sn:string>
+<sn:string index="6">Why won't ya take me along!?
+Honestly...
+Listen!
+You come back alive, y'hear![end]</sn:string>
 <sn:string index="7">Mr. Cecil, please come back safely![end]</sn:string>
 <sn:string index="8">Without you, Mr. Cecil, the boss is always grumpy![end]</sn:string>
 <sn:string index="9">Prince Edward is always thinking about
@@ -3081,8 +3080,7 @@ to you![end]</sn:string>
 <sn:string index="4">Yo, Rydia!
 What?
 Is it weird for me to talk?[end]</sn:string>
-<sn:string index="5">This is the Library of the Land of
-Phantoms.
+<sn:string index="5">This is the Library of Phantoms.
 A treasure trove of all knowledge![end]</sn:string>
 <sn:string index="6">Rydia!
 I'm so glad you've come back![end]</sn:string>
@@ -3144,7 +3142,7 @@ true nature...[end]</sn:string>
 <sn:string index="3">Phantom, Monster, Human...
 Where did they come from, and where
 are they going...
-The mystery of eternity...[end]</sn:string>
+An eternal mystery...[end]</sn:string>
 <sn:string index="4">Long, long ago, a great whale came down
 from the moon to this land...
 Now it sleeps deeply within a dragon.[end]</sn:string>
@@ -3194,9 +3192,9 @@ lend you my power![end]</sn:string>
 <sn:string index="4">The King of the Phantoms?
 No, no, I'm just an old codger![end]</sn:string>
 <sn:string index="5">Then I shall test your power![end]</sn:string>
-<sn:string index="6">Unfortunately then, I cannot lend you my
+<sn:string index="6">I'm sorry, but then I cannot lend you my
 power.[end]</sn:string>
-<sn:string index="7">Once you have confidence, I'll fight you
+<sn:string index="7">Once you feel ready, I'll take you on
 any time![end]</sn:string>
 </sn:area>
 
@@ -3214,8 +3212,8 @@ Rydia.[end]</sn:string>
 <sn:area id="323">
 <sn:string index="0">Chocobo, Shiva, Ramuh...
 All of them live here...[end]</sn:string>
-<sn:string index="1">That Ifrit!
-A hothead as usual.[end]</sn:string>
+<sn:string index="1">Bet Ifrit's still as fired up as
+ever.[end]</sn:string>
 <sn:string index="2">Just cast Float, and Titan's nothing but
 a big oaf![end]</sn:string>
 </sn:area>
@@ -3272,8 +3270,8 @@ was destroyed![new]
 <sn:string index="11">[bold]Yang[normal]: The fate of the world hangs in
 the balance!
 I cannot just lie here![new]
-[bold]Edge[normal]: This isn't a place for a
-wounded guy like you.[end]</sn:string>
+[bold]Edge[normal]: This ain't a job for the
+walking wounded.[end]</sn:string>
 <sn:string index="12">[bold]Yang[normal]: Who are you?[new]
 [bold]Edge[normal]: I'm Edge of Eblana!
 And I'm a better fighter than you![new]
@@ -3285,7 +3283,7 @@ We'll help them![end]</sn:string>
 <sn:string index="13">[bold]Yang[normal]: ?[new]
 [bold]Sylph[normal]: This person's a Summoner, right?
 She'll be able to call us!
-We'll fight in your place![new]
+We'll fight too, in Yang's place![new]
 [bold]Rydia[normal]: Pleased to meet you, Miss
 Sylph! [force_bold]Rydia learned Sylph![force_normal][music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="14">[bold]Sylph[normal]: Ah!
@@ -3373,11 +3371,11 @@ Stop![end]</sn:string>
 Phantom God!?[end]</sn:string>
 <sn:string index="1">Eh?
 You're only half...[end]</sn:string>
-<sn:string index="2">You're the first people that Lord
-Bahamut acknowledged![end]</sn:string>
+<sn:string index="2">You're the first Lord Bahamut has
+ever acknowledged![end]</sn:string>
 <sn:string index="3">You seem to bear a great destiny.[end]</sn:string>
-<sn:string index="4">You haven't been accepted by Leviathan.
-Leave now.[end]</sn:string>
+<sn:string index="4">The King of the Phantoms has not
+accepted you... Please take your leave.[end]</sn:string>
 <sn:string index="5">Your power and spirit...
 I have truly felt them.
 Rydia![new]
@@ -3409,8 +3407,8 @@ this land...
 FuSoYa is the guardian of those who
 are sleeping.[end]</sn:string>
 <sn:string index="3">Zemus is a terrible man.
-Even though he is sealed deep below the
-Earth, his evil spirit only increases...[end]</sn:string>
+Even sealed deep within this land,
+his evil spirit keeps growing...[end]</sn:string>
 <sn:string index="4">We, the eight Crystals, keep Zemus sealed.[end]</sn:string>
 <sn:string index="5">Zemus used Golbez to gather the
 Crystals of the Blue Planet and increased
@@ -3420,7 +3418,7 @@ sealing the path to the Core.[end]</sn:string>
 <sn:string index="7">The floor in our center leads to the
 Core, where Zemus lies, but...[end]</sn:string>
 <sn:string index="8">Now that the Tower of Babil is destroyed,
-Zemus's seal is broken.
+the seal Zemus raised has lifted.
 You should be able to reach him now.[end]</sn:string>
 <sn:string index="9">Sealed away below with Zemus are
 weapons of tremendous power that once
