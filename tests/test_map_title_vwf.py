@@ -92,7 +92,7 @@ def _gaps(emu) -> tuple[int, int] | None:
     return (int(ink.min()) - left, right - int(ink.max())) if len(ink) else None
 
 
-@pytest.mark.parametrize("index", [19, 83, 109, 120])  # Quincaillerie, Red Cap, Salle de Musique, Système de Contrôle
+@pytest.mark.parametrize("index", [19, 83, 109, 120])  # Quincaillerie, Red Cap, Salle de Musique, Sphère centrale
 def test_a_title_is_centred_to_the_pixel(index: int) -> None:
     """Out of Mysidia and back in, the map load drawing another title: as many blank pixels on each side, give or
     take the odd one. Centred by whole tiles it was off by up to 7."""
