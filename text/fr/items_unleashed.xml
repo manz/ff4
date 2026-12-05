@@ -57,7 +57,7 @@
     <sn:fixed>[0x3a]Fouet de feu</sn:fixed>
     <sn:fixed>[0x3a]Barbe de dragon</sn:fixed>
     <sn:fixed>[0x34]Hachette</sn:fixed>
-    <sn:fixed>[0x34]Hache des nains</sn:fixed>
+    <sn:fixed>[0x34]Hache des Nains</sn:fixed>
     <sn:fixed>[0x34]Tueur d'ogres</sn:fixed>
     <sn:fixed>[0x30]Dague de mithril</sn:fixed>
     <sn:fixed>[0x30]Dague dansante</sn:fixed>
@@ -105,7 +105,7 @@
     <sn:fixed>[0x3b]Bouclier de feu</sn:fixed>
     <sn:fixed>[0x3b]Bouclier de glace</sn:fixed>
     <sn:fixed>[0x3b]Bouclier diamant</sn:fixed>
-    <sn:fixed>[0x3b]Bouclier d'Egide</sn:fixed>
+    <sn:fixed>[0x3b]Bouclier d'Égide</sn:fixed>
     <sn:fixed>[0x3b]Bouclier Genji</sn:fixed>
     <sn:fixed>[0x3b]Bouclier de dragon</sn:fixed>
     <sn:fixed>[0x3b]Bouclier de cristal</sn:fixed>
@@ -133,7 +133,7 @@
     <sn:fixed>[0x3d]Armure noire</sn:fixed>
     <sn:fixed>[0x3d]Armure d'Hadès</sn:fixed>
     <sn:fixed>[0x3d]Armure démon</sn:fixed>
-    <sn:fixed>[0x3d]Armure Chevalier</sn:fixed>
+    <sn:fixed>[0x3d]Armure chevalier</sn:fixed>
     <sn:fixed>[0x3d]Armure de mithril</sn:fixed>
     <sn:fixed>[0x3d]Cotte de flammes</sn:fixed>
     <sn:fixed>[0x3d]Armure de glace</sn:fixed>
@@ -149,7 +149,7 @@
     <sn:fixed>[0x3d]Robe de lumière</sn:fixed>
     <sn:fixed>[0x3d]Robe blanche</sn:fixed>
     <sn:fixed>[0x3d]Écharpe de force</sn:fixed>
-    <sn:fixed>[0x3d]Bustier Minerva</sn:fixed>
+    <sn:fixed>[0x3d]Bustier Minerve</sn:fixed>
     <sn:fixed>[0x3d]Habit de bagnard</sn:fixed>
     <sn:fixed>[0x3d]Habit de poète</sn:fixed>
     <sn:fixed>[0x3d]Tenue de kenpo</sn:fixed>
@@ -251,7 +251,7 @@
     <sn:fixed>[0xff]Poêle d'amour</sn:fixed>
     <sn:fixed>[0xff]Queue rose</sn:fixed>
     <sn:fixed>[0xff]Clé de Lugeie</sn:fixed>
-    <sn:fixed>[0xff]Matière sombre</sn:fixed>
+    <sn:fixed>[0xff]Matière noire</sn:fixed>
     <sn:fixed>[0xff]Scénario 0015</sn:fixed>
     <sn:fixed>[0xff]Scénario 0016</sn:fixed>
     <sn:fixed>[0xff]--Trier--</sn:fixed>
