@@ -22,7 +22,7 @@
 <sn:fixed>Red Marshmallow</sn:fixed>
 <sn:fixed>Yellow Jelly</sn:fixed>
 <sn:fixed>Sahagin</sn:fixed>
-<sn:fixed>Lacey</sn:fixed>
+<sn:fixed>Leshy</sn:fixed>
 <sn:fixed>Chrysalis</sn:fixed>
 <sn:fixed>Goblin Cap</sn:fixed>
 <sn:fixed>Black Lizard</sn:fixed>
@@ -38,10 +38,10 @@
 <sn:fixed>Skeleton</sn:fixed>
 <sn:fixed>Cockatrice</sn:fixed>
 <sn:fixed>Gargoyle</sn:fixed>
-<sn:fixed>Ludran Baby</sn:fixed>
+<sn:fixed>Rudra Baby</sn:fixed>
 <sn:fixed>Belphegor</sn:fixed>
 <sn:fixed>Zu</sn:fixed>
-<sn:fixed>Sea Nuts</sn:fixed>
+<sn:fixed>Sea Pots</sn:fixed>
 <sn:fixed>Alligator</sn:fixed>
 <sn:fixed>Splasher</sn:fixed>
 <sn:fixed>Baron Marine</sn:fixed>
@@ -52,13 +52,13 @@
 <sn:fixed>Skull Jar</sn:fixed>
 <sn:fixed>Revenant</sn:fixed>
 <sn:fixed>Dracula Lady</sn:fixed>
-<sn:fixed>Aerapatra</sn:fixed>
+<sn:fixed>Elapatra</sn:fixed>
 <sn:fixed>Skull Dragon</sn:fixed>
 <sn:fixed>Thunder Fish</sn:fixed>
 <sn:fixed>Giga Gator</sn:fixed>
 <sn:fixed>Hydra</sn:fixed>
 <sn:fixed>Flood Worm</sn:fixed>
-<sn:fixed>Baron Elite</sn:fixed>
+<sn:fixed>Baron Guard</sn:fixed>
 <sn:fixed>Lamia</sn:fixed>
 <sn:fixed>Hell Needle</sn:fixed>
 <sn:fixed>Twin Snake</sn:fixed>
@@ -68,7 +68,7 @@
 <sn:fixed>Ogre</sn:fixed>
 <sn:fixed>Cait Sith</sn:fixed>
 <sn:fixed>Black Knight</sn:fixed>
-<sn:fixed>Centauro Knight</sn:fixed>
+<sn:fixed>Centaur Knight</sn:fixed>
 <sn:fixed>Miss Vampire</sn:fixed>
 <sn:fixed>Marionator</sn:fixed>
 <sn:fixed>Marion</sn:fixed>
@@ -86,7 +86,7 @@
 <sn:fixed>Imp</sn:fixed>
 <sn:fixed>Dream Evil</sn:fixed>
 <sn:fixed>Bomb</sn:fixed>
-<sn:fixed>Tiny Bomb</sn:fixed>
+<sn:fixed>Gray Bomb</sn:fixed>
 <sn:fixed>Chimera</sn:fixed>
 <sn:fixed>Hell Turtle</sn:fixed>
 <sn:fixed>Iron Dress</sn:fixed>
@@ -102,7 +102,7 @@
 <sn:fixed>Berserker Ogre</sn:fixed>
 <sn:fixed>Fraud Puppet</sn:fixed>
 <sn:fixed>Bloody Bat</sn:fixed>
-<sn:fixed>Alcheny</sn:fixed>
+<sn:fixed>Arachne</sn:fixed>
 <sn:fixed>Flame Knight</sn:fixed>
 <sn:fixed>Machine Cannon</sn:fixed>
 <sn:fixed>Remedy Bomb</sn:fixed>
@@ -111,7 +111,7 @@
 <sn:fixed>Last Arm</sn:fixed>
 <sn:fixed>Coeurl</sn:fixed>
 <sn:fixed>Machine Dragon</sn:fixed>
-<sn:fixed>Arachne</sn:fixed>
+<sn:fixed>Alraune</sn:fixed>
 <sn:fixed>Practy</sn:fixed>
 <sn:fixed>Undergrounder</sn:fixed>
 <sn:fixed>Abyss Worm</sn:fixed>
@@ -154,7 +154,7 @@
 <sn:fixed>Dark Mage</sn:fixed>
 <sn:fixed>Dark Bahamut</sn:fixed>
 <sn:fixed>Prokaryote</sn:fixed>
-<sn:fixed>Tidarian</sn:fixed>
+<sn:fixed>Tidaliathan</sn:fixed>
 <sn:fixed>Blue Dragon</sn:fixed>
 <sn:fixed>Gold Dragon</sn:fixed>
 <sn:fixed>Thunder Dragon</sn:fixed>

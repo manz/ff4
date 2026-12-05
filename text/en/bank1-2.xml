@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <sn:script xmlns:sn="http://snes.ninja/ScriptNS">
-<sn:pointer id="0">A mysterious force surrounds the area.
+<sn:pointer id="0">A special barrier protects this place.
 You may use a Tent or Cottage, and save
 your game.[end]</sn:pointer>
 
@@ -10,7 +10,7 @@ He had such fantastic powers, yet he let
 an evil heart lead him astray...[new]
 [bold]Edge[normal]: Yahoo!![end]</sn:pointer>
 
-<sn:pointer id="2">[bold]FuSoYa[normal]: Oh, you came![end]</sn:pointer>
+<sn:pointer id="2">[bold]FuSoYa[normal]: Ah, you've come too![end]</sn:pointer>
 
 <sn:pointer id="3">[bold]Rydia[normal]: This is horrible...[new]
 [bold]Edge[normal]: Damn it all!![end]</sn:pointer>
@@ -18,12 +18,12 @@ an evil heart lead him astray...[new]
 <sn:pointer id="4">[bold]Rydia[normal]: Can't...can't we do anything?[new]
 [bold]Cecil[normal]: What's that!?[end]</sn:pointer>
 
-<sn:pointer id="5">[bold]Cid[normal]: As long as I'm here, you've got
+<sn:pointer id="5">[bold]Cid[normal]: Now that I'm here, you've got
 nothing to worry about!
-Pedal to the metal, boys!![end]</sn:pointer>
+Full throttle!![end]</sn:pointer>
 
 <sn:pointer id="6">[bold]Edward[normal]: Cecil!
-I'll show you the courage that you taught
+Look at the courage you all taught
 me![end]</sn:pointer>
 
 <sn:pointer id="7">[bold]Edge[normal]: We're too late!
@@ -69,8 +69,8 @@ back...
 Kill me![end]</sn:pointer>
 
 <sn:pointer id="15">[bold]Cain[normal]: ...Then I'm going too.
-I have a score I have to settle with this
-Zemus![end]</sn:pointer>
+I've a score to settle with this Zemus,
+whoever he is![end]</sn:pointer>
 
 <sn:pointer id="16">[bold]Cain[normal]: Rosa...[new]
 [bold]Rosa[normal]: Golbez came back to his senses
@@ -96,7 +96,7 @@ Do you want to die?![end]</sn:pointer>
 [bold]Edge[normal]: It stopped![end]</sn:pointer>
 
 <sn:pointer id="23">[bold]Golbez[normal]: How dare you stop the Giant!![new]
-[bold]FuSoYa[normal]: You!![end]</sn:pointer>
+[bold]FuSoYa[normal]: You![end]</sn:pointer>
 
 <sn:pointer id="24">[bold]Golbez[normal]: Who are you!?[new]
 [bold]FuSoYa[normal]: You!
@@ -139,7 +139,7 @@ Zemus...!![end]</sn:pointer>
 <sn:pointer id="28">[bold]FuSoYa[normal]: Wait![end]</sn:pointer>
 
 <sn:pointer id="29">[bold]FuSoYa[normal]: Zemus is also of our race!
-I'll come with you...!![end]</sn:pointer>
+I'll come with you...![end]</sn:pointer>
 
 <sn:pointer id="30">[bold]Golbez[normal]: Farewell, Cecil...[end]</sn:pointer>
 
@@ -227,7 +227,7 @@ the Phantoms![new]
 [bold]Cecil[normal]: Rydia...
 All right...
 Let's go!
-Into our fight![end]</sn:pointer>
+This is our fight![end]</sn:pointer>
 
 <sn:pointer id="46">[bold]Cecil[normal]: Rosa and Rydia, you
 stay here.
@@ -250,7 +250,7 @@ Ship![end]</sn:pointer>
 <sn:pointer id="51">'I am...perfect dark matter...
 Zemus's hatred, grown beyond measure...'[end]</sn:pointer>
 
-<sn:pointer id="52">[bold]Cecil[normal]: Br...brother...![end]</sn:pointer>
+<sn:pointer id="52">[bold]Cecil[normal]: B-brother...![end]</sn:pointer>
 
 <sn:pointer id="53">[bold]Cecil[normal]: Zeromus...!
 I can't...
@@ -283,8 +283,8 @@ disobey the King's orders...[new]
 bring back the people who died.[new]
 [bold]Cecil[normal]: ...[new]
 [bold]Village Elder[normal]: However...
-I see a glimmer of a different light in you
-now.[new]
+I see a glimmer of light in you now,
+unlike that dark armor of yours.[new]
 It might be worth listening to what you
 have to say.[new]
 [bold]Cecil[normal]: I'm fighting Golbez, the
@@ -297,7 +297,7 @@ trial set before you.[new]
 But as long as you rely on the Dark
 Sword, not only will you fail to defeat
 true evil...[force_new]
-your own heart may be stained by evil
+but your own heart may be stained by evil
 at any moment.[new]
 If you wish to fight with a good heart,
 go to Mt. Ordeals in the east.
@@ -324,7 +324,7 @@ I'll send mages with you.[new]
 Palom!
 Porom![end]</sn:pointer>
 
-<sn:pointer id="58">'Welcome!'[end]</sn:pointer>
+<sn:pointer id="58">'You have done well to come!'[end]</sn:pointer>
 
 <sn:pointer id="59">[bold]Cecil[normal]: Who are you...?[new]
 [bold]Old Man[normal]: I am FuSoYa, guardian of
@@ -388,7 +388,7 @@ of the Blue Planet, and she bore him two
 children...[force_new]
 One of them...is you.[end]</sn:pointer>
 
-<sn:pointer id="62">[bold]Apprentices[normal]: Yes sir![end]</sn:pointer>
+<sn:pointer id="62">[bold]Apprentices[normal]: Yes, sir![end]</sn:pointer>
 
 <sn:pointer id="63">[bold]Cecil[normal]: !!
 Me...?
@@ -398,7 +398,7 @@ Ordeals was...[new]
 It was KluYa's spirit...[force_new]
 I see now...you look so much like KluYa...
 when he was young...[new]
-[bold]Cecil[normal]: That voice was... my father...![new]
+[bold]Cecil[normal]: That voice... was Father...![new]
 [bold]FuSoYa[normal]:[force_new] KluYa gave you his power to
 stop Zemus's scheme.
 We must stop Zemus![force_new]
@@ -458,7 +458,7 @@ I look forward to the day we meet
 again.[end]</sn:pointer>
 
 <sn:pointer id="73">[bold]Golbez[normal]: May I...
-May I go with you?[new]
+come with you as well?[new]
 [bold]FuSoYa[normal]: You?[new]
 [bold]Golbez[normal]: Yes...
 I...can't go back.
@@ -489,7 +489,7 @@ Letting him go...[new]
 <sn:pointer id="77">[bold]Golbez[normal]: ...Farewell.[end]</sn:pointer>
 
 <sn:pointer id="78">[bold]Cecil[normal]: ...
-Farewell... ...brother![end]</sn:pointer>
+Goodbye... ...brother...![end]</sn:pointer>
 
 <sn:pointer id="79">[bold]Golbez[normal]: ...Thank you...[end]</sn:pointer>
 
@@ -528,7 +528,7 @@ spend every day chasing skirts![delay][0x30][new]
 [bold]Chamberlain[normal]: Once is enough![delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="89">[bold]Edge[normal]: But, Rydia...
-There's no woman in this world as fine
+Ain't no woman in this world as fine
 as you...[delay][0x18][close_window][end]</sn:pointer>
 
 <sn:pointer id="90">[bold]Leviathan[normal]: She's quite a girl, though.[new]
@@ -553,7 +553,7 @@ all![delay][0x30][close_window][end]</sn:pointer>
 
 <sn:pointer id="95">[bold]Rydia[normal]: What matters is...the heart.[delay][0x18][close_window][end]</sn:pointer>
 
-<sn:pointer id="96">'Prince!'[delay][0xc][close_window][end]</sn:pointer>
+<sn:pointer id="96">'Your Highness!'[delay][0xc][close_window][end]</sn:pointer>
 
 <sn:pointer id="97">'Sing us the Paladin song again!' [delay][0x10]
 [bold]Edward[normal]: Sure.
@@ -566,15 +566,15 @@ Remember, you promised!'[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="99">[bold]Edward[normal]: Watch over me from the sky.[new]
 I still have the people of Damcyan...![delay][0x19]
-Be good to Tellah up there...[delay][0x18][close_window][end]</sn:pointer>
+Get along with Tellah up there...[delay][0x18][close_window][end]</sn:pointer>
 
-<sn:pointer id="100">[bold]Yang's wife[normal]: Dear...[delay][0x10][close_window][end]</sn:pointer>
+<sn:pointer id="100">[bold]Yang's wife[normal]: Hey, you...[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="101">[bold]Yang[normal]: You're a queen now!
-Stop calling me 'Dear'...![delay][0x30][new]
+Stop saying 'hey, you'...![delay][0x30][new]
 [bold]Yang's wife[normal]: Even so, I hate all that
 formal stuff![new]
-[bold]Yang[normal]: Oops!
+[bold]Yang[normal]: Ah, I must go!
 It's time for training![delay][0x40][close_window][end]</sn:pointer>
 
 <sn:pointer id="102">[bold]Former King[normal]: Now, now.
@@ -588,9 +588,8 @@ Let's get working and fix up this castle![delay][0x18][close_window][end]</sn:po
 <sn:pointer id="105">'Your Majesty!
 We're short on materials, Lali!'[delay][0x19][close_window][end]</sn:pointer>
 
-<sn:pointer id="106">[bold]Giott[normal]: The tanks!
-Scrap the tanks!
-We don't need 'em!
+<sn:pointer id="106">[bold]Giott[normal]: Bah!
+Scrap the tanks! The tanks!
 There won't be any more wars![delay][0x19][close_window][end]</sn:pointer>
 
 <sn:pointer id="107">[bold]Luca[normal]: Father!
@@ -600,7 +599,7 @@ doing![delay][0x18][close_window][end]</sn:pointer>
 <sn:pointer id="108">[bold]Giott[normal]: Good news on that front![new]
 Sir Cecil and Lady Rosa are to become
 King and Queen of Baron![new]
-[bold]Luca[normal]: Wow![delay][0x1d][new]
+[bold]Luca[normal]: Oh my![delay][0x1d][new]
 [bold]Giott[normal]: And word has come that
 they wish to invite us to the
 coronation![new]
@@ -623,7 +622,7 @@ Until then...[delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="112">'Ah!'[delay][0xa][close_window][end]</sn:pointer>
 
-<sn:pointer id="113">[bold]Corio[normal]: What's wrong?![delay][0x10][close_window][end]</sn:pointer>
+<sn:pointer id="113">[bold]Corio[normal]: What's wrong?[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="114">'This is terrible!
 The moon is...!'[delay][0x18][close_window][end]</sn:pointer>
@@ -642,14 +641,14 @@ Probably...[delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="119">[bold]Cid[normal]: What the...
 Are the two of you still here!? [delay][0x20] What
-are you doing on a day like this?![new]
+are you doing here on your big day?![new]
 [bold]Rosa[normal]: Sorry, we got carried away.[delay][0x20][close_window][end]</sn:pointer>
 
 <sn:pointer id="120">[bold]Cid[normal]: Honestly!
 You'll have more than enough time for
 lovey-dovey stuff later![new]
-Come on now, Rosa![delay][0x20] ...Oh, no, I
-mean, my Queen![delay][0x18][close_window][end]</sn:pointer>
+Come on now, Rosa![delay][0x20] ...Er, no, I
+mean, Your Majesty![delay][0x18][close_window][end]</sn:pointer>
 
 <sn:pointer id="121">[bold]Rosa[normal]: No, just call me Rosa.[delay][0x18][close_window][end]</sn:pointer>
 
@@ -668,13 +667,13 @@ You... must use it...![end]</sn:pointer>
 
 <sn:pointer id="124">[bold]Rosa[normal]: It's been so long since we last saw everyone. They should be
 coming about now!
-Cecil, hurry along![new]
+You hurry too, Cecil![new]
 [bold]Cecil[normal]: I will, Rosa.[delay][0x30][close_window][end]</sn:pointer>
 
 <sn:pointer id="125">[bold]Cecil[normal]: I did hear it...
 I'm sure of it...[delay][0x10]
 My brother's voice...[delay][0x10] He
-said...'Farewell'...[delay][0x10][close_window][end]</sn:pointer>
+said...'Goodbye'...[delay][0x10][close_window][end]</sn:pointer>
 
 <sn:pointer id="126">[bold]Edward[normal]: Anna...[delay][0x10][close_window][end]</sn:pointer>
 
@@ -688,7 +687,7 @@ only grows...[end]</sn:pointer>
 
 <sn:pointer id="130">[bold]Golbez[normal]: Zemus...
 No, Zeromus!
-You will meet your end by my hands![end]</sn:pointer>
+This time, my own hands will end you...![end]</sn:pointer>
 
 <sn:pointer id="131">[bold]FuSoYa[normal]: Be gone, Zeromus![end]</sn:pointer>
 
@@ -701,7 +700,7 @@ Come... ...into my darkness...![end]</sn:pointer>
 
 <sn:pointer id="133">[bold]Porom[normal]: Elder![end]</sn:pointer>
 
-<sn:pointer id="134">[bold]Palom[normal]: Cecil and the others...![end]</sn:pointer>
+<sn:pointer id="134">[bold]Palom[normal]: Bro and the others...![end]</sn:pointer>
 
 <sn:pointer id="135">[bold]Village Elder[normal]: Yes![end]</sn:pointer>
 
@@ -720,14 +719,13 @@ for true courage...![end]</sn:pointer>
 
 <sn:pointer id="140">[bold]Cid[normal]: We're all waiting for you!![end]</sn:pointer>
 
-<sn:pointer id="141">[bold]Giott[normal]: The earth!
-Fight for the earth![end]</sn:pointer>
+<sn:pointer id="141">[bold]Giott[normal]: For the sake of this land too![end]</sn:pointer>
 
 <sn:pointer id="142">[bold]Luca[normal]: Get back up![end]</sn:pointer>
 
 <sn:pointer id="143">'We're also praying for you!'[end]</sn:pointer>
 
-<sn:pointer id="144">'Come back alive!'[end]</sn:pointer>
+<sn:pointer id="144">'Please come back safe!'[end]</sn:pointer>
 
 <sn:pointer id="145">[bold]Village Elder[normal]: Moon...!
 Receive our prayers...!![end]</sn:pointer>
@@ -779,7 +777,7 @@ I must test your strength.
 Don't let your guard down...![end]</sn:pointer>
 
 <sn:pointer id="156">[bold]King Baron[normal]: You have become strong...
-Fight for Baron... no, fight for the world!
+I leave Baron to you... no, the world!
 I will fight alongside you as Odin![new]
 [bold]Cecil[normal]: Your Majesty! [force_bold]Rydia
 learned Odin![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
@@ -789,7 +787,7 @@ learned Odin![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 <sn:pointer id="158">[bold]Cecil[normal]: Cain![end]</sn:pointer>
 
 <sn:pointer id="159">[bold]Cecil[normal]: But that light...
-It called me... ...My son...[end]</sn:pointer>
+I'm sure it called me... 'my son'...[end]</sn:pointer>
 
 <sn:pointer id="160">[bold]Tellah[normal]: I will have vengeance![end]</sn:pointer>
 
@@ -813,7 +811,7 @@ Palom![end]</sn:pointer>
 
 <sn:pointer id="166">[bold]Porom[normal]: Please pardon his impudence.
 I'm his twin, Porom.[new]
-[bold]Palom[normal]: Geez, letting Baron use you
+[bold]Palom[normal]: Jeez, letting Baron use you
 like that![end]</sn:pointer>
 
 <sn:pointer id="167">T[end]</sn:pointer>

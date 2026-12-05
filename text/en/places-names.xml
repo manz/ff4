@@ -19,7 +19,7 @@
     <sn:string>Inn</sn:string>
     <sn:string>Weapon Shop</sn:string>
     <sn:string>Armor Shop</sn:string>
-    <sn:string>Tool Shop</sn:string>
+    <sn:string>Item Shop</sn:string>
     <sn:string>Bar</sn:string>
     <sn:string>Camp</sn:string>
     <sn:string>Throne Room</sn:string>
@@ -33,17 +33,17 @@
     <sn:string>Hidden Room</sn:string>
     <sn:string>Training Room</sn:string>
     <sn:string>Baron Castle</sn:string>
-    <sn:string>White Magic Classroom</sn:string>
-    <sn:string>Black Magic Classroom</sn:string>
+    <sn:string>White Magic Lab</sn:string>
+    <sn:string>Black Magic Lab</sn:string>
     <sn:string>Your Room</sn:string>
     <sn:string>Town of Baron</sn:string>
     <sn:string>Underground Lake</sn:string>
-    <sn:string>Underground Channel -N.</sn:string>
+    <sn:string>Underground Channel - North</sn:string>
     <sn:string>Cave of Mist</sn:string>
     <sn:string>Village of Mist</sn:string>
     <sn:string>Rydia's House</sn:string>
     <sn:string>Oasis Village of Kaipo</sn:string>
-    <sn:string>Underground Channel -S.</sn:string>
+    <sn:string>Underground Channel - South</sn:string>
     <sn:string>Underground Waterfall</sn:string>
     <sn:string>Damcyan Castle</sn:string>
     <sn:string>Dungeon of Damcyan</sn:string>
@@ -67,7 +67,7 @@
     <sn:string>Troia Castle</sn:string>
     <sn:string>Town of Troia</sn:string>
     <sn:string>Development Room</sn:string>
-    <sn:string>Black Chocobo Farm</sn:string>
+    <sn:string>Black Chocobo Nursery</sn:string>
     <sn:string>Village of Agart</sn:string>
     <sn:string>Observatory</sn:string>
     <sn:string>Observation Room</sn:string>
@@ -80,18 +80,18 @@
     <sn:string>Dwarf Castle</sn:string>
     <sn:string>Back Room</sn:string>
     <sn:string>Passage to Babil</sn:string>
-    <sn:string>Mt. Ordeals -3rd Station</sn:string>
-    <sn:string>Mt. Ordeals -7th Station</sn:string>
+    <sn:string>Mt. Ordeals - 3rd Station</sn:string>
+    <sn:string>Mt. Ordeals - 7th Station</sn:string>
     <sn:string>Under Eblana Castle</sn:string>
     <sn:string>Red Cap</sn:string>
     <sn:string>Enterprise</sn:string>
     <sn:string>Magical Ship</sn:string>
     <sn:string>'King' Pub</sn:string>
-    <sn:string>Blacksmith Kukuro's Home</sn:string>
-    <sn:string>Village of Tomera</sn:string>
+    <sn:string>Blacksmith Kokkol's Home</sn:string>
+    <sn:string>Village of Tomra</sn:string>
     <sn:string>Cave of Phantoms</sn:string>
     <sn:string>Sealed Cave</sn:string>
-    <sn:string>Adamant Cave</sn:string>
+    <sn:string>Adamant Isle Cave</sn:string>
     <sn:string>Dwarves' Military Base</sn:string>
     <sn:string>Giant Cannon</sn:string>
     <sn:string>Cave of the Phantom God</sn:string>
