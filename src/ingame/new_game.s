@@ -75,9 +75,9 @@ New-game / save-slot screen patches: text pointers to the relocated strings, win
     }
 
 
-; The save menu uses the same string.
+; The save menu ($1B47 set): vanilla's overwrite question.
     .alloc at 0x01981E {
-        load_system_menu_text_pointer(newgame.load_this_save)
+        load_system_menu_text_pointer(newgame.overwrite_save)
     }
 
 

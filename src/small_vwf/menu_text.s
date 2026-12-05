@@ -4,7 +4,7 @@ Small-VWF menu text: whole string blocks drawn in the 8-pixel VWF instead of the
 The menu text thunks (menus/system_menus_text.s) offer every string here first. A string in a `_blocks` entry uses
 the tiles at its byte offset in the block (a glyph is at most 8 px), so nothing is allocated. Blocks on screen
 together need disjoint tiles:
-  - `newgame` (load/save): $180-$1FF; `save_cancelled` $200-$21F.
+  - `newgame` (load/save): $180-$1FF; `save_cancelled` $200-$21F; `overwrite_save` $220-$23F.
   - `in_game_menu`: $370-$3FF, resident (stays under the sub-menus; a string whose first cell already shows its
     first tile is not redrawn).
   - one sub-menu at a time in $200-$2FF: `status`, `equip` $200-$2B7; `dextrality` $2B8-$2DF; `items_menu`
@@ -37,6 +37,7 @@ _BLANK_TILE := 0xFF
 
 .assert sizeof(newgame_text) <= 0x80, "newgame_text outgrows tiles $180-$1FF"
 .assert sizeof(save_cancelled_text) <= 0x20, "save_cancelled_text outgrows tiles $200-$21F"
+.assert sizeof(overwrite_save_text) <= 0x20, "overwrite_save_text outgrows tiles $220-$23F"
 .assert sizeof(in_game_menu_text) <= 0x90, "in_game_menu_text outgrows tiles $370-$3FF"
 .assert sizeof(status_text) <= 0xB8, "status_text outgrows tiles $200-$2B7"
 .assert sizeof(equip_text) <= 0xB8, "equip_text outgrows tiles $200-$2B7"
@@ -639,6 +640,7 @@ _blocks:
 ; block alloc, its size, allocator id of its first tile, attribute bits (tile id bits 8-9)
         .dw newgame_text & 0xFFFF, sizeof(newgame_text), 0x80, 0x01
         .dw save_cancelled_text & 0xFFFF, sizeof(save_cancelled_text), 0x00, 0x02
+        .dw overwrite_save_text & 0xFFFF, sizeof(overwrite_save_text), 0x20, 0x02
         .dw in_game_menu_text & 0xFFFF, sizeof(in_game_menu_text), 0x70, 0x03 | _RESIDENT_BIT
         .dw status_text & 0xFFFF, sizeof(status_text), 0x00, 0x02
         .dw equip_text & 0xFFFF, sizeof(equip_text), 0x00, 0x02

@@ -67,6 +67,19 @@ save_cancelled:
     }
 }
 
+.alloc overwrite_save_text in bank20_reloc {
+    .scope newgame {
+overwrite_save:
+; まえのデータを けしますか? ($01:E035): every save: vanilla sets $1B47 in the save menu ($01:CBC3)
+        .dw 0x006E + 2
+        .text "Effacer"
+        .db 1
+        .dw 0x00EE + 2
+        .text "celle-ci ?"
+        .db 0
+    }
+}
+
 .alloc _build_number_text in bank20_reloc {
     .scope newgame {
 build_number:
