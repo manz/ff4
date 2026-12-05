@@ -16,7 +16,6 @@ from _ff4kintsuki import (
     assert_screenshot_matches_golden,
     kss_path,
     load_emu_from_kss,
-    screenshot_picture,
     tap,
 )
 from kintsuki import Button
@@ -28,8 +27,6 @@ INVENTORY_SLOTS = 48
 VISIBLE_ROWS = 6
 SCROLL_POS = 0x7E1B2A
 CURSOR_ROW = 0x7E1B28
-PICTURE = (13, 9, 13 + 256, 9 + 224)
-LIST_BAND = (110, 224)
 DRAW_ITEM_NAME = 0x019060  # every rendered row's name goes through here
 EQUIP_ITEM_PICK = 0x01BF61  # `lda $1440,x` on A, X = picked slot * 2
 
@@ -80,64 +77,6 @@ def test_a_picks_the_item_under_the_cursor(list_emu):
     assert picked and picked[0] == slot * 2
 
 
-def test_hand_sits_on_its_row(list_emu, tmp_path):
-    tap(list_emu, Button.A, gap=90)
-    for _ in range(2):
-        tap(list_emu, Button.DOWN, gap=16)
-    list_emu.run_frames(30)
-    brightness = screenshot_picture(list_emu, tmp_path / "s.png").sum(axis=-1)
-    lit = [y for y in range(*LIST_BAND) if (brightness[y, 24:120] > 300).any()]
-    tops = [y for i, y in enumerate(lit) if i == 0 or y - lit[i - 1] > 2]
-    oam = bytes(list_emu.oam_read_range(0, 512))
-    hand = next(oam[4 * i + 1] for i in range(128) if LIST_BAND[0] <= oam[4 * i + 1] < LIST_BAND[1])
-    assert hand == tops[list_emu.read(CURSOR_ROW)] - 1
-
-
-# Vanilla's first row: top border on screen line 104 (BG4VOFS $FF98), the
-# slot one tile row below it, the name on the slot's bottom tile row.
-VANILLA_FIRST_NAME_Y = 120
-BELOW_LAST_ROW = VANILLA_FIRST_NAME_Y - 8 + VISIBLE_ROWS * 16
-# The window's bottom border is pinned on the tile row right under the
-# last visible row; past it the screen shows nothing of the list.
-BOTTOM_BORDER = (BELOW_LAST_ROW, BELOW_LAST_ROW + 8)
-BELOW_WINDOW = (BELOW_LAST_ROW + 8, 224)
-
-
-def _name_tops(emu, path, band=LIST_BAND) -> list[int]:
-    brightness = screenshot_picture(emu, path).sum(axis=-1)
-    lit = [y for y in range(*band) if (brightness[y, 24:120] > 300).any()]
-    return [y for i, y in enumerate(lit) if i == 0 or y - lit[i - 1] > 2]
-
-
-def test_rows_sit_where_vanilla_draws_them(list_emu, tmp_path):
-    tap(list_emu, Button.A, gap=90)
-    list_emu.run_frames(30)
-    assert _name_tops(list_emu, tmp_path / "s.png")[0] == VANILLA_FIRST_NAME_Y
-
-
-def test_pre_render_row_stays_hidden(list_emu, tmp_path):
-    tap(list_emu, Button.A, gap=90)
-    for _ in range(VISIBLE_ROWS + 3):
-        tap(list_emu, Button.DOWN, gap=16)
-    list_emu.run_frames(30)
-    assert _name_tops(list_emu, tmp_path / "s.png", BELOW_WINDOW) == []
-
-
-def _border_line(emu, path) -> bool:
-    """A bright horizontal line across the window inside BOTTOM_BORDER."""
-    brightness = screenshot_picture(emu, path).sum(axis=-1)
-    return any((brightness[y, 8:248] > 500).sum() > 200 for y in range(*BOTTOM_BORDER))
-
-
-@pytest.mark.parametrize("downs", [0, VISIBLE_ROWS + 3])
-def test_bottom_border_is_pinned_under_the_last_row(list_emu, tmp_path, downs):
-    tap(list_emu, Button.A, gap=90)
-    for _ in range(downs):
-        tap(list_emu, Button.DOWN, gap=16)
-    list_emu.run_frames(30)
-    assert _border_line(list_emu, tmp_path / "s.png")
-
-
 def test_list_never_halts(list_emu):
     tap(list_emu, Button.A, gap=90)
     for button in [Button.DOWN] * INVENTORY_SLOTS + [Button.UP] * INVENTORY_SLOTS + [Button.B]:
@@ -147,6 +86,8 @@ def test_list_never_halts(list_emu):
 
 @pytest.mark.parametrize("downs, name", [(0, "open"), (5, "last_row"), (14, "scrolled")])
 def test_list_golden(list_emu, downs, name):
+    """The rows where vanilla draws them, the hand on its row, the bottom border under the last row and the
+    prefetch row hidden below it."""
     tap(list_emu, Button.A, gap=90)
     for _ in range(downs):
         tap(list_emu, Button.DOWN, gap=16)
