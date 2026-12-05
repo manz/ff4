@@ -2781,7 +2781,7 @@ baleine est venue de la Lune sur cette
 terre...
 Maintenant, elle dort d'un sommeil
 profond au sein d'un dragon.[end]</sn:string>
-<sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le Dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
+<sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
 Seul celui qui saura retourner sa puissance contre lui pourra le vaincre...[end]</sn:string>
 <sn:string index="6">Il y a deux lunes...
 Mais on dit que dans les temps anciens, il
@@ -2980,7 +2980,7 @@ notre part![end]</sn:string>
 </sn:area>
 
 <sn:area id="348">
-<sn:string index="0">Que voulez-vous au Dieu des Chimères?![end]</sn:string>
+<sn:string index="0">Que voulez-vous au dieu des Chimères?![end]</sn:string>
 <sn:string index="1">Eh? Vous n'êtes qu'à moitié...[end]</sn:string>
 <sn:string index="2">Vous êtes les premiers que le seigneur Bahamut ait reconnus![end]</sn:string>
 <sn:string index="3">On dirait qu'un grand destin pèse sur vos épaules.[end]</sn:string>

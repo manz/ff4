@@ -23,6 +23,7 @@ BANNED = {  # form: why it is out, and what is written instead
     r"!\?": "shock is « ?! », never « !? »",
     r"[A-ZÀ-Ý]{4,}[ ,.!?']+[A-ZÀ-Ý]{4,}": "no shouting capitals: a katakana voice goes into the wording or a font",
     r"\[wicked\]": "the layout strips [wicked]: write [force_wicked]...[force_normal]",
+    r"(?<!Grotte du )Dieu des Chimères": "a title in prose is lower case, as « le roi des Chimères »: « le dieu des Chimères »",
     r"\[new\]\n?\[delay\]\[0x[0-9a-f]+\]\[close_window\]\[end\]": "no empty trailing window: the pause follows the text",
 }
 
@@ -37,5 +38,5 @@ def test_the_french_script_has_no_banned_form(form: str) -> None:
 def test_each_banned_form_catches_what_it_bans() -> None:
     samples = ["Ugh...", "Gugh!", "keuf", "HIC", "J'ai entendu dire qu'il", "Il est dit que", "Comme on pouvait s'y attendre",
                "une certaine chose", "impossible n'est pas français", "Hmph.", "Heh", "Wow!", "Mwa ha ha",
-               "M. Cecil", "Kukaka...", "Hyahyahya!", "Wahaha", "Kya-ho-ho", "Fufufu", "Héhé!", "Quoi!?", "CE BRUIT DÉSAGRÉABLE", "[wicked]énorme", "»[new]\n[delay][0x10][close_window][end]"]
+               "M. Cecil", "Kukaka...", "Hyahyahya!", "Wahaha", "Kya-ho-ho", "Fufufu", "Héhé!", "Quoi!?", "CE BRUIT DÉSAGRÉABLE", "[wicked]énorme", "le Dieu des Chimères", "»[new]\n[delay][0x10][close_window][end]"]
     assert all(any(re.search(form, sample) for form in BANNED) for sample in samples)
