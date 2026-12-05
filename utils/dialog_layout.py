@@ -51,6 +51,10 @@ WINDOW = Window(WINDOW_WIDTH, len(LINE_WIDTHS), line_widths=dict(enumerate(LINE_
 NEW_WINDOW = "[new]"
 ONE_TAIL = 0.5  # one sentence ending on a line under half full per window: two read as holes (in game)
 FORCE_NEW = "[force_new]"  # an editor's window turn: kept, the speaker set again
+TIMED_NEW = "[timed_new]"  # a window turn that waits for no button, timed by the [delay] before it (the ending)
+PAGE_TURNS = (FORCE_NEW, TIMED_NEW)
+CLOSE_WINDOW = "[close_window]"  # code $06: the message closes after its last [delay], no button
+TIMED_CLOSE = re.compile(r"\[delay\]\[0x[0-9a-f]+\]\s*$")  # the pause a self-closing message ends on
 LINE_BREAK = "[br]"  # an editor's line turn (TeX's \\): kept; `~` is a space no line breaks at
 CENTER = "[center]"  # opens a message whose lines are centred: code FA, a blank glyph a pixel wide
 ENDS = ("[end]", "[close_window]")
@@ -150,9 +154,9 @@ def tokenize(text: str, quoting: Quoting = QUOTING["fr"], abbreviations: tuple[s
             i += 1
             continue
         end = next((e for e in ENDS if text.startswith(e, i)), None)
-        if text.startswith(FORCE_NEW, i):
-            tokens.append(Token("PAGE", ""))
-            i += len(FORCE_NEW)
+        if turn := next((t for t in PAGE_TURNS if text.startswith(t, i)), None):
+            tokens.append(Token("PAGE", turn))
+            i += len(turn)
         elif text.startswith(LINE_BREAK, i):
             tokens.append(Token("LINE", ""))
             i += len(LINE_BREAK)
@@ -188,7 +192,7 @@ def _interrupts(text: str, i: int, quoting: Quoting) -> bool:
         (bool(_quote_at(text, i, quoting.opener)) and text[:i].rstrip()[-1:] in (".", "!", "?", "]", ""))
         or bool(SPEAKER.match(text, i))
         or bool(ANNOUNCEMENT.match(text, i))
-        or any(text.startswith(e, i) for e in (*ENDS, FORCE_NEW, LINE_BREAK))
+        or any(text.startswith(e, i) for e in (*ENDS, *PAGE_TURNS, LINE_BREAK))
     )
 
 
@@ -204,7 +208,7 @@ def _sentence(text: str, i: int, quoting: Quoting, abbreviations: tuple[str, ...
             continue
         if i >= len(text) or any(text.startswith(e, i) for e in ENDS):
             break
-        if text[i] == "[" and not text.startswith((FORCE_NEW, LINE_BREAK), i) and (close := text.find("]", i)) != -1:
+        if text[i] == "[" and not text.startswith((*PAGE_TURNS, LINE_BREAK), i) and (close := text.find("]", i)) != -1:
             sentence += text[i : close + 1]
             i = close + 1
             continue
@@ -286,7 +290,7 @@ class _Paragraphs:
             self.close(new_window=True)
         elif token.kind == "PAGE":
             if self.paragraphs:  # kept in the output, so a second layout turns there again
-                self.append(FORCE_NEW)
+                self.append(token.value)
             self.open = False
             self.new_window = True
         elif token.kind == "LINE":
@@ -377,7 +381,9 @@ class DialogLayout:
 
     def measure(self, line: str, font: int = 0) -> int:
         # The table knows `[force_new]` only with its newline: bare, it would be measured as the letters "force_new".
-        return self.metrics.measure_string(line.replace(FORCE_NEW, "").replace(LINE_BREAK, ""), font)
+        for tag in (*PAGE_TURNS, LINE_BREAK):
+            line = line.replace(tag, "")
+        return self.metrics.measure_string(line, font)
 
     def _measure_after(self, line: str, before: str) -> int:
         """`line` measured in the font in use after `before`, the message laid out ahead of it."""
@@ -408,7 +414,7 @@ class DialogLayout:
         font = self._font_after(ahead) if ahead else 0
         space, spacer = self.measure(" ", font), self.measure(SPEAKER_SPACE, font)
         named = self.metrics.measure_named
-        used = named(tags, self._font_after(before) if before else 0) + named(words.replace(FORCE_NEW, ""), font)
+        used = named(tags, self._font_after(before) if before else 0) + named(re.sub("|".join(map(re.escape, PAGE_TURNS)), "", words), font)
         room = max(0, (WINDOW_WIDTH - used) // 2)
         return tags + " " * (room // space) + SPEAKER_SPACE * (room % space // spacer) + words
 
@@ -438,7 +444,13 @@ class DialogLayout:
         laid = self._centred(laid, bool(tokens) and tokens[0].value.startswith(CENTER))
         text = f"{NEW_WINDOW}\n".join("\n".join(lines) for lines in laid) + ends
         text = re.sub(re.escape(LINE_BREAK) + r"(?!\n)", "", text)  # a line break a window turn or an end makes moot
-        return text.replace(FORCE_NEW + NEW_WINDOW, FORCE_NEW)
+        for turn in PAGE_TURNS:
+            text = text.replace(turn + NEW_WINDOW, turn)
+        if CLOSE_WINDOW in ends and TIMED_CLOSE.search(text[: -len(ends)]):
+            # a message that closes itself after a pause (the ending's vignettes) turns its windows on a timer too;
+            # one whose [close_window] opens a Yes/No prompt keeps its button turns
+            text = text.replace(NEW_WINDOW, TIMED_NEW).replace(FORCE_NEW, TIMED_NEW)
+        return text
 
 
 def dialog_layout(lang: str = "fr") -> DialogLayout:

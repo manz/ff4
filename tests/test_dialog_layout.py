@@ -291,3 +291,21 @@ def test_a_centred_name_is_placed_at_its_default_width(layout: DialogLayout) -> 
 def test_bank2_strings_are_read_with_their_area_and_index() -> None:
     script = '<sn:area id="38"><sn:string index="0">Maître Yang![end]</sn:string></sn:area>'
     assert dialog_texts(script) == [("38.0", "Maître Yang![end]")]
+
+
+def test_a_self_closing_message_turns_its_windows_on_a_timer(layout: DialogLayout) -> None:
+    """A message that ends with [close_window] waits for no button at its end, so none at its window turns either
+    (the ending's vignettes): its turns are [timed_new], and laying it out again keeps them."""
+    once = layout.layout("Ancien: Commençons.[delay][0x18] Porom: Oui.[delay][0x30][close_window][end]")
+    assert NEW_WINDOW not in once and "[timed_new]" in once
+    assert layout.layout(once) == once
+
+
+def test_a_message_the_player_closes_keeps_its_button_turns(layout: DialogLayout) -> None:
+    assert NEW_WINDOW in layout.layout("Ancien: Commençons. Porom: Oui.[end]")
+
+
+def test_a_prompt_keeps_its_button_turns(layout: DialogLayout) -> None:
+    """[close_window] with no pause before it opens a Yes/No prompt (bank1-1#397): the player still turns its pages."""
+    out = layout.layout("Voix: Partez. Caïn: Qui est là? Voix: Vous tenez donc à poursuivre?[close_window][end]")
+    assert "[timed_new]" not in out and NEW_WINDOW in out

@@ -22,3 +22,19 @@ def test_each_pointer_keeps_the_japanese_message_count(bank: str, lang: str) -> 
     mismatches = [(pointer, _ends(text), _ends(translated.get(pointer, "")))
                   for pointer, text in japanese.items() if pointer != last and _ends(text) != _ends(translated.get(pointer, ""))]
     assert mismatches == []
+
+
+def _delays(text: str) -> int:
+    return text.count("[delay]")
+
+
+@pytest.mark.parametrize("lang", ["fr", "en"])
+@pytest.mark.parametrize("bank", BANKS)
+def test_each_pointer_keeps_the_japanese_pauses(bank: str, lang: str) -> None:
+    """A [delay] moves with the « ... » to where the pause falls in the translation, never dropped or added
+    (translations_rules RULES.md §7): the same count as the Japanese, pointer by pointer."""
+    japanese, translated = pointer_texts(Path("text/jp") / bank), pointer_texts(Path("text") / lang / bank)
+    last = max(japanese, key=int)
+    mismatches = [(pointer, _delays(text), _delays(translated.get(pointer, "")))
+                  for pointer, text in japanese.items() if pointer != last and _delays(text) != _delays(translated.get(pointer, ""))]
+    assert mismatches == []
