@@ -250,6 +250,21 @@ _frame_hdma_drops:
             jsr.w update_drops_scroll_hdma
 
 _frame_hdma_done:
+; The field, treasure and drops lists' landing step waits for no vblank: the menu loop's own frame shows it, so a held
+; key slides on with no frame standing still between rows.
+            rep #0x10
+            plx
+            phx
+            sep #0x20
+            lda.l rolling_x.scroll_remaining, x
+            bne _frame_wait
+            lda.l rolling_x.menu_id, x
+            cmp.b #ROLLING_MENU_ID_DROPS + 1
+            bcs _frame_wait
+            plx
+            bra _frame_out
+
+_frame_wait:
 ; One vblank per step: the sprites, then the pending HDMA tables and VWF CHR, which would otherwise ride the menu
 ; loop's next 4 KB tilemap copy ($01:8078 hook) and run it past vblank, where the PPU drops it. No BG2 upload: no
 ; list draws there.

@@ -22,6 +22,7 @@ BATTLE_VOFS = 0x7E7F74  # the battle item list's BG3 V scroll, one word every 4 
 BATTLE_LINES = 60  # 5 rows of 12 lines
 ITEM = 0x01  # the Item command
 TREASURE_OFFSET = addr("treasure_rolling", "scroll_anim_offset")
+TREASURE_SCROLL_POS = 0x7E1BB7  # the treasure list's top row, shared with vanilla's cursor
 BG3_PAGE = 0x7ED600  # the treasure list's BG3 tilemap, sent to VRAM word $7000
 BG3_PAGE_SIZE = 0x800
 
@@ -94,6 +95,64 @@ def test_the_field_list_slides_through_rows() -> None:
     finally:
         emu.close()
     assert ({sum(bands) for bands in seen}, sorted({bands[0] for bands in seen})) == ({160}, [4, 8, 12, 16])
+
+
+def test_a_held_key_slides_the_field_list_every_frame() -> None:
+    """Once the key repeats, the list moves on every frame: the landing frame starts the next row. It stood still for
+    two frames a row (the finish frame skipped input, the start frame didn't step)."""
+    emu = _field_at_the_last_row()
+    try:
+        tops = [bands[0] for bands in _row_bands_while_scrolling(emu, FIELD_TABLE, 60)]
+    finally:
+        emu.close()
+    repeating = tops[tops.index(12, 8):]  # past the first press's row and the key repeat delay
+    assert [i for i in range(1, len(repeating)) if repeating[i] == repeating[i - 1]] == [], repeating
+
+
+def _treasure_list() -> Emu:
+    emu = load_emu_from_kss(kss_path("ff4-before-battle-inventory.kss"), settle_frames=600)
+    for button in (Button.DOWN, Button.A):
+        tap(emu, button, gap=20)
+    emu.run_frames(30)
+    return emu
+
+
+def _picture_moved(emu: Emu, button: Button, frames: int) -> list[bool]:
+    moved, before = [], bytes(emu.framebuffer()[0])
+    emu.press(0, button)
+    for _ in range(frames):
+        emu.run_frames(1)
+        now = bytes(emu.framebuffer()[0])
+        moved.append(now != before)
+        before = now
+    emu.release(0, button)
+    return moved
+
+
+def test_a_held_key_slides_the_treasure_list_with_no_pause() -> None:
+    """Held, the treasure list starts the next row as one lands. It slid a row in 3 frames, then stood still for 15
+    (the 12-frame debounce re-armed on every row)."""
+    emu = _treasure_list()
+    try:
+        moved = _picture_moved(emu, Button.DOWN, 120)
+    finally:
+        emu.close()
+    repeating = moved[80:]  # the cursor has reached the bottom row and the first press's delay is past
+    assert [i for i in range(1, len(repeating)) if not (repeating[i] or repeating[i - 1])] == [], repeating
+
+
+def test_a_tap_scrolls_the_treasure_list_one_row() -> None:
+    """A fresh press still waits the debounce: a 12-frame tap on the bottom row scrolls one row, not three."""
+    emu = _treasure_list()
+    try:
+        for _ in range(5):
+            tap(emu, Button.DOWN, gap=30)
+        before = emu.read(TREASURE_SCROLL_POS)
+        tap(emu, Button.DOWN, hold=12, gap=40)
+        after = emu.read(TREASURE_SCROLL_POS)
+    finally:
+        emu.close()
+    assert after - before == 1
 
 
 def test_the_fat_chocobo_list_slides_through_rows() -> None:
