@@ -26,7 +26,7 @@ _TREASURE_ITEM_LIST_HEIGHT := 80
 
 ; State: `treasure_rolling` at $7E:9C00, outside $1B00-$1BFF (vanilla writes past $1BEB).
 
-TREASURE_SCROLL_COOLDOWN_FRAMES := 0x0C  ; 12 frames between scrolls while DOWN/UP is held
+TREASURE_SCROLL_COOLDOWN_FRAMES := 0x0C  ; a fresh press waits 12 frames before a held key repeats
 
 _TREASURE_SCROLL_STATE_IDLE := 0
 _TREASURE_SCROLL_STATE_SCROLLING := 1

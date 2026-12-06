@@ -250,8 +250,8 @@ _frame_hdma_drops:
             jsr.w update_drops_scroll_hdma
 
 _frame_hdma_done:
-; The field list's landing step waits for no vblank: the menu loop's own frame shows it, so a held key slides on with
-; no frame standing still between rows.
+; The field, treasure and drops lists' landing step waits for no vblank: the menu loop's own frame shows it, so a held
+; key slides on with no frame standing still between rows.
             rep #0x10
             plx
             phx
@@ -259,8 +259,8 @@ _frame_hdma_done:
             lda.l rolling_x.scroll_remaining, x
             bne _frame_wait
             lda.l rolling_x.menu_id, x
-            cmp.b #ROLLING_MENU_ID_FIELD
-            bne _frame_wait
+            cmp.b #ROLLING_MENU_ID_DROPS + 1
+            bcs _frame_wait
             plx
             bra _frame_out
 

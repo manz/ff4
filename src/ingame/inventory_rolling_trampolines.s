@@ -160,10 +160,19 @@ _treasure_finish_scroll:
     rts
 
 _treasure_arm_cooldown:
-"""Reload the held-DOWN debounce after a scroll trigger fired."""
+"""
+Reload the debounce after a scroll trigger fired: a fresh press waits the repeat delay, a key held since the last
+scroll (aux set) slides on as soon as the row lands.
+"""
     sep #0x20
+    lda.w treasure_rolling.aux
+    bne _t_arm_held
+    inc.w treasure_rolling.aux
     lda.b #TREASURE_SCROLL_COOLDOWN_FRAMES
     sta.w treasure_scroll_cooldown
+    rts
+_t_arm_held:
+    stz.w treasure_scroll_cooldown
     rts
 
 _treasure_wait_vblank:
@@ -313,6 +322,12 @@ treasure_main_loop_far:
     cmp.w treasure_scroll_frame_seen
     beq _t_main_cd_done
     sta.w treasure_scroll_frame_seen
+; Up and Down both released: the next press is a fresh one.
+    lda.b 0x03
+    and #0x0C
+    bne _t_main_key_held
+    stz.w treasure_rolling.aux
+_t_main_key_held:
     lda.w treasure_scroll_cooldown
     beq _t_main_cd_done
     dec.w treasure_scroll_cooldown

@@ -147,7 +147,7 @@ menu_frame_time := 0x7E16A3
     byte slot_index
     word base_scroll
     byte hdma_enable
-    byte aux  ; per menu: sell / equip count their scroll frames here, the field list its held-key history
+    byte aux  ; per menu: sell / equip count their scroll frames here, field and treasure their held-key history
     byte scroll_state
     byte scroll_remaining
     byte scroll_direction
