@@ -224,7 +224,7 @@ Toi et moi...[end]</sn:pointer>
     <sn:pointer id="71">Cecil: Yang! Tu es sain et sauf![new]
 Yang: Toi...![new]
 Cecil: Tu ne me reconnais pas, maintenant que je suis paladin? C'est moi, Cecil![new]
-Yang: Cecil! Enfin je te trouve! Chien de traître![new]
+Yang: Cecil! Je t'ai enfin retrouvé! Chien de traître![new]
 Attaquez![new]
 Gardes: À vos ordres![end]</sn:pointer>
     <sn:pointer id="72">[bold]Cecil[normal]: Yang!
@@ -240,7 +240,7 @@ Edward... je ne sais pas...[new]
     <sn:pointer id="75">Yang: Où sommes-nous?[new]
 Cecil: À Baron. Si les soldats nous entendent, on aura des ennuis.[new]
 Montons dans la chambre préparer un plan! [force_bold]Le moine Yang a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="76">Yang: Et qui est votre compagnon?[new]
+    <sn:pointer id="76">Yang: Et qui sont vos compagnons?[new]
 Cecil: Tella, le sage. Edward et lui...[new]
 Tella: Ma fille a aimé cet homme au point d'en mourir...[new]
 Yang: Je vois... Je suis Yang, capitaine des moines de Fabul.[end]</sn:pointer>
@@ -461,8 +461,8 @@ Prends soin de Rosa![end]</sn:pointer>
     <sn:pointer id="130">«Ce sont les Ailes Rouges!»[end]</sn:pointer>
     <sn:pointer id="131">[bold]Cecil[normal]: À ce rythme, on va tous
 y passer![new]
-[bold]Yang[normal]: Retraite!
-Repli dans le château![end]</sn:pointer>
+[bold]Yang[normal]: Replions-nous dans le
+château, pour l'instant![end]</sn:pointer>
     <sn:pointer id="132">[bold]Yang[normal]: Pardonnez-moi de vous
 entraîner dans une bataille perdue
 d'avance![new]
@@ -472,7 +472,7 @@ Et rien n'est perdu![new]
 [bold]Edward[normal]: Ils... ils arrivent![end]</sn:pointer>
     <sn:pointer id="133">Yang: Bon sang! Replions-nous![end]</sn:pointer>
     <sn:pointer id="134">Cecil: La salle du trône est juste au-dessus...?![new]
-Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous allons attirer l'ennemi ici pour...[end]</sn:pointer>
+Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous allons attirer l'ennemi ici et...[end]</sn:pointer>
     <sn:pointer id="135">Yang: ...l'écraser![end]</sn:pointer>
     <sn:pointer id="136">Edward: On ne tiendra pas ici![new]
 Yang: Bon sang![end]</sn:pointer>
@@ -494,7 +494,7 @@ Yang: Je ne te laisserai pas faire![end]</sn:pointer>
     <sn:pointer id="143">Caïn: ...Rosa...![new]
 Rosa: Caïn, toi aussi?![new]
 Caïn: Ah... Aaah...! Ne me... regarde pas![end]</sn:pointer>
-    <sn:pointer id="144">«Tu perds la tête, Caïn...»[end]</sn:pointer>
+    <sn:pointer id="144">«Tu as perdu la tête, Caïn...»[end]</sn:pointer>
     <sn:pointer id="145">[bold]Edward[normal]: Golbez![new]
 [bold]Cecil[normal]: Alors c'est toi, Golbez...![new]
 [bold]Golbez[normal]: C'est donc toi, Cecil...
@@ -532,7 +532,7 @@ Et le cristal, on n'a qu'à le reprendre![end]</sn:pointer>
     <sn:pointer id="157">[bold]Edward[normal]: Il faut sauver Rosa![new]
 [bold]Cecil[normal]: Pour lutter contre Golbez, il
 nous faut un aéronef...
-Mais seul Baron sait en construire...[new]
+Mais on n'en construit qu'à Baron...[new]
 [bold]Yang[normal]: N'y a-t-il pas un moyen
 de s'introduire dans Baron?[end]</sn:pointer>
     <sn:pointer id="158">Cecil: Baron mise tout sur les Ailes Rouges, sa marine est donc assez faible.[new]
