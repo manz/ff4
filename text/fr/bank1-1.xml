@@ -53,7 +53,7 @@ Elle a pris les flèches... à ma place...[end]</sn:pointer>
     <sn:pointer id="25">Vous n'avez pas assez de Gils![end]</sn:pointer>
     <sn:pointer id="26">Bienvenue!
 C'est [gils] Gils la nuit.
-Allez-vous rester?[close_window][end]</sn:pointer>
+Vous prenez une chambre?[close_window][end]</sn:pointer>
     <sn:pointer id="27">Au plaisir de vous revoir![end]</sn:pointer>
     <sn:pointer id="28">[bold]Cecil[normal]: Mince![end]</sn:pointer>
     <sn:pointer id="29">Nous aussi, nous avons peut-être été
@@ -250,7 +250,7 @@ Cecil: En tout cas, il faut sauver Cid.[new]
 Tella: Mais ce ne sera pas facile d'entrer dans le château...[end]</sn:pointer>
     <sn:pointer id="78">[bold]Cecil[normal]: C'est la clé de Baron!
 Bien sûr!
-Yang, ils t'ont fait commander la
+Yang, on t'avait confié la
 garde... c'est pour ça que tu l'as![new]
 Avec ça, on a une chance!
 Vous avez obtenu la Clé de Baron![music][0x29][delay][0x28][end]</sn:pointer>
@@ -258,7 +258,7 @@ Vous avez obtenu la Clé de Baron![music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="80">[bold]Caïn[normal]: Quoi?![new]
 [bold]Cecil[normal]: Voilà donc pourquoi on nous
 a envoyés ici...![new]
-[bold]Caïn[normal]: Pour brûler le village?![end]</sn:pointer>
+[bold]Caïn[normal]: Pour incendier ce village...[end]</sn:pointer>
     <sn:pointer id="81">Cecil: Pourquoi?! Roi de Baron!![force_new]
 «[italic]Ouiiin... Ouiiin...[/italic]»[end]</sn:pointer>
     <sn:pointer id="82">[bold]Cecil[normal]: Qui est-ce?[end]</sn:pointer>
@@ -315,7 +315,7 @@ force![new]
 Je vous déteste!
 Je vous déteste tous![end]</sn:pointer>
     <sn:pointer id="94">[bold]Cecil[normal]: Ouf, la petite va bien...[new]!![end]</sn:pointer>
-    <sn:pointer id="95">Cecil: Je ne peux pas rester ici... Il faut fuir avec cette enfant... Caïn... pourvu que tu sois vivant![end]</sn:pointer>
+    <sn:pointer id="95">Cecil: Je ne peux pas m'attarder ici... Il faut fuir avec cette enfant... Caïn... pourvu que tu sois en vie![end]</sn:pointer>
     <sn:pointer id="96">[bold]Cecil[normal]: Il faut que cette enfant se
 repose...[end]</sn:pointer>
     <sn:pointer id="97">«Bienvenue! Oh, la petite n'a pas l'air bien! Vite, montez dans la chambre! C'est la maison qui offre!»[new]
@@ -329,8 +329,8 @@ tu t'appelles.[new]
 [bold]Fille[normal]: ...[end]</sn:pointer>
     <sn:pointer id="99">Général: Te voilà enfin, Cecil![new]
 Fille: ![new]
-Cecil: Attendez! Le roi de Baron a...[new]
-Général: Ordres du roi. Si tu nous livres la survivante de Mist, il te pardonnera.[new]
+Cecil: Attendez! Le roi de Baron...[new]
+Général: C'est le roi lui-même qui l'ordonne. Si tu nous livres la survivante de Mist, il te pardonnera.[new]
 Il paraît que les gens de Mist sont dangereux![new]
 Cecil: Quoi?![new]
 Fille: ![new]
@@ -432,7 +432,7 @@ Moi vivant, personne n'y touchera![end]</sn:pointer>
     <sn:pointer id="122">Les aéronefs nous pilonnent... c'est terrible...[end]</sn:pointer>
     <sn:pointer id="123">Roi Fabul: Yang, tu es de retour![new]
 Yang: Oui! Mais il y a plus urgent, Majesté![new]
-Un certain Golbez manipule Baron, et ils viennent s'emparer du cristal![new]
+Un certain Golbez manipule Baron, et vient s'emparer du cristal![new]
 Roi Fabul: Est-ce vrai?![new]
 Yang: Ces gens sont venus nous prévenir.[new]
 Roi Fabul: Et qui êtes-vous donc?[end]</sn:pointer>
@@ -450,7 +450,7 @@ Allez-vous laisser Fabul subir le même sort que Damcyan?![end]</sn:pointer>
 Roi Fabul: Puisque tu en dis tant de bien, je m'en remets à vous![new]
 Quant à vous, mesdemoiselles, vous soignerez les blessés.[new]
 Rosa: Entendu.[new]
-Roi Fabul: Yang, je compte sur toi![new]
+Roi Fabul: Je compte sur vous tous![new]
 Yang: À vos ordres![end]</sn:pointer>
     <sn:pointer id="128">[bold]Rosa[normal]: Fais attention à toi, Cecil.[new]
 [bold]Cecil[normal]: Toi aussi...
@@ -484,7 +484,7 @@ Il faut les arrêter ici![new]
 [bold]Edward[normal]: Ce n'est pas un humain![end]</sn:pointer>
     <sn:pointer id="139">[bold]Yang[normal]: Ils sont trop nombreux!
 Pas le choix!
-Repli dans la salle du cristal![end]</sn:pointer>
+Replions-nous dans la salle du cristal![end]</sn:pointer>
     <sn:pointer id="140">Caïn: Ça faisait longtemps...[new]
 Cecil: Caïn! Tu es vivant![end]</sn:pointer>
     <sn:pointer id="141">Cecil: Ne me dis pas que Golbez te tient, toi aussi?![new]
@@ -857,7 +857,7 @@ on peut souffler![new]
 Il y a une chose que je dois te dire...[end]</sn:pointer>
     <sn:pointer id="265">Cid: Qu'est-ce qu'il y a?[new]
 Caïn: Il s'agit des cristaux...[new]
-Cecil: On nous a pris aussi le cristal de la Terre que Troia nous avait prêté... Il a donc tous les cristaux.[new]
+Cecil: On nous a aussi pris le cristal de la Terre que Troia nous avait prêté... Golbez a donc tous les cristaux.[new]
 Caïn: Non, il n'en a que quatre![new]
 Rosa: Mais il n'en existe que quatre...[new]
 Cid: J'ai entendu des rumeurs![new]
@@ -866,7 +866,7 @@ Caïn: Si... les cristaux d'Obscurité![music][0x2d][end]</sn:pointer>
     <sn:pointer id="266">Cid: Les quatre cristaux de ce monde sont, pour ainsi dire, ceux de la surface.[new]
 Yang: Et ceux de l'envers...?[new]
 Cecil: Ce sont donc les cristaux d'Obscurité![new]
-Caïn: Exactement. Golbez n'en a donc que la moitié![new]
+Caïn: Exactement. Golbez n'en a donc encore que la moitié![new]
 Cid: J'ai entendu parler des cristaux d'Obscurité, mais où ils se trouvent, ça...[new]
 Caïn: Mais Golbez, lui, les a trouvés.[new]
 Cecil: Il faut faire vite! Mais où sont-ils?[new]
@@ -875,7 +875,7 @@ Yang: Le monde souterrain?![new]
 Cid: Faudrait creuser un trou pour y aller![new]
 Caïn: En tout cas, Golbez a dit qu'une fois réunis les cristaux de la surface et ceux des profondeurs, de la lumière et des ténèbres,[force_new] le chemin vers la Lune s'ouvrirait.[new]
 Cecil: Le chemin vers la Lune?[new]
-Caïn: Je n'en sais pas plus... mais ce serait la clé. Tiens, prends-la.[end]</sn:pointer>
+Caïn: Je n'en sais pas plus... mais ceci serait la clé. Tiens, prends-la.[end]</sn:pointer>
     <sn:pointer id="267">Vous avez obtenu la Pierre de magma.
 [bold]Cecil[normal]: Qu'est-ce que c'est?[new]
 [bold]Caïn[normal]: Il paraît qu'en la brandissant au bon endroit, on ouvre le passage vers le monde souterrain...[new]
@@ -893,9 +893,9 @@ Tiens bon![new]
 Cecil: Qui êtes-vous?[new]
 Roi Nain: Je suis Giotto, roi des Nains, souverain de ce monde souterrain.[new]
 Cecil: Et les cristaux d'Obscurité?![new]
-Giotto: Ah, c'est donc pour ça que vous êtes venus. Pour des alliés à eux, ils vous canardaient drôlement.[force_new]
+Giotto: Ah, c'est donc pour ça que vous êtes venus. Pour des alliés de ces gens-là, vous vous faisiez drôlement canarder.[force_new]
 Nous avons bien failli vous abattre, nous aussi.[new]
-Caïn: Les cristaux d'ici sont-ils intacts?[new]
+Caïn: Les cristaux d'ici sont-ils encore intacts?[new]
 Giotto: Hélas, ils en ont déjà pris deux sur quatre.[new]
 Yang: Nous sommes donc arrivés trop tard...[new]
 Giotto: Mais le cristal de ce château est, lui, toujours en sécurité.[new]
@@ -965,7 +965,7 @@ Adieu...![end]</sn:pointer>
     <sn:pointer id="290">[bold]Cid[normal]: Hein?
 Et Yang?[new]
 [bold]Rosa[normal]: Il...[new]
-[bold]Cecil[normal]: En arrêtant le canon géant...[new]
+[bold]Cecil[normal]: Il a arrêté le canon géant, et...[new]
 [bold]Cid[normal]: Je vois...
 Yang...[new]
 [bold]Rydia[normal]: [italic]snif[/italic]...[new]
@@ -987,7 +987,7 @@ Filez au château de Baron![end]</sn:pointer>
 [bold]Rydia[normal]: Pourquoi tout le monde...[new]
 [bold]Caïn[normal]: Ils sont tous pressés de mourir,
 ou quoi?![end]</sn:pointer>
-    <sn:pointer id="297">Monsieur Cecil! Le patron nous a demandé de fixer ce crochet à l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
+    <sn:pointer id="297">Monsieur Cecil! Le patron nous avait demandé de fabriquer ce crochet pour l'Enterprise! Ce sera fait en un clin d'œil![end]</sn:pointer>
     <sn:pointer id="298">«Maintenant, vous pouvez soulever l'aéroglisseur et le transporter!»[new]
 «Aux commandes de l'Enterprise, placez-vous au-dessus de l'aéroglisseur et appuyez sur le bouton de validation pour l'accrocher ou le décrocher!»[new]
 «Vous pouvez aussi aller à la grotte d'Eblana, près de la tour de Babil! Posez l'aéroglisseur sur les hauts-fonds du continent et changez de véhicule!»[end]</sn:pointer>
@@ -1015,7 +1015,7 @@ Yang aussi...
 Oncle Cid aussi!
 Tout le monde... tout le monde![new]
 [bold]Edge[normal]: H... hé...[end]</sn:pointer>
-    <sn:pointer id="303">Cecil: ...C'est le plus fort des quatre Empereurs. Rien ne dit qu'on puisse gagner![new]
+    <sn:pointer id="303">Cecil: ...Notre adversaire est le plus fort des quatre Empereurs. Rien ne dit qu'on puisse gagner![new]
 Mais nous devons leur reprendre les cristaux![new]
 Edge: ...Si une aussi jolie fille pleure, j'ai pas le choix... Allez, on fait équipe, pour cette fois![new]
 Caïn: Franchement, un prince qui la ramène encore dans cet état... Ça fait peine à voir. Hé, Rosa.[end]</sn:pointer>
@@ -1368,7 +1368,7 @@ Au boulot![end]</sn:pointer>
 on y va![end]</sn:pointer>
     <sn:pointer id="390">[bold]Edward[normal]: C'est ici que le Fourmilion pond ses œufs.[end]</sn:pointer>
     <sn:pointer id="391">Rydia: Aaah![new]
-Edward: Ne t'en fais pas. Le Fourmilion est paisible, il ne fait pas de mal aux humains. Je vais la chercher.[end]</sn:pointer>
+Edward: Ne t'en fais pas. Le Fourmilion est paisible, il ne fait pas de mal aux humains. Je vais chercher la Lumière du désert.[end]</sn:pointer>
     <sn:pointer id="392">[bold]Cecil[normal]: Allons-y, Rydia![end]</sn:pointer>
     <sn:pointer id="393">Vous avez obtenu la Lumière du désert![music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="394">[bold]Edward[normal]: Ce n'est pas possible!
@@ -1409,7 +1409,7 @@ Caïn: Un combat d'homme à homme, Cecil![new]
 Cecil: Arrête![new]
 Caïn: En garde![end]</sn:pointer>
     <sn:pointer id="404">Yang: Messire Cecil! C'est à notre tour de vous aider.[new]
-Reposez-vous d'abord, puis trouvons comment la sauver.[new]
+Reposez-vous d'abord, puis trouvons comment sauver Rosa.[new]
 Cecil: Merci, Yang...[end]</sn:pointer>
     <sn:pointer id="405">[italic]Bam[/italic]![end]</sn:pointer>
     <sn:pointer id="406">[bold]Cecil[normal]: Arrêtez ça![end]</sn:pointer>
@@ -1473,7 +1473,7 @@ Cette lumière me l'a donc accordée? La magie noire suprême, scellée... Mét�
     <sn:pointer id="437">[bold]Palom[normal]: Hé! Attends![end]</sn:pointer>
     <sn:pointer id="438">Porom: Allons-y, monsieur Cecil![new]
 Cecil: Ah... oui![end]</sn:pointer>
-    <sn:pointer id="439">[bold]Cecil[normal]: Et Rydia et Edward?![end]</sn:pointer>
+    <sn:pointer id="439">[bold]Cecil[normal]: Où sont Rydia et Edward?![end]</sn:pointer>
     <sn:pointer id="440">[bold]Yang[normal]: Hm?
 Qu'est-ce que c'est?![end]</sn:pointer>
     <sn:pointer id="441">[bold]Soldats[normal]: Nous, les Ailes Rouges,
@@ -1598,7 +1598,7 @@ J'aurais aimé voir l'enfant de Rosa et
 Cecil...[new]
 Mais il ne faut pas que Yang se sente
 seul...
-Allez au château de Baron, voir mes apprentis![end]</sn:pointer>
+Allez voir mes apprentis au château de Baron![end]</sn:pointer>
     <sn:pointer id="479">[bold]Cecil[normal]: Cid![new]
 [bold]Rydia[normal]: Grand-père![end]</sn:pointer>
     <sn:pointer id="480">Cid: Appelle-moi au moins Oncle Cid![end]</sn:pointer>
@@ -1630,7 +1630,7 @@ Anna: Père... pardonne-moi... Edward... je... t'aime...![end]</sn:pointer>
 Anna![end]</sn:pointer>
     <sn:pointer id="490">[bold]Edward[normal]: Allons, dépêchons-nous! [force_bold]Le
 prince Edward a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
-    <sn:pointer id="491">[bold]Tella[normal]: Il est en bas![end]</sn:pointer>
+    <sn:pointer id="491">[bold]Tella[normal]: Le monstre est juste en dessous![end]</sn:pointer>
     <sn:pointer id="492">[bold]Cecil[normal]: Le courant est trop fort,
 on ne peut pas entrer![end]</sn:pointer>
     <sn:pointer id="493">Vous avez votre carte de membre?[end]</sn:pointer>
@@ -1675,7 +1675,7 @@ Nains... Hi hi hi![end]</sn:pointer>
 donc en enfer!»[end]</sn:pointer>
     <sn:pointer id="511">Yang: Alors le cristal du vent de Fabul aussi...![new]
 Edward: Oui... Le cristal de Damcyan a déjà été volé.[new]
-Cecil: Et maintenant, c'est Fabul qu'ils visent.[new]
+Cecil: Et maintenant, c'est Fabul qui est visé.[new]
 Yang: !... Ce n'est pas vrai...! Le gros de nos moines a été anéanti![force_new]
 Il ne reste au château que des novices![new]
 Si on nous attaque maintenant, nous ne tiendrons pas![end]</sn:pointer>

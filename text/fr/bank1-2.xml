@@ -35,7 +35,7 @@ Ancien: Mais tu as surmonté ton passé et tu es devenu paladin...![force_new] ?
 Cecil: Je l'ai reçue au sommet.[new]
 Ancien: Ça alors! On y lit les mots mêmes de la légende transmise à Mysidia depuis des temps immémoriaux![new]
 Cecil: Une légende?[end]</sn:pointer>
-    <sn:pointer id="13">[bold]Edge[normal]: Du moment que tu ne te fais
+    <sn:pointer id="13">[bold]Edge[normal]: Pourvu que tu ne te fasses
 plus manipuler...[end]</sn:pointer>
     <sn:pointer id="14">[bold]Caïn[normal]: ...Si ça arrive, n'hésite pas
 à me tuer![end]</sn:pointer>
@@ -183,7 +183,7 @@ Je ne peux pas...
 Je ne peux pas perdre...![end]</sn:pointer>
     <sn:pointer id="54">«...Je... ne... périrai pas... Tant que... le mal... habitera... le cœur... des vivants... Gr... Grr... Graaaaaaah!!!!»[end]</sn:pointer>
     <sn:pointer id="55">[bold]FuSoYa[normal]: Magnifique...![end]</sn:pointer>
-    <sn:pointer id="56">[bold]FuSoYa[normal]: Dire que vous aviez autant de
+    <sn:pointer id="56">[bold]FuSoYa[normal]: Dire que vous cachiez autant de
 puissance...
 Les habitants de la Planète Bleue nous
 ont peut-être déjà dépassés, nous, les
@@ -271,7 +271,7 @@ Les cristaux sont notre source d'énergie.[new]
 Il les a sans doute fait rassembler pour
 mettre en marche l'ascenseur
 dimensionnel de la tour de Babil.[force_new]
-Par cet ascenseur, il veut faire
+Avec cet ascenseur, il veut faire
 descendre le géant de Babil sur votre
 planète et tout réduire en cendres...![new]
 [bold]Rosa[normal]: Non...[new]
@@ -438,9 +438,9 @@ Yang saura bâtir un nouveau Fabul! [delay][0xd][close_window][end]</sn:pointer>
     <sn:pointer id="103">«Lali-ho!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="104">[bold]Giotto[normal]: Écoutez-moi!
 Réparez ce château au plus vite! [delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="105">«Majesté! Pas assez de matériaux, Lali!»[delay][0x18][close_window][end]</sn:pointer>
-    <sn:pointer id="106">[bold]Giotto[normal]: Les chars!
-Démantelez les chars!
+    <sn:pointer id="105">«Majesté! On manque de matériaux, Lali!»[delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="106">[bold]Giotto[normal]: Allez!
+Démantelez-moi ces chars!
 Il n'y aura plus jamais de guerre! [delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="107">[bold]Luca[normal]: Père!
 Que deviennent monsieur Cecil et les autres? [delay][0x18][close_window][end]</sn:pointer>
