@@ -1,5 +1,7 @@
 # Final Fantasy IV
 
+Project page: https://lab.ringum.net/projects/ff4/
+
 ## Building
 
 Bring your own base ROM: an unheadered Final Fantasy IV (Japan) dump at
