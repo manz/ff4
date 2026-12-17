@@ -51,7 +51,7 @@ Edge: Il ne bouge plus![end]</sn:pointer>
 [bold]Golbez[normal]: Mon père... KluYa...?[new]
 [bold]Cecil[normal]: Quoi?![new]
 [bold]Rosa[normal]: Alors, Cecil et lui...[new]
-[bold]Edge[normal]: Son frangin?![new]
+[bold]Edge[normal]: Des frangins?![new]
 [bold]Cecil[normal]: Golbez est mon...[new]
 [bold]FuSoYa[normal]: Zémus s'est servi de toi par télépathie... Le sang sélénite de KluYa en a amplifié les effets...[force_new]
 Deux frères qui se combattent...![end]</sn:pointer>
@@ -77,7 +77,7 @@ Zémus...!![end]</sn:pointer>
 [bold]Rydia[normal]: Il faut fuir![new]
 [bold]Rosa[normal]: Cecil![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
-    <sn:pointer id="33">[bold]Edge[normal]: Mais qu'est-ce que tu fous?![new]
+    <sn:pointer id="33">[bold]Edge[normal]: Qu'est-ce que tu fous?![new]
 [bold]Rydia[normal]: Mais où est la sortie?![new]
 «Par ici!»[end]</sn:pointer>
     <sn:pointer id="34">[bold]Rosa[normal]: Caïn![new]
@@ -97,7 +97,7 @@ Zémus...!![end]</sn:pointer>
     <sn:pointer id="40">[bold]Edge[normal]: Bon, la gamine va rester sagement à la maison.[new]
 [bold]Rydia[normal]: Crétin![end]</sn:pointer>
     <sn:pointer id="41">[bold]Cecil[normal]: Caïn, Edge, allons-y![end]</sn:pointer>
-    <sn:pointer id="42">[bold]Edge[normal]: ...Hé.[end]</sn:pointer>
+    <sn:pointer id="42">[bold]Edge[normal]: ...Hé hé.[end]</sn:pointer>
     <sn:pointer id="43">[bold]Cecil[normal]: Allons-y![end]</sn:pointer>
     <sn:pointer id="44">[bold]Rosa[normal]: ...[new]
 [bold]Cecil[normal]: Laisse-moi passer...[new]
@@ -164,7 +164,7 @@ Alors les nôtres créèrent une autre lune pour y dormir d'un long sommeil...[e
 Il voulait réduire en cendres tout ce qui vit sur la Planète Bleue, pour que les nôtres puissent s'y installer.[new]
 [bold]Rydia[normal]: Quelle horreur...![new]
 [bold]FuSoYa[normal]: ...Je le scellai. Mais durant ce long sommeil, son esprit ne cessa de gagner en puissance![force_new]
-Sa pensée a rendu pires encore les êtres malfaisants de votre planète... et leur a fait rassembler les cristaux.[end]</sn:pointer>
+Sa pensée a perverti plus encore les êtres malfaisants de votre planète... et leur a fait rassembler les cristaux.[end]</sn:pointer>
     <sn:pointer id="61">[bold]Cecil[normal]: Alors Golbez aussi était sous son emprise![new]
 [bold]Edge[normal]: C'est quoi, ce type?![new]
 [bold]FuSoYa[normal]: Son nom est Zémus...! Les cristaux sont notre source d'énergie.[new]
@@ -211,7 +211,7 @@ Rosa: Tout le monde nous attend![end]</sn:pointer>
 [bold]FuSoYa[normal]: Toi?[new]
 [bold]Golbez[normal]: Oui... Je... ne peux pas rentrer. Pas après ce que j'ai fait.[new]
 Et j'aimerais rencontrer les Sélénites, le peuple de KluYa, mon père.[new]
-[bold]FuSoYa[normal]: Je vois... Tu as aussi du sang sélénite dans les veines...[force_new]
+[bold]FuSoYa[normal]: Je vois... Toi aussi, tu as du sang sélénite dans les veines...[force_new]
 Mais ce sera un long sommeil.[new]
 [bold]Golbez[normal]: Je le sais.[end]</sn:pointer>
     <sn:pointer id="74">[bold]Golbez[normal]: Tu m'as appelé ton frère... Cecil.[new]
@@ -222,14 +222,14 @@ Mais ce sera un long sommeil.[new]
 [bold]Caïn[normal]: Tu vas le laisser partir?[new]
 [bold]Rydia[normal]: C'est ton frère![end]</sn:pointer>
     <sn:pointer id="77">[bold]Golbez[normal]: ...Adieu.[end]</sn:pointer>
-    <sn:pointer id="78">[bold]Cecil[normal]: ... Adieu... ...mon frère![end]</sn:pointer>
+    <sn:pointer id="78">[bold]Cecil[normal]: ...Adieu... mon frère...![end]</sn:pointer>
     <sn:pointer id="79">[bold]Golbez[normal]: ...Merci...[end]</sn:pointer>
     <sn:pointer id="80">[bold]Ancien[normal]: Bien, commençons l'entraînement du jour.[new]
 [bold]Porom[normal]: Oui.[delay][0x18][new]
 [bold]Ancien[normal]: Hm? Où est passé Palom?[new]
 [bold]Porom[normal]: Il a encore filé![delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="81">[bold]Palom[normal]: Et là, avec mon fameux sort Glace, sur le mont de l'Épreuve...[delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="82">Palom: Ouyouyouille![new]
+    <sn:pointer id="82">Palom: Aïe, aïe, aïe![new]
 Porom: Ça suffit, maintenant! L'Ancien est furieux![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="83">[bold]Ancien[normal]: Combien de fois faudra-t-il te le répéter! Avec une telle attitude, viser le niveau de Tella? Tu as encore dix ans de travail![new]
 En punition, tu vas recopier des formules![delay][0x40][close_window][end]</sn:pointer>
@@ -255,7 +255,7 @@ En punition, tu vas recopier des formules![delay][0x40][close_window][end]</sn:p
 [delay][0xc] Edward: D'accord. Mais seulement quand vous aurez fini le travail d'aujourd'hui. Vous voulez que le château soit vite reconstruit, non? [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="98">«D'accord! C'est promis, hein, prince!»[delay][0x8][close_window][end]</sn:pointer>
     <sn:pointer id="99">[bold]Edward[normal]: Veille sur moi de là-haut.[new]
-Moi, j'ai encore le peuple de Damcyan...!
+Le peuple de Damcyan a encore besoin de moi...!
 [delay][0x18] Entends-toi bien avec maître Tella...[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="100">[bold]Femme de Yang[normal]: Chéri...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="101">[bold]Yang[normal]: Tu es reine, maintenant! Arrête de m'appeler chéri![delay][0x30]
@@ -282,7 +282,7 @@ il me semble que je pourrai revenir à Baron... D'ici là...[delay][0x18][close_
     <sn:pointer id="114">«Oh non! La Lune...!»[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="115">[bold]Cecil[normal]: ...![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="116">[bold]Rosa[normal]: Qu'est-ce qui ne va pas, Cecil? [delay][0x10][new]
-[bold]Cecil[normal]: Rien... J'ai cru... avoir entendu... la voix de mon frère...[delay][0x30][new]
+[bold]Cecil[normal]: Rien... J'ai cru... entendre... la voix de mon frère...[delay][0x30][new]
 [bold]Rosa[normal]: Et que disait-il...?[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="117">Vous avez obtenu le cristal![end]</sn:pointer>
     <sn:pointer id="118">Cecil: J'ai dû rêver. Sans doute...[delay][0x20][close_window][end]</sn:pointer>
@@ -299,7 +299,7 @@ Rosa: J'arrive![delay][0x20][close_window][end]</sn:pointer>
 Cecil, dépêche-toi, toi aussi![new]
 Cecil: J'arrive, Rosa.[delay][0x30][close_window][end]</sn:pointer>
     <sn:pointer id="125">[bold]Cecil[normal]: Je l'ai entendue... j'en suis sûr...[delay][0x10]
-La voix de mon frère...[delay][0x10] Il a dit... Adieu...[delay][0x10][close_window][end]</sn:pointer>
+La voix de mon frère...[delay][0x10] Il m'a dit... adieu...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="126">[bold]Edward[normal]: Anna...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="127">[bold]Yang[normal]: Allons-y![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="128">«Mon nom est Zéromus... je hais... tout!!»[new]
@@ -311,7 +311,7 @@ La voix de mon frère...[delay][0x10] Il a dit... Adieu...[delay][0x10][close_wi
 À votre tour, maintenant... Venez... dans mes ténèbres...![end]</sn:pointer>
     <sn:pointer id="133">[bold]Porom[normal]: Ancien![end]</sn:pointer>
     <sn:pointer id="134">[bold]Palom[normal]: Mon pote et sa bande![end]</sn:pointer>
-    <sn:pointer id="135">Ancien: Oui![end]</sn:pointer>
+    <sn:pointer id="135">Ancien: Je sais![end]</sn:pointer>
     <sn:pointer id="136">Ancien: L'heure est venue de prier pour eux... non, pour ce monde tout entier![end]</sn:pointer>
     <sn:pointer id="137">[bold]Ancien[normal]: Palom, Porom! Portons les prières de tous jusqu'à messire Cecil![end]</sn:pointer>
     <sn:pointer id="138">[bold]Yang[normal]: Messire Cecil...![end]</sn:pointer>
@@ -341,7 +341,7 @@ Ancien: Palom! Cela fait aussi partie de votre entraînement![end]</sn:pointer>
 [bold]Roi Baron[normal]: Ne prends pas cet air si triste.[new]
 Un monstre m'a ôté la vie, mais j'ai acquis une puissance éternelle.[force_new]
 Si l'invocatrice de Mist m'appelle, je viendrai toujours à ton aide, en Chimère qui terrasse l'ennemi d'un seul coup.[new]
-Mais la loi du monde des Chimères veut que je mette ta force à l'épreuve. Ne te relâche pas...![end]</sn:pointer>
+Mais la loi du monde des Chimères veut que je mette ta force à l'épreuve. Ne baisse pas ta garde...![end]</sn:pointer>
     <sn:pointer id="156">[bold]Roi Baron[normal]: Tu es devenu fort... Je te confie Baron... non, le monde![new]
 Moi aussi, en tant qu'Odin, je combattrai à tes côtés![new]
 [bold]Cecil[normal]: Majesté!
