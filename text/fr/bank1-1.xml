@@ -1356,7 +1356,7 @@ Cecil: Que Golbez te contrôle...[new]
 Beigan: Allons donc. Je commande la garde royale! Rien ne fera plier ma loyauté envers Baron![new]
 Cecil: On m'a dit que Cid avait été capturé?[new]
 Beigan: Nous sommes venus le délivrer avec les gardes restants, mais je suis le seul survivant.[new]
-Cecil: Je vois... Alors joins-toi à nous! Avec toi à nos côtés, je suis rassuré![new]
+Cecil: Je vois... Alors joins-toi à nous! Avec toi à nos côtés, je serais rassuré![new]
 Beigan: Oui, messire![new]
 [force_bold]Le capitaine des gardes, Beigan, a rejoint l'équipe![force_normal] [music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="386">[bold]Cid[normal]: Bien!
