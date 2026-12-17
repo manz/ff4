@@ -11,14 +11,14 @@
     <sn:pointer id="8">Bon, en route![end]</sn:pointer>
     <sn:pointer id="9">PV et état restaurés![end]</sn:pointer>
     <sn:pointer id="10">PV et PM restaurés![end]</sn:pointer>
-    <sn:pointer id="11">Trouvé un chocobo![end]</sn:pointer>
+    <sn:pointer id="11">Tiens, un chocobo![end]</sn:pointer>
     <sn:pointer id="12">[bold]Cecil[normal]: Golbez!
 FuSoYa![end]</sn:pointer>
-    <sn:pointer id="13">Trouvé un chocobo noir![end]</sn:pointer>
+    <sn:pointer id="13">Tiens, un chocobo noir![end]</sn:pointer>
     <sn:pointer id="14">[bold]Cecil[normal]: ?[new]
 [bold]Rosa[normal]: Les poupées![end]</sn:pointer>
     <sn:pointer id="15">Il y a comme une odeur de chocobo...[end]</sn:pointer>
-    <sn:pointer id="16">Trouvé un chocobo blanc![end]</sn:pointer>
+    <sn:pointer id="16">Tiens, un chocobo blanc![end]</sn:pointer>
     <sn:pointer id="17">Place au Gros Chocobo![end]</sn:pointer>
     <sn:pointer id="18">[bold]Tella[normal]: Anna... tu es encore en
 vie...[new]
@@ -104,7 +104,7 @@ Beigan: Bien, Majesté.[end]</sn:pointer>
     <sn:pointer id="42">[bold]Beigan[normal]: Messire Cecil, Sa Majesté
 vous demande.
 Entrez.[end]</sn:pointer>
-    <sn:pointer id="43">[bold]Roi Baron[normal]: Bien joué, Cecil.
+    <sn:pointer id="43">[bold]Roi Baron[normal]: Beau travail, Cecil.
 Alors, le cristal?[new]
 [bold]Cecil[normal]: Le voici, Majesté.[end]</sn:pointer>
     <sn:pointer id="44">
@@ -429,7 +429,7 @@ Moi vivant, personne n'y touchera![end]</sn:pointer>
 [bold]Giotto[normal]: Qui va là?![end]</sn:pointer>
     <sn:pointer id="121">[bold]Giotto[normal]: Ouvrez la porte![new]
 [bold]Nain[normal]: Lali![end]</sn:pointer>
-    <sn:pointer id="122">Les aéronefs nous pilonnent... c'est terrible...[end]</sn:pointer>
+    <sn:pointer id="122">Les aéronefs nous pilonnent sans relâche...[end]</sn:pointer>
     <sn:pointer id="123">Roi Fabul: Yang, tu es de retour![new]
 Yang: Oui! Mais il y a plus urgent, Majesté![new]
 Un certain Golbez manipule Baron, et vient s'emparer du cristal![new]
@@ -584,7 +584,7 @@ Scarmiglione: À vos ordres...[end]</sn:pointer>
     <sn:pointer id="181">[bold]Golbez[normal]: Voilà qui devient
 intéressant...
 N'est-ce pas, Caïn?[end]</sn:pointer>
-    <sn:pointer id="182">[bold]Caïn[normal]: Bien...
+    <sn:pointer id="182">[bold]Caïn[normal]: Oui...
 Mais il ne faudrait pas sous-estimer Cecil...[end]</sn:pointer>
     <sn:pointer id="183">[bold]Caïn[normal]: Laissez-le-moi![end]</sn:pointer>
     <sn:pointer id="184">Golbez: Après ton fiasco de l'autre jour? Contente-toi de surveiller Rosa![end]</sn:pointer>
@@ -672,7 +672,7 @@ Allons trouver Golbez![end]</sn:pointer>
 Cecil: Oui...[end]</sn:pointer>
     <sn:pointer id="212">[bold]Cecil[normal]: Edward![end]</sn:pointer>
     <sn:pointer id="213">Edward: C'est toi, Cecil... Tu es en vie... Moi aussi... je vais me battre...[new]
-Tella: Dans ton état, que peux-tu faire? Reste couché![new]
+Tella: Tu ne peux rien faire dans ton état! Reste couché![new]
 Edward: Maître Tella... Vous êtes en vie... Pardonnez-moi...[new]
 C'est comme si j'avais tué Anna moi-même...[new]
 Tella: ...[new]
@@ -1185,7 +1185,7 @@ Le vaisseau magique![music][0xe][end]</sn:pointer>
     <sn:pointer id="346">Ancien: Pendant ma prière, j'ai entendu une voix chaleureuse.[new]
 «Venez sur la Lune...» Quelqu'un vous y attend![new]
 Cecil: Mais comment?![end]</sn:pointer>
-    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà signalé l'endroit!» «On se fera venger!»[new]
+    <sn:pointer id="347">«Vous allez le payer!» «Ouille!» «Mais on a déjà signalé l'endroit!» «On sera vengés!»[new]
 «Seigneur Golbez!»[end]</sn:pointer>
     <sn:pointer id="348">[bold]Edge[normal]: Et... merde![end]</sn:pointer>
     <sn:pointer id="349">Rubicante: Ta force justifie ton assurance... mais tu ne m'égales pas encore. Va t'entraîner![new]
@@ -1495,8 +1495,8 @@ Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
     <sn:pointer id="447">Cecil: Le voilà! Où est Rosa?![new]
 Caïn: Du calme. Suis mon aéronef.[end]</sn:pointer>
     <sn:pointer id="448">[bold]Cecil[normal]: Tiens, le voilà![end]</sn:pointer>
-    <sn:pointer id="449">[bold]Tella[normal]: Prends ça...!
-Pour la douleur d'Anna!![end]</sn:pointer>
+    <sn:pointer id="449">[bold]Tella[normal]: Souffre donc...!
+Comme a souffert Anna!![end]</sn:pointer>
     <sn:pointer id="450">[center]Pendant ce temps...[end]</sn:pointer>
     <sn:pointer id="451">[bold]Golbez[normal]: ...?![end]</sn:pointer>
     <sn:pointer id="452">Cid: Ouvre les yeux! Allez, vieux croûton![new]

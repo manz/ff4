@@ -98,7 +98,7 @@ Ta lame noire n'y pourra rien![end]</sn:string>
 <sn:string index="10">Les hommes qui se font du mal entre eux... C'est bien triste.[end]</sn:string>
 <sn:string index="11">Surmontez l'épreuve et défaites-vous de cette apparence![end]</sn:string>
 <sn:string index="12">N'oubliez pas l'esprit du paladin.[end]</sn:string>
-<sn:string index="13">T'en as du cran de venir ici![end]</sn:string>
+<sn:string index="13">T'as du culot de te montrer ici![end]</sn:string>
 <sn:string index="14">Nombreux sont ceux qui se sont mesurés
 au mont de l'Épreuve, mais aucun
 n'en est jamais revenu.[end]</sn:string>
@@ -257,8 +257,8 @@ Il bricole encore son aéronef, c'est ça?[end]</sn:string>
 <sn:area id="14">
 <sn:string index="0">[bold]Mère de Rosa[normal]: Quand je vois ce que
 fait le roi, ces temps-ci...
-Il paraît que vous avez fait des choses
-horribles à l'étranger![new]
+Et vous autres, il paraît que vous avez
+fait des horreurs à l'étranger![new]
 Surtout, n'embarque pas Rosa dans
 tout ça...[end]</sn:string>
 <sn:string index="1">[bold]Mère de Rosa[normal]: Rosa s'est
@@ -354,7 +354,7 @@ Tu es vraiment devenu un paladin![end]</sn:string>
 <sn:string index="14">P-p-p-pitié, épar...
 Hein?
 Vous allez gravir le mont de l'Épreuve?[end]</sn:string>
-<sn:string index="15">Ouah, quelle noble allure![end]</sn:string>
+<sn:string index="15">Eh bien, quelle noble allure![end]</sn:string>
 <sn:string index="16">[bold]Cecil[normal]: Argl![end]</sn:string>
 <sn:string index="17">J'ai mis un petit peu de poison dans ton
 verre!
@@ -383,8 +383,8 @@ en vous.[end]</sn:string>
 <sn:string index="9">Nous aussi, nous allons essayer de vous
 faire confiance![end]</sn:string>
 <sn:string index="10">C'est la maison des Prières. L'Ancien veut bien vous écouter.[end]</sn:string>
-<sn:string index="11">Allez découvrir si vous pouvez accepter
-la lumière...[end]</sn:string>
+<sn:string index="11">Allez voir si vous êtes capable
+d'accepter la lumière...[end]</sn:string>
 <sn:string index="12">Votre lumière, si faible autrefois, brille à présent d'un tel éclat![end]</sn:string>
 <sn:string index="13">D'où vient donc le mal qui naît dans les cœurs? Nous naissons pourtant tous innocents...[end]</sn:string>
 <sn:string index="14">Le paladin est un chevalier sacré,
@@ -394,7 +394,7 @@ l'opposé d'un chevalier noir.[end]</sn:string>
 <sn:string index="16">Fille: Oui?[new]
 Ancien: Où est Palom?[new]
 Fille: Palom a encore filé![end]</sn:string>
-<sn:string index="17">Garçon: Alors c'est toi, le mec de Baron, hein? Le vieux m'a ordonné de t'aider, alors j'ai pas le choix.[new]
+<sn:string index="17">Garçon: C'est toi, le mec de Baron de l'autre fois, hein? Le vieux m'a ordonné de t'aider, alors j'ai pas le choix.[new]
 Estime-toi heureux![end]</sn:string>
 <sn:string index="18">[bold]Porom[normal]: Vous êtes monsieur Cecil,
 n'est-ce pas?
@@ -473,7 +473,7 @@ Sortez d'ici tout de suite![end]</sn:string>
 <sn:string index="5">Bon sang, ce vieux schnock!
 Il me pique ma Jennifer![end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">Bon, bon!
+<sn:string index="7">Mais oui, mais oui!
 Je t'offre tout ce que tu veux![end]</sn:string>
 <sn:string index="8">Je dois servir les repas![end]</sn:string>
 </sn:area>
@@ -605,7 +605,7 @@ Cid: Quoi?! Aller chasser les Chimères? Personne d'autre que toi ne pourrait co
 Pffff... qu'est-ce qui lui prend au roi, en ce moment?[new]
 Il veut que je fasse un nouveau modèle d'aéronef, mais moi je veux pas les changer en machines à tuer![new]
 Les gens en ville s'interrogent aussi... Enfin, de toute façon, sois prudent! Ta lame noire viendra à bout de ces Chimères en un coup![new]
-Moi, je rentre à la maison. Ça fait un moment que je suis pas rentré, et ma fille me pique des crises![end]</sn:string>
+Moi, je rentre à la maison. Ça fait un moment que je suis pas rentré, et ma fille n'arrête pas de rouspéter![end]</sn:string>
 <sn:string index="13">Avez-vous vu Cid, le patron?[new]
 Il nous a laissé l'entretien des aéronefs
 et il réfléchit à je ne sais quoi.[end]</sn:string>
@@ -687,8 +687,8 @@ Où?![end]</sn:string>
 </sn:area>
 
 <sn:area id="43">
-<sn:string index="0">J'ai perçu une drôle d'atmosphère autour
-du roi, dernièrement...[end]</sn:string>
+<sn:string index="0">Je sens comme une drôle d'atmosphère
+autour du roi, ces derniers temps...[end]</sn:string>
 <sn:string index="1">Seigneur Cecil!
 Prenez le trône![end]</sn:string>
 <sn:string index="2">Ce Beigan, j'peux pas le sentir![end]</sn:string>
@@ -1304,7 +1304,7 @@ Utilise ça aussi pour changer d'arme ou refaire le plein de flèches![end]</sn:
 au cours des combats!
 Si tu n'es pas sûr de toi, baisse la vitesse de combat![new]
 Si tu es sûr de toi, tu peux régler le mode de combat sur Actif dans les Options.[new]
-Les monstres vont t'attaquer même
+Les monstres t'attaqueront alors même
 pendant que tu sélectionnes des objets
 ou des sorts... pour rendre la bataille
 encore plus palpitante![end]</sn:string>
@@ -1684,8 +1684,8 @@ Son truc, c'est de collectionner les
 queues d'animaux.[end]</sn:string>
 <sn:string index="1">Quoi?
 Fiche le camp!
-Sauf si t'as une queue de bestiole
-pour moi, là, c'est une autre affaire![end]</sn:string>
+Si t'as une queue de bestiole pour
+moi, là, c'est une autre affaire![end]</sn:string>
 <sn:string index="2">C...c'est la queue de rat que je cherchais!
 D'accord, je vais te donner un bout de
 ce minerai!
@@ -1975,7 +1975,7 @@ l'Enterprise![end]</sn:string>
 [bold]Yang[normal]: C'est...[new]
 [bold]Tella[normal]: Un drapeau blanc?[end]</sn:string>
 <sn:string index="2">[bold]Yang[normal]: Messire Cecil...[new]
-[bold]Cid[normal]: Ce Caïn...![end]</sn:string>
+[bold]Cid[normal]: Ce satané Caïn...![end]</sn:string>
 <sn:string index="3">[bold]Cecil[normal]: Allons à Troia...
 Cid, cap au nord-ouest![end]</sn:string>
 </sn:area>
@@ -2214,8 +2214,8 @@ Lali![end]</sn:string>
 doué que le maître![end]</sn:string>
 <sn:string index="4">Ça ne se fait pas en un jour!
 Quel impatient![end]</sn:string>
-<sn:string index="5">C'est fait!
-L'épée sacrée Excalibur!
+<sn:string index="5">Elle est prête!
+Voici Excalibur, l'épée sacrée!
 Manie-la avec respect![new]
 Vous avez obtenu Excalibur![music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="6">Grâce à toi, j'ai enfin retrouvé le cœur à
@@ -2330,7 +2330,7 @@ continent de Toméra, avec d'autres
 Nains![new]
 Mais on ne peut pas y aller à cause de la
 lave![end]</sn:string>
-<sn:string index="13">Si vous pouvez voler, vous devriez pouvoir aller à la grotte Scellée. Mais les Nains ne peuvent pas voler! On compte sur vous![end]</sn:string>
+<sn:string index="13">Si vous pouviez voler, vous pourriez aller à la grotte Scellée. Mais les Nains ne peuvent pas voler! On compte sur vous![end]</sn:string>
 <sn:string index="14">Il paraît qu'il y a une grotte, quelque part dans le monde souterrain, qui mène au monde des Chimères![end]</sn:string>
 <sn:string index="15">Vous ne pouvez pas voler au-dessus de
 la lave?
@@ -2523,10 +2523,10 @@ Mon fils adoré va m'apporter vos têtes![end]</sn:string>
 <sn:string index="7">[bold]Yang[normal]: Le canon géant![end]</sn:string>
 <sn:string index="8">[bold]Caïn[normal]: Il faut le détruire![end]</sn:string>
 <sn:string index="9">[bold]Lugeie[normal]: Comment osez-vous!
-Vous allez découvrir ce dont je suis
+Vous allez voir de quoi je suis
 vraiment capable![end]</sn:string>
 <sn:string index="10">[bold]Rosa[normal]: Shh![end]</sn:string>
-<sn:string index="11">[bold]Cecil[normal]: Zut![new]
+<sn:string index="11">[bold]Cecil[normal]: Bon sang![new]
 [bold]Docteur[normal]: Toi!
 Cecil!
 Depuis quand es-tu là?![end]</sn:string>
@@ -2834,7 +2834,7 @@ Rydia.[end]</sn:string>
 <sn:area id="323">
 <sn:string index="0">Chocobo, Shiva, Ramuh... Ils vivent tous ici...[end]</sn:string>
 <sn:string index="1">Cet Ifrit!
-Une tête brûlée, comme toujours.[end]</sn:string>
+Toujours aussi enflammé, j'parie.[end]</sn:string>
 <sn:string index="2">Titan? Avec Léviter, ce n'est plus qu'un gros balourd![end]</sn:string>
 </sn:area>
 
@@ -2861,7 +2861,7 @@ Une tête brûlée, comme toujours.[end]</sn:string>
 <sn:area id="329">
 <sn:string index="0">Yang: Merci... Combattez aussi pour moi![end]</sn:string>
 <sn:string index="1">Hiii! Des humains![end]</sn:string>
-<sn:string index="2">Yang, on s'en occupe![end]</sn:string>
+<sn:string index="2">On s'occupe de Yang![end]</sn:string>
 <sn:string index="3">Que venez-vous faire ici?
 Partez![end]</sn:string>
 <sn:string index="4">N'emmenez pas Yang![end]</sn:string>
@@ -3032,7 +3032,7 @@ scellées avec Zémus.[end]</sn:string>
 <sn:string index="10">FuSoYa et le fils de KluYa sont entrés il y a déjà un bon moment...[end]</sn:string>
 <sn:string index="11">Nous parvenons tout juste à neutraliser les ondes mentales que Zémus émet de l'intérieur.[end]</sn:string>
 <sn:string index="12">Une énergie phénoménale règne entre les ondes mentales de Zémus et les nôtres.[end]</sn:string>
-<sn:string index="13">Même FuSoYa... pourra-t-il vaincre Zémus, dont l'esprit s'est tant accru?[end]</sn:string>
+<sn:string index="13">Même FuSoYa... pourra-t-il vaincre Zémus, dont la force mentale a tant grandi?[end]</sn:string>
 <sn:string index="14">Allez au noyau de la Lune![end]</sn:string>
 <sn:string index="15">Nous allons vous conduire au chemin
 du noyau![end]</sn:string>
