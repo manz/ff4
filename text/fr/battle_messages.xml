@@ -32,16 +32,16 @@
     <sn:pointer id="29">Barde: Anna et moi...[end]</sn:pointer>
     <sn:pointer id="30">Si tu es vraiment un paladin...[end]</sn:pointer>
     <sn:pointer id="31">Rengaine ton épée et tiens bon ![end]</sn:pointer>
-    <sn:pointer id="32">Plus que la justice, plus que le bon droit...[end]</sn:pointer>
+    <sn:pointer id="32">Plus que la justice, plus que ce qui est juste...[end]</sn:pointer>
     <sn:pointer id="33">Il y a quelque chose de plus important.[end]</sn:pointer>
     <sn:pointer id="34">Un jour, tu comprendras.[end]</sn:pointer>
     <sn:pointer id="35">Je vais vous jeter du haut de la falaise ![end]</sn:pointer>
     <sn:pointer id="36">Tella: Il est donc temps d'utiliser Météore...[end]</sn:pointer>
     <sn:pointer id="37">Arrêtez ! Si vous faites ça...[end]</sn:pointer>
-    <sn:pointer id="38">Yang: Folie ! C'est toi qui n'y survivras pas ![end]</sn:pointer>
+    <sn:pointer id="38">Yang: Insensé ! C'est vous qui n'y survivrez pas ![end]</sn:pointer>
     <sn:pointer id="39">Tella: Que toute ma vie se change en PM ![end]</sn:pointer>
     <sn:pointer id="40">Toi... je vais t'abattre !![end]</sn:pointer>
-    <sn:pointer id="41">Golbez: Quoi... impossible ! Météore...![end]</sn:pointer>
+    <sn:pointer id="41">Golbez: Quoi... impossible ! Météore... ![end]</sn:pointer>
     <sn:pointer id="42">Golbez: Un vieillard comme toi...[end]</sn:pointer>
     <sn:pointer id="43">...n'a pas la force de me vaincre ![end]</sn:pointer>
     <sn:pointer id="44">Pauvre fou ![end]</sn:pointer>
@@ -56,7 +56,7 @@
     <sn:pointer id="53">Le roi et la reine ont retrouvé la raison ![end]</sn:pointer>
     <sn:pointer id="54">Roi: Edge... Écoute-moi bien.[end]</sn:pointer>
     <sn:pointer id="55">Nous ne sommes plus humains...[end]</sn:pointer>
-    <sn:pointer id="56">Nous sommes des êtres qui ne doivent pas vivre.[end]</sn:pointer>
+    <sn:pointer id="56">Nous n'avons plus le droit de vivre.[end]</sn:pointer>
     <sn:pointer id="57">Reine: Pardon de n'avoir rien à te laisser...[end]</sn:pointer>
     <sn:pointer id="58">Pourquoi, Caïn ?![end]</sn:pointer>
     <sn:pointer id="59">Assez parlé ![end]</sn:pointer>
@@ -71,7 +71,7 @@
     <sn:pointer id="68">Je vais essayer, Anna ![end]</sn:pointer>
     <sn:pointer id="69">Argh, gloups ![end]</sn:pointer>
     <sn:pointer id="70">Il rassemble l'eau pour un raz-de-marée ![end]</sn:pointer>
-    <sn:pointer id="71">Il se renferme pour se défendre ![end]</sn:pointer>
+    <sn:pointer id="71">Il rentre dans sa carapace pour se défendre ![end]</sn:pointer>
     <sn:pointer id="72">Tella: Digne d'un chevalier noir ![end]</sn:pointer>
     <sn:pointer id="73">Mais tu ralentis ![end]</sn:pointer>
     <sn:pointer id="74">Golbez: Ha ha ha ha ![end]</sn:pointer>
@@ -101,7 +101,7 @@
     <sn:pointer id="98">Transformation ![end]</sn:pointer>
     <sn:pointer id="99">Docteur: Hein, c'est quoi ce bouton... Clic ![end]</sn:pointer>
     <sn:pointer id="100">Dog: Grande sœur, on y va ![end]</sn:pointer>
-    <sn:pointer id="101">Rag: Mag, ma sœur, renvoie-le ![end]</sn:pointer>
+    <sn:pointer id="101">Rag: Grande sœur Mag, renvoie-moi ça ![end]</sn:pointer>
     <sn:pointer id="102">Les trois sœurs Magus: Attaque Delta !![end]</sn:pointer>
     <sn:pointer id="103">Tu vas mourir.[end]</sn:pointer>
     <sn:pointer id="104">Le courant électrique a transpercé Odin ![end]</sn:pointer>
@@ -116,7 +116,7 @@
     <sn:pointer id="113">Reine: Adieu, Edge.[end]</sn:pointer>
     <sn:pointer id="114">Edge: Attends ! Maman ![end]</sn:pointer>
     <sn:pointer id="115">Noooooon...[end]</sn:pointer>
-    <sn:pointer id="116">L'élément foudre a brisé la barrière ![end]</sn:pointer>
+    <sn:pointer id="116">La foudre a brisé la barrière ![end]</sn:pointer>
     <sn:pointer id="117">Tous les effets magiques ont été annulés ![end]</sn:pointer>
     <sn:pointer id="118">Maladroit ![end]</sn:pointer>
     <sn:pointer id="119">Ah[end]</sn:pointer>
@@ -179,7 +179,7 @@
     <sn:pointer id="176">Mon Dragon obscur, balayé par la brume...[end]</sn:pointer>
     <sn:pointer id="177">Je vous tuerai et je mourrai avec vous ![end]</sn:pointer>
     <sn:pointer id="178">Je vais te rendre cet éclair deux fois plus fort ![end]</sn:pointer>
-    <sn:pointer id="179">Pourquoi tu me réveilles ? C'était le meilleur moment ![end]</sn:pointer>
+    <sn:pointer id="179">Pourquoi tu me réveilles ? J'en étais au meilleur ![end]</sn:pointer>
     <sn:pointer id="180">Bon, voyons la suite...[end]</sn:pointer>
     <sn:pointer id="181">Alors, qui commence ?[end]</sn:pointer>
     <sn:pointer id="182">Gérant: Hiromi, on vous demande ![end]</sn:pointer>

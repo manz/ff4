@@ -15,7 +15,7 @@
     <sn:pointer id="12">Berceuse[end]</sn:pointer>
     <sn:pointer id="13">Chant de séduction[end]</sn:pointer>
     <sn:pointer id="14">Chant du silence[end]</sn:pointer>
-    <sn:pointer id="15">Pas assez de potions.[end]</sn:pointer>
+    <sn:pointer id="15">Pas assez de remèdes[end]</sn:pointer>
     <sn:pointer id="16">La prière n'a pas atteint le ciel[end]</sn:pointer>
     <sn:pointer id="17">La synchro est rompue[end]</sn:pointer>
     <sn:pointer id="18">Puissance magique accrue ![end]</sn:pointer>
@@ -36,7 +36,7 @@
     <sn:pointer id="33">[0x6]2 passe au niveau supérieur ![end]</sn:pointer>
     <sn:pointer id="34">Impossible de fuir ![end]</sn:pointer>
     <sn:pointer id="35">Sort appris : [0x6]4 ![end]</sn:pointer>
-    <sn:pointer id="36">Le groupe a été anéanti...[end]</sn:pointer>
+    <sn:pointer id="36">L'équipe a été anéantie...[end]</sn:pointer>
     <sn:pointer id="37">Hors de combat ![end]</sn:pointer>
     <sn:pointer id="38">Pétrifié ![end]</sn:pointer>
     <sn:pointer id="39">Changé en crapaud ![end]</sn:pointer>
@@ -49,7 +49,7 @@
     <sn:pointer id="46">Dummy[end]</sn:pointer>
     <sn:pointer id="47">Paralysé ![end]</sn:pointer>
     <sn:pointer id="48">Endormi ![end]</sn:pointer>
-    <sn:pointer id="49">Désorienté ![end]</sn:pointer>
+    <sn:pointer id="49">Confus ![end]</sn:pointer>
     <sn:pointer id="50">Berserk ![end]</sn:pointer>
     <sn:pointer id="51">Se pétrifie peu à peu ?![end]</sn:pointer>
     <sn:pointer id="52">Se pétrifie peu à peu ?![end]</sn:pointer>

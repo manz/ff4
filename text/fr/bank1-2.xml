@@ -274,7 +274,7 @@ Luca: Super![delay][0x30][close_window][end]</sn:pointer>
     <sn:pointer id="109">«Majesté! Vous tirez au flanc, Lali!»[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="110">Giotto: Bon sang! Démolissez-moi ces chars! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="111">[bold]Caïn[normal]: Cecil... Rosa...[delay][0x18][new]
-Tel que je suis, je ne peux pas vous féliciter...[new]
+Tel que je suis, je n'ai pas le droit de vous féliciter...[new]
 Sur ce mont de l'Épreuve, je vais parfaire mon art... Et quand je serai un chevalier dragon plus fort que mon père...[delay][0x18][new]
 il me semble que je pourrai revenir à Baron... D'ici là...[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="112">«Ah!»[delay][0xa][close_window][end]</sn:pointer>

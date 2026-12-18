@@ -2,7 +2,7 @@
 <sn:areas xmlns:sn="http://snes.ninja/ScriptNS">
 <sn:area id="0">
 <sn:string index="0">Cecil des Ailes Rouges! La vallée de Mist se trouve de l'autre côté de la grotte au nord-ouest![end]</sn:string>
-<sn:string index="1">Le roi devient de plus en plus sévère! Et tous ceux qui s'opposent à lui finissent comme Cid...[end]</sn:string>
+<sn:string index="1">Le roi devient de plus en plus sévère! Mais si on s'oppose à lui, on finit comme Cid...[end]</sn:string>
 <sn:string index="2">Seigneur Cecil! Vengez le roi![end]</sn:string>
 <sn:string index="3">Enseigner la lame noire aux soldats! À quoi pense donc le roi?[end]</sn:string>
 <sn:string index="4">Le roi nous fait tant souffrir... On dirait qu'il est devenu un autre homme![end]</sn:string>
@@ -34,7 +34,7 @@ Ce monde se trouverait dans les profondeurs de la terre.[end]</sn:string>
 <sn:string index="0">Voici Kaïpo, le village oasis du désert de Damcyan.[end]</sn:string>
 <sn:string index="1">Il paraît qu'une jolie fille de Baron s'est effondrée ici... On l'a emmenée chez quelqu'un pour la soigner.[end]</sn:string>
 <sn:string index="2">Anna est tombée amoureuse. Mais maître Tella s'y est opposé, alors elle s'est enfuie de Kaïpo...[end]</sn:string>
-<sn:string index="3">Je suis venue pour devenir danseuse à Damcyan, mais la rivière souterraine grouille de monstres... Tu veux voir ma natation synchronisée?[end]</sn:string>
+<sn:string index="3">Je suis venue pour devenir danseuse à Damcyan, mais la rivière souterraine grouille de monstres... Vous voulez voir ma natation synchronisée?[end]</sn:string>
 <sn:string index="4">La rivière souterraine est au nord-est, mais il paraît que huit serpents d'eau y rôdent depuis peu![end]</sn:string>
 <sn:string index="5">Damcyan, le château au nord, règne sur tout le désert. Il paraît que le prince a la beauté et la voix d'une femme.[end]</sn:string>
 <sn:string index="6">Si vous emmenez un enfant avec vous, mettez-le plutôt au rang arrière.[end]</sn:string>
@@ -63,7 +63,7 @@ Ce monde se trouverait dans les profondeurs de la terre.[end]</sn:string>
 <sn:string index="18">Iiih! Cette allure...! Un paladin? Ben ça alors![end]</sn:string>
 <sn:string index="19">T[end]</sn:string>
 <sn:string index="20">C'est la Route du Démon, qui mène à Baron. On l'a scellée pour que ce qui s'est passé ne se reproduise jamais.[end]</sn:string>
-<sn:string index="21">La Route du Démon est une route entre les dimensions. L'emprunter coûte beaucoup d'énergie vitale, d'où son nom.[end]</sn:string>
+<sn:string index="21">La Route du Démon est un passage entre les dimensions. L'emprunter coûte beaucoup d'énergie vitale, d'où son nom.[end]</sn:string>
 </sn:area>
 
 <sn:area id="4">
@@ -84,7 +84,7 @@ Mais pour nous, ça fait une sacrée trotte![end]</sn:string>
 <sn:area id="5">
 <sn:string index="0">Hi hi! Vous voulez nager avec moi?[end]</sn:string>
 <sn:string index="1">Bienvenue à Troia, la cité de l'eau et des forêts![end]</sn:string>
-<sn:string index="2">Pourquoi nagez-vous en armure? Elle va rouiller![end]</sn:string>
+<sn:string index="2">Nager avec ça sur le dos? Vous allez rouiller![end]</sn:string>
 <sn:string index="3">Ah! Qu... qu'est-ce que... Tu m'as fait peur![new]
 Fiche le camp, bon sang![end]</sn:string>
 <sn:string index="4">Je me demande où est passé mon mari...[end]</sn:string>
@@ -103,7 +103,7 @@ Euh... je crois que j'ai oublié...[end]</sn:string>
 <sn:string index="4">Nous ne pouvons pas vivre sans les bienfaits du soleil. Mais pour nos ancêtres, paraît-il, c'était différent.[end]</sn:string>
 <sn:string index="5">Je suis très forte! Mais le grand-père du grand-père de mon grand-père était encore plus fort![end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">Ici, nous vénérons un puits très ancien... Il paraît que sa profondeur est insondable.[end]</sn:string>
+<sn:string index="7">Ici, nous vénérons un puits très ancien... Il paraît qu'il est d'une profondeur insondable.[end]</sn:string>
 </sn:area>
 
 <sn:area id="7">
@@ -195,12 +195,12 @@ Si on pouvait y aller, nous autres, y aurait de bonnes affaires à faire![end]</
 </sn:area>
 
 <sn:area id="18">
-<sn:string index="0">Une fille de Baron s'est effondrée juste à l'entrée du village. La pauvre, la fièvre la fait délirer et elle répète sans arrêt «Cecil, Cecil...»[end]</sn:string>
+<sn:string index="0">Une jeune fille de Baron s'est effondrée juste à l'entrée du village. La pauvre, la fièvre la fait délirer et elle répète sans arrêt «Cecil, Cecil...»[end]</sn:string>
 <sn:string index="1">Alors c'est toi, le Cecil qu'elle appelait. Prends soin d'elle![end]</sn:string>
 <sn:string index="2">Pour guérir la fièvre du désert, il te faut la Lumière du désert, un joyau légendaire... On le trouve dans la grotte d'un monstre, le Fourmilion...[end]</sn:string>
 <sn:string index="3">«La Lumière du désert est le seul remède contre la fièvre du désert...»[end]</sn:string>
 <sn:string index="4">Rosa: ... [music][0x13] Mmh... Cecil... Ne meurs pas, Cecil![end]</sn:string>
-<sn:string index="5">Je suis content qu'elle aille mieux. Ça n'a duré que peu de temps, mais j'avais l'impression d'avoir une fille.[new]
+<sn:string index="5">Je suis content qu'elle aille mieux. Elle n'est pas restée longtemps, mais c'était un peu comme ma fille.[new]
 Revenez nous voir bientôt![end]</sn:string>
 </sn:area>
 
@@ -273,7 +273,7 @@ Palom, Porom, ne soyez pas un poids pour messire Cecil.[end]</sn:string>
 <sn:string index="5">Nous continuerons de prier![end]</sn:string>
 <sn:string index="6">Hâtez-vous vers la Lune![end]</sn:string>
 <sn:string index="7">Ancien: Le vaisseau magique est venu de la Lune![new]
-D'après les archives de Mysidia, en plus de la commande de vol normal, il y a un cristal de vol.[new]
+D'après les archives de Mysidia, en plus des commandes de vol habituelles, il y a un cristal de vol.[new]
 Si tu lui parles, tu pourras aller sur la Lune et en revenir![new]
 Cecil: Je vais tenter le coup![end]</sn:string>
 </sn:area>
@@ -364,7 +364,7 @@ Mais le trou est bouché, maintenant, et de toute façon, il faudrait savoir vol
 <sn:string index="5">Sans ténèbres, pas de lumière. C'est parce qu'il y a le jour qu'il y a la nuit. Tout obéit à la loi de la nature![new]
 C'est un monsieur qui s'appelle Ancêtre qui l'a dit, il paraît![end]</sn:string>
 <sn:string index="6">Vous voulez voir une danse mystérieuse? Elle vient du monde souterrain, il paraît. C'est parti![end]</sn:string>
-<sn:string index="7">Il paraît que nos ancêtres sont venus du monde souterrain. Là-bas aussi, il y a un soleil... un soleil de magma...[end]</sn:string>
+<sn:string index="7">Nos ancêtres seraient venus du monde souterrain. Là-bas aussi, il y a un soleil... un soleil de magma...[end]</sn:string>
 </sn:area>
 
 <sn:area id="33">
@@ -383,7 +383,7 @@ C'est un monsieur qui s'appelle Ancêtre qui l'a dit, il paraît![end]</sn:strin
 <sn:string index="0">Rien à signaler![end]</sn:string>
 <sn:string index="1">Dire que Sa Majesté était un monstre...[end]</sn:string>
 <sn:string index="2">L'ambiance au château est bien lourde, ces temps-ci...[end]</sn:string>
-<sn:string index="3">Peut-être étions-nous manipulés, nous aussi...[end]</sn:string>
+<sn:string index="3">On était peut-être manipulés, nous aussi...[end]</sn:string>
 <sn:string index="4">Vous partez tôt demain matin, je crois. Reposez-vous bien cette nuit.[end]</sn:string>
 <sn:string index="5">Ordre de Sa Majesté! Vous n'entrerez pas au château avant d'avoir livré l'Anneau Bombe au village de Mist![end]</sn:string>
 <sn:string index="6">Qui diable es-tu? Tu as un laissez-passer?[end]</sn:string>
@@ -395,7 +395,7 @@ C'est un monsieur qui s'appelle Ancêtre qui l'a dit, il paraît![end]</sn:strin
 <sn:string index="12">Cid: Rosa était inquiète! Si tu la fais pleurer, t'auras affaire à moi![new]
 Au fait, comment se portent mes aéronefs chéris? Tes hommes les malmènent trop.[new]
 Ben dis donc, t'en tires une tronche![new]
-Cecil: Eh bien en fait, Cid...[new]
+Cecil: Eh bien, en fait, Cid...[new]
 Cid: Quoi?! Aller chasser les Chimères? Personne d'autre que toi ne pourrait commander les Ailes Rouges![new]
 Pffff... qu'est-ce qui lui prend, au roi, en ce moment?[new]
 Il veut que je fasse un nouveau modèle d'aéronef, mais moi, je veux pas en faire des machines à tuer![new]
@@ -470,7 +470,7 @@ Il nous a laissé l'entretien des aéronefs et il réfléchit à je ne sais quoi
 <sn:string index="7">Nous défendrons le château, sur notre honneur de chevaliers dragons![end]</sn:string>
 <sn:string index="8">Si monsieur Caïn, notre capitaine des chevaliers dragons, et monsieur Cecil des Ailes Rouges font équipe, on n'a rien à craindre![end]</sn:string>
 <sn:string index="9">Je n'oserais plus regarder monsieur Caïn en face.[end]</sn:string>
-<sn:string index="10">On dit beaucoup de choses sur Sa Majesté, mais si ça venait aux oreilles du roi...[end]</sn:string>
+<sn:string index="10">On dit beaucoup de choses sur Sa Majesté, mais si jamais ça lui revenait aux oreilles...[end]</sn:string>
 <sn:string index="11">Nous veillerons sur le château en votre absence![end]</sn:string>
 <sn:string index="12">[bold]Caïn[normal]: Qu'est-ce qui ne va pas? Tu n'arrives pas à dormir?[end]</sn:string>
 <sn:string index="13">[bold]Cecil[normal]: C'est là?![new]
@@ -480,7 +480,7 @@ Il nous a laissé l'entretien des aéronefs et il réfléchit à je ne sais quoi
 </sn:area>
 
 <sn:area id="44">
-<sn:string index="0">Roi Baron: Cecil! Tu es sauf! Comme tu es devenu fort![new]
+<sn:string index="0">Roi Baron: Cecil! Tu es sain et sauf! Comme tu es devenu fort![new]
 Cecil: Majesté...[new]
 Roi Baron: Cette allure... Tu es donc devenu paladin. Mais vois-tu, un paladin, ça ne va pas du tout...[new]
 Cecil: Majesté... Non, Baron![end]</sn:string>
@@ -546,7 +546,7 @@ Cid: Moi? J'suis encore jeune, moi![end]</sn:string>
 </sn:area>
 
 <sn:area id="49">
-<sn:string index="0">Aïe! C'est là qu'un monstre m'a blessé![end]</sn:string>
+<sn:string index="0">Aïe! Pas là, un monstre m'a blessé![end]</sn:string>
 <sn:string index="1">C...Capitaine? Vous avez fière allure![end]</sn:string>
 <sn:string index="2">Capitaine...[end]</sn:string>
 <sn:string index="3">Vous êtes donc en vie![end]</sn:string>
@@ -652,7 +652,7 @@ Il nous faut absolument la Lumière du désert! Et pour ça... on a besoin de to
 </sn:area>
 
 <sn:area id="66">
-<sn:string index="0">Mes yeux... je n'y vois plus rien... Es-tu un ami? Ne les laisse pas prendre ce trésor... je t'en prie![end]</sn:string>
+<sn:string index="0">Mes yeux... je n'y vois plus rien... Es-tu un ami? Ne laisse pas ces brutes prendre le trésor... je t'en prie![end]</sn:string>
 </sn:area>
 
 <sn:area id="67">
@@ -706,7 +706,7 @@ Il nous faut absolument la Lumière du désert! Et pour ça... on a besoin de to
 
 <sn:area id="77">
 <sn:string index="0">Il paraît que vous avez été pris en embuscade sur le mont Hobs! Vous n'avez rien?[end]</sn:string>
-<sn:string index="1">Si seulement nous avions un aéronef, nous aurions un moyen de contre-attaquer![end]</sn:string>
+<sn:string index="1">Si seulement nous avions ne serait-ce qu'un aéronef, nous aurions un moyen de contre-attaquer![end]</sn:string>
 <sn:string index="2">Je ne dors pas. Je médite![end]</sn:string>
 <sn:string index="3">Soyez prudents![end]</sn:string>
 </sn:area>
@@ -752,10 +752,10 @@ Elle ne pourra rien contre le vrai mal. Abats Golbez, je compte sur toi![end]</s
 <sn:string index="0">Femme: Ah, te voilà rentré![new]
 Yang: C'est ma femme. Voici messire Cecil. Lui et ses amis m'ont sauvé la vie.[new]
 Femme de Yang: Merci bien! Dis donc, chéri, t'as vraiment le temps de traîner ici?[end]</sn:string>
-<sn:string index="1">Femme de Yang: Tu es sauf![new]
+<sn:string index="1">Femme de Yang: T'es vivant![new]
 Yang: Grâce à eux, Fabul et moi, nous voilà sauvés.[new]
 Femme de Yang: Merci d'avoir veillé sur mon homme![new]
-Yang: Personne ne t'a fait de mal, hein?[new]
+Yang: Et toi, tu n'es pas blessée?[new]
 Femme de Yang: Bien sûr que non! Je suis ta femme, quand même![new]
 Un soldat de Baron est bien venu, mais je lui ai fichu un coup de ma poêle à frire sur la tête![end]</sn:string>
 <sn:string index="2">Ne reste pas là à traîner! Ne reviens qu'après avoir battu les méchants pour de bon![end]</sn:string>
@@ -782,12 +782,12 @@ En prévision du combat contre ce monstre, montons ma tente et reprenons des for
 </sn:area>
 
 <sn:area id="85">
-<sn:string index="0">Tu veux que je danse? Quel rustre! Je fais partie de la garde royale![end]</sn:string>
+<sn:string index="0">Vous voulez que je danse? Quel rustre! Je fais partie de la garde royale![end]</sn:string>
 <sn:string index="1">On dit que Baron s'agite, mais ses troupes ne viendront sans doute pas jusqu'ici.[end]</sn:string>
 <sn:string index="2">Ça a beau ressembler à des justaucorps, ce sont bel et bien des tenues de combat! On y bouge facilement, et surtout, elles sont à la mode, non?[end]</sn:string>
 <sn:string index="3">Troia est protégée par des femmes. Et en fait, nous, les gardes, nous sommes toutes des femmes.[end]</sn:string>
 <sn:string index="4">Je ne suis pas une grand-mère! Je suis ministre, figurez-vous! Les clercs se trouvent au fond du château.[end]</sn:string>
-<sn:string index="5">Il paraît qu'un survivant de Damcyan s'est échoué sur nos côtes. Et il prétend être prince...[end]</sn:string>
+<sn:string index="5">Il paraît qu'un survivant de Damcyan s'est échoué sur nos côtes. Et il prétend être le prince...[end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
 <sn:string index="7">Troia n'a encore jamais été en guerre. Si la guerre éclatait, serions-nous seulement capables de défendre notre pays...?[end]</sn:string>
 </sn:area>
@@ -820,7 +820,7 @@ Entre des mains maléfiques, il devient terrible![end]</sn:string>
 <sn:string index="22">S'il y a vraiment plus de quatre cristaux, comme on le dit, il reste de l'espoir.[end]</sn:string>
 <sn:string index="23">C'est nous, les huit clercs, qui gouvernons Troia. Nous avions reçu la bénédiction du cristal de la Terre, mais maintenant...[end]</sn:string>
 <sn:string index="24">Mais que s'est-il donc passé?![end]</sn:string>
-<sn:string index="25">Oh non! Ce n'est pas seulement Troia. Le monde entier est en danger, à présent![end]</sn:string>
+<sn:string index="25">Oh non! Ce n'est plus seulement Troia, c'est le monde entier qui est en danger![end]</sn:string>
 <sn:string index="26">[bold]Clercs[normal]: C'est...![end]</sn:string>
 <sn:string index="27">[bold]Clercs[normal]: C'est le cristal de la Terre! Vous l'avez ramené! Hourra![end]</sn:string>
 <sn:string index="28">«Tu as le cristal, on dirait.»[end]</sn:string>
@@ -925,13 +925,13 @@ Soin, Soin 2, Soin 3![end]</sn:string>
 </sn:area>
 
 <sn:area id="105">
-<sn:string index="0">Mets tes personnages avec peu d'énergie au rang arrière de ton groupe![new]
+<sn:string index="0">Mets tes personnages les plus fragiles au rang arrière de ton groupe![new]
 Si tu déplaces le curseur vers la gauche pendant un combat, tu peux inverser les rangs avant et arrière.[new]
 Si tu appuies à droite, tu te mets en garde![new]
 De plus, si tu veux utiliser une arme en tant qu'objet dans un combat, sélectionne «Objets»[new]
 et déplace le curseur tout en haut pour sélectionner ton arme![new]
 Utilise ça aussi pour changer d'arme ou refaire le plein de flèches![end]</sn:string>
-<sn:string index="1">Tu dois prendre rapidement des décisions au cours des combats! Si tu n'es pas sûr de toi, baisse la vitesse de combat![new]
+<sn:string index="1">En combat, il faut se décider vite! Si tu n'es pas sûr de toi, baisse la vitesse de combat![new]
 Si tu es sûr de toi, tu peux régler le mode de combat sur Actif dans les Options.[new]
 Les monstres t'attaqueront alors même pendant que tu sélectionnes des objets ou des sorts... pour rendre la bataille encore plus palpitante![end]</sn:string>
 <sn:string index="2">Il y a des endroits dans les grottes où tu peux sauvegarder ta partie. Profites-en![end]</sn:string>
@@ -1043,7 +1043,7 @@ Mieux vaudrait dresser une tente dehors, par précaution![end]</sn:string>
 [bold]Cecil[normal]: Je vois... Les flammes de l'Anneau Bombe... Mist...[end]</sn:string>
 <sn:string index="3">[bold]Rosa[normal]: Écoute, Rydia. Tu es la seule ici à avoir le pouvoir de faire fondre cette glace.[new]
 [bold]Rydia[normal]: ...[new]
-[bold]Rosa[normal]: Si nous ne faisons pas fondre cette glace pour aller à Fabul, beaucoup d'autres gens vont connaître un sort affreux... Je t'en prie... trouve le courage![new]
+[bold]Rosa[normal]: Si nous ne faisons pas fondre cette glace pour aller à Fabul, beaucoup d'autres gens vont connaître un sort affreux... Je t'en prie... courage![new]
 [bold]Edward[normal]: Le courage...[new]
 [bold]Rosa[normal]: Rydia, s'il te plaît![new]
 [bold]Edward[normal]: Allez, Rydia![new]
@@ -1078,7 +1078,7 @@ Edward: Je suis le prince de Damcyan.[new]
 Cecil: Rosa et moi servions Baron. Et cette petite...[new]
 Trompé par le roi de Baron, j'ai...[new]
 Rydia: ...[end]</sn:string>
-<sn:string index="8">[bold]Yang[normal]: Vous avez aussi vos propres raisons, je vois... Merci! Puis-je vous demander votre aide?[new]
+<sn:string index="8">[bold]Yang[normal]: Vous avez tous vos raisons, je vois... Merci! Puis-je vous demander votre aide?[new]
 [bold]Cecil[normal]: Bien sûr! En route pour Fabul![new]
 [bold]Yang[normal]: Fabul est à l'est des montagnes. Dépêchons-nous![end]</sn:string>
 <sn:string index="9">[force_bold]Le moine Yang a rejoint l'équipe![force_normal][delay][0x28][end]</sn:string>
@@ -1145,11 +1145,11 @@ Porom: Oui![end]</sn:string>
 <sn:string index="6">Cecil: Arrêtez!![new]
 Palom et Porom: Pétrifier![end]</sn:string>
 <sn:string index="7">[bold]Cecil[normal]: Palom... Porom!![music][0x2a][delay][0x28][end]</sn:string>
-<sn:string index="8">Ils se sont pétrifiés de leur propre volonté... Ça n'a donc aucun effet...[end]</sn:string>
+<sn:string index="8">Ils se sont pétrifiés de leur plein gré... Le sort reste sans effet...[end]</sn:string>
 <sn:string index="9">[bold]Yang[normal]: Des enfants si jeunes...![end]</sn:string>
-<sn:string index="10">[bold]Cid[normal]: C'est l'heure de les venger! En route avec l'Enterprise!![end]</sn:string>
+<sn:string index="10">[bold]Cid[normal]: On va les venger! Je sors l'Enterprise!![end]</sn:string>
 <sn:string index="11">[bold]Tella[normal]: Petits imprudents...! Tenez bon! Esuna![end]</sn:string>
-<sn:string index="12">Sa Majesté est en colère contre vous. Le roi refuse de vous voir tant que vous n'aurez pas livré l'Anneau Bombe à Mist.[end]</sn:string>
+<sn:string index="12">Sa Majesté est en colère contre vous. Il refuse de vous voir tant que vous n'aurez pas livré l'Anneau Bombe à Mist.[end]</sn:string>
 <sn:string index="13">[bold]Tella[normal]: Jeunes écervelés! C'est ce vieux croûton qui aurait dû mourir, pas eux![end]</sn:string>
 </sn:area>
 
@@ -1381,7 +1381,7 @@ Au sous-sol, il y a la salle d'entraînement.[end]</sn:string>
 </sn:area>
 
 <sn:area id="188">
-<sn:string index="0">«Vous nous avez fait attendre!»[end]</sn:string>
+<sn:string index="0">«On vous attendait!»[end]</sn:string>
 <sn:string index="1">«Le géant ne s'arrêtera pas!»[end]</sn:string>
 <sn:string index="2">«Krê krê krê... Vous...»[end]</sn:string>
 <sn:string index="3">«Vous mourrez ici même...!»[end]</sn:string>
@@ -1389,7 +1389,7 @@ Au sous-sol, il y a la salle d'entraînement.[end]</sn:string>
 Scarmiglione: Seigneur Zémus...[new]
 Cagnazzo: Nous a donné une nouvelle vie...[new]
 Barbariccia: Pour vous tuer![new]
-Rubicante: Quel plaisir de vous affronter à nouveau! Mais lors de notre dernier combat, vous nous avez appris ce que veut dire unir ses forces...[new]
+Rubicante: Quel plaisir de vous affronter à nouveau! Mais lors de notre dernier combat, vous m'avez appris ce que veut dire unir ses forces...[new]
 Allez, je vais vous soigner![end]</sn:string>
 <sn:string index="5">[bold]Rubicante[normal]: Attaquez-nous avec tout ce que vous avez![end]</sn:string>
 <sn:string index="6">[bold]Scarmiglione[normal]: Seigneur Zémus![end]</sn:string>
@@ -1434,7 +1434,7 @@ Allez, je vais vous soigner![end]</sn:string>
 <sn:string index="1">[bold]Caïn[normal]: Tiens, tu es toujours en vie, Cecil.[end]</sn:string>
 <sn:string index="2">Cid: Caïn, à quoi tu joues?![end]</sn:string>
 <sn:string index="3">Cecil: Rosa... est saine et sauve, j'espère?[new]
-Caïn: Tu t'inquiètes pour elle, hein?[new]
+Caïn: Alors, tu t'inquiètes quand même pour elle?[new]
 Si tu tiens à la vie de Rosa... apporte-moi en échange le cristal de la Terre de Troia.[new]
 Cecil: Quoi?![end]</sn:string>
 <sn:string index="4">[bold]Tella[normal]: Lâche![new]
@@ -1624,7 +1624,7 @@ Il creuse un passage vers la tour de Babil pour venger le roi et la reine. Mais 
 </sn:area>
 
 <sn:area id="232">
-<sn:string index="0">Je suis la plus belle du village! Trop petite, tu vois pas bien? Regarde de trèèèèès près![end]</sn:string>
+<sn:string index="0">Je suis la plus belle du village! Tu me vois pas bien, je suis trop petite? Regarde de trèèèèès près![end]</sn:string>
 <sn:string index="1">Ah là là, avoir une fille aussi jolie, ce n'est que du souci![end]</sn:string>
 </sn:area>
 
@@ -1773,7 +1773,7 @@ Vous avez obtenu Excalibur![music][0x29][delay][0x28][end]</sn:string>
 <sn:string index="2">Golbez est un méchant! Mais vous, vous avez pas l'air méchants![end]</sn:string>
 <sn:string index="3">Allez voir le roi Giotto![end]</sn:string>
 <sn:string index="4">Rien à signaler![end]</sn:string>
-<sn:string index="5">Pas de problèmes ici non plus![end]</sn:string>
+<sn:string index="5">Rien à signaler ici non plus![end]</sn:string>
 <sn:string index="6">Golbez a battu en retraite![end]</sn:string>
 <sn:string index="7">À la surface, y a plein de méchants?[end]</sn:string>
 </sn:area>
@@ -1790,7 +1790,7 @@ Vous avez obtenu Excalibur![music][0x29][delay][0x28][end]</sn:string>
 
 <sn:area id="265">
 <sn:string index="0">Les chars sont la principale force des Nains! On se laissera pas battre comme ça![end]</sn:string>
-<sn:string index="1">Le roi gâte la princesse Luca pour deux, pour lui et pour la défunte reine![end]</sn:string>
+<sn:string index="1">Le roi gâte la princesse Luca, pour lui et pour la défunte reine![end]</sn:string>
 <sn:string index="2">Lali-ho! Vous l'avez retenu?[end]</sn:string>
 <sn:string index="3">Le monde souterrain, c'est chouette, une fois qu'on s'y fait! Restez pour de bon, si vous voulez, Lali![end]</sn:string>
 <sn:string index="4">[bold]Cecil[normal]: Je suis désolé. Golbez a pris le cristal...[new]
@@ -1820,7 +1820,7 @@ Je prierai pour votre réussite![end]</sn:string>
 <sn:string index="10">Giotto: Allez à Mysidia! Tout repose sur vous![end]</sn:string>
 <sn:string index="11">On dit que le collier de Luca est un souvenir de sa défunte mère.[end]</sn:string>
 <sn:string index="12">Près de la grotte Scellée, y a le continent de Toméra, avec d'autres Nains![new]
-Mais on ne peut pas y aller à cause de la lave![end]</sn:string>
+Mais pour l'instant, la lave nous empêche d'y aller![end]</sn:string>
 <sn:string index="13">Si vous pouviez voler, vous pourriez aller à la grotte Scellée. Mais les Nains ne peuvent pas voler! On compte sur vous![end]</sn:string>
 <sn:string index="14">Il paraît qu'il y a une grotte, quelque part dans le monde souterrain, qui mène au monde des Chimères![end]</sn:string>
 <sn:string index="15">Vous ne pouvez pas voler au-dessus de la lave? Si le vieux de l'aéronef était là, il pourrait pas vous bricoler ça?[end]</sn:string>
@@ -1919,7 +1919,7 @@ Mais on ne peut pas y aller à cause de la lave![end]</sn:string>
 </sn:area>
 
 <sn:area id="283">
-<sn:string index="0">Vous combattez aussi Golbez? Prenez ce trésor, et courage![end]</sn:string>
+<sn:string index="0">Vous aussi, vous combattez Golbez? Prenez ce trésor, et courage![end]</sn:string>
 <sn:string index="1">Le roi Giotto vous a donné sa permission! Faites bon usage de ce trésor![end]</sn:string>
 </sn:area>
 
@@ -2134,7 +2134,7 @@ Revenez vivants![end]</sn:string>
 <sn:area id="316">
 <sn:string index="0">Ça faisait longtemps, Rydia![end]</sn:string>
 <sn:string index="1">Ici, ce sont la reine Asura et le roi des Chimères qui gouvernent.[end]</sn:string>
-<sn:string index="2">Il paraît que nos copains de l'autre monde font des bêtises![end]</sn:string>
+<sn:string index="2">Paraît que nos copains de l'autre monde font des bêtises![end]</sn:string>
 <sn:string index="3">Il paraît que tant que vous n'aurez pas vaincu dame Asura, le roi ne vous écoutera même pas![end]</sn:string>
 <sn:string index="4">Salut, Rydia! Quoi? C'est bizarre que je parle?[end]</sn:string>
 <sn:string index="5">C'est la bibliothèque des Chimères. Tout le savoir du monde y est réuni![end]</sn:string>
@@ -2168,7 +2168,7 @@ Aux méchants, elles paraissent terrifiantes... aux justes, elles apparaissent c
 <sn:string index="1">On ne s'ennuie jamais, ici. Il y a tellement de livres qu'il faudrait une éternité pour tous les lire![end]</sn:string>
 <sn:string index="2">Le Bestiaire révélera la nature même des monstres qui résistent à Libra...[end]</sn:string>
 <sn:string index="3">Chimères, monstres, humains... D'où viennent-ils, où vont-ils... C'est un mystère éternel...[end]</sn:string>
-<sn:string index="4">Il y a bien longtemps, une immense baleine est venue de la Lune sur cette terre... Maintenant, elle dort d'un sommeil profond au sein d'un dragon.[end]</sn:string>
+<sn:string index="4">Il y a bien longtemps, une immense baleine est venue de la Lune sur cette terre... Maintenant, elle dort d'un sommeil profond dans le ventre d'un dragon.[end]</sn:string>
 <sn:string index="5">Plus grand encore que le roi des Chimères... On dit que le dieu des Chimères qui nous a créés veille sur nous de loin. Il ne connaît pas la défaite...[new]
 Seul celui qui saura retourner sa puissance contre lui pourra le vaincre...[end]</sn:string>
 <sn:string index="6">Il y a deux lunes... Mais on dit que dans les temps anciens, il n'y en avait qu'une seule.[end]</sn:string>
@@ -2236,7 +2236,7 @@ Il n'a été vaincu qu'une fois, quand la foudre est tombée sur son épée.[end
 <sn:string index="4">N'emmenez pas Yang![end]</sn:string>
 <sn:string index="5">Yang, vous ne l'aurez pas![end]</sn:string>
 <sn:string index="6">Vous, les humains, vous êtes si violents![end]</sn:string>
-<sn:string index="7">Nous l'avons trouvé évanoui à l'entrée de notre grotte. Mais depuis, il ne s'est pas réveillé... Pourtant, nous le soignons sans relâche...[new]
+<sn:string index="7">Nous l'avons trouvé évanoui à l'entrée de notre grotte. Et depuis, il n'a plus rouvert les yeux... Pourtant, nous le soignons sans relâche...[new]
 Notre amour ne suffit donc pas...?[end]</sn:string>
 <sn:string index="8">Et si Yang mourait, hein?![end]</sn:string>
 <sn:string index="9">[bold]Yang[normal]: Mmh... Hmm... est-ce déjà l'heure de l'entraînement? Laissez-moi dormir encore un peu...[end]</sn:string>
@@ -2364,7 +2364,7 @@ Quand vous aurez besoin de moi, prononcez mon nom... Bahamut...![end]</sn:string
 
 <sn:area id="353">
 <sn:string index="0">Nous sommes les cristaux de la Lune.[end]</sn:string>
-<sn:string index="1">Cette lune se maintient en équilibre grâce aux huit cristaux de la Planète Bleue.[end]</sn:string>
+<sn:string index="1">La Lune se maintient grâce à son équilibre avec les huit cristaux de la Planète Bleue.[end]</sn:string>
 <sn:string index="2">Les Sélénites dorment d'un profond sommeil sous cette terre. FuSoYa, leur gardien, veille sur eux.[end]</sn:string>
 <sn:string index="3">Zémus est un homme terrible. Bien qu'il soit scellé profondément sous le sol, son esprit maléfique ne cesse de gagner en puissance...[end]</sn:string>
 <sn:string index="4">C'est nous, les huit cristaux, qui maintenons Zémus sous notre sceau.[end]</sn:string>
@@ -2378,7 +2378,7 @@ Quand vous aurez besoin de moi, prononcez mon nom... Bahamut...![end]</sn:string
 <sn:string index="12">Une énergie phénoménale règne entre les ondes mentales de Zémus et les nôtres.[end]</sn:string>
 <sn:string index="13">Même FuSoYa... pourra-t-il vaincre Zémus, dont la force mentale a tant grandi?[end]</sn:string>
 <sn:string index="14">Allez au noyau de la Lune![end]</sn:string>
-<sn:string index="15">Nous allons vous conduire au chemin du noyau![end]</sn:string>
+<sn:string index="15">Nous allons vous ouvrir le chemin du noyau![end]</sn:string>
 </sn:area>
 
 <sn:area id="354">
