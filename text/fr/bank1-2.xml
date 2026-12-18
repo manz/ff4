@@ -10,7 +10,7 @@ Edge: Merde!![end]</sn:pointer>
     <sn:pointer id="4">[bold]Rydia[normal]: On ne peut... on ne peut plus rien faire?[new]
 [bold]Cecil[normal]: Qu'est-ce que c'est?![end]</sn:pointer>
     <sn:pointer id="5">[bold]Cid[normal]: Maintenant que je suis là, plus besoin de vous en faire! Moteurs à fond!![end]</sn:pointer>
-    <sn:pointer id="6">[bold]Edward[normal]: Cecil! Voyez le courage que vous m'avez appris![end]</sn:pointer>
+    <sn:pointer id="6">[bold]Edward[normal]: Cecil! Regarde le courage que vous m'avez appris![end]</sn:pointer>
     <sn:pointer id="7">[bold]Edge[normal]: On arrive trop tard! C'est moi qui devais lui régler son compte![new]
 [bold]Golbez[normal]: Cecil...[end]</sn:pointer>
     <sn:pointer id="8">[bold]Giotto[normal]: Les chars des Nains sont là! Pour notre Terre Mère, nous aussi, nous allons nous battre![end]</sn:pointer>
@@ -112,7 +112,7 @@ Zémus...!![end]</sn:pointer>
 [bold]Rydia[normal]: Je l'ai déjà dit, non? C'est notre combat à tous. Et puis, je suis la seule à pouvoir appeler les Chimères![new]
 [bold]Cecil[normal]: Rydia... Très bien... Allons-y![new]
 C'est notre combat à tous![end]</sn:pointer>
-    <sn:pointer id="46">[bold]Cecil[normal]: Rosa et Rydia, vous restez ici. Nous irons seuls, tous les trois.[force_new]
+    <sn:pointer id="46">[bold]Cecil[normal]: Rosa et Rydia, vous restez ici. On y va seuls, tous les trois.[force_new]
 Cette fois, rien ne dit qu'on reviendra vivants![new]
 [bold]Rosa[normal]: Cecil![new]
 [bold]Rydia[normal]: Tu ne peux pas nous faire ça![new]
@@ -310,7 +310,7 @@ La voix de mon frère...[delay][0x10] Il m'a dit... adieu...[delay][0x10][close_
     <sn:pointer id="132">Zéromus: ...Souffrez... Périssez... Jusqu'à ce que tout soit anéanti... ma haine ne s'éteindra pas...[new]
 À votre tour, maintenant... Venez... dans mes ténèbres...![end]</sn:pointer>
     <sn:pointer id="133">[bold]Porom[normal]: Ancien![end]</sn:pointer>
-    <sn:pointer id="134">[bold]Palom[normal]: Mon pote et sa bande![end]</sn:pointer>
+    <sn:pointer id="134">[bold]Palom[normal]: Mon pote et les autres...![end]</sn:pointer>
     <sn:pointer id="135">Ancien: Je sais![end]</sn:pointer>
     <sn:pointer id="136">Ancien: L'heure est venue de prier pour eux... non, pour ce monde tout entier![end]</sn:pointer>
     <sn:pointer id="137">[bold]Ancien[normal]: Palom, Porom! Portons les prières de tous jusqu'à messire Cecil![end]</sn:pointer>

@@ -21,7 +21,7 @@
     <sn:pointer id="17">Place au Gros Chocobo![end]</sn:pointer>
     <sn:pointer id="18">[bold]Tella[normal]: Anna... tu es encore en vie...[new]
 [bold]Anna[normal]: Père... il... Edward est le prince de Damcyan... Il est venu à Kaïpo déguisé en barde pour cacher son identité...[new]
-Pardonne-moi, père... de m'être enfuie ainsi... J'aime Edward... Mais toi que j'aime tant... je voulais ta bénédiction...[new]
+Pardonne-moi, père... de m'être enfuie ainsi... J'aime Edward... Mais il me fallait ta bénédiction, à toi que j'aime tant...[new]
 Alors que nous retournions à Kaïpo...[new]
 [bold]Edward[normal]: Les Ailes Rouges de Baron, menées par un certain Golbez...[new]
 [bold]Cecil[normal]: Mais qui est ce Golbez?[new]
@@ -155,7 +155,7 @@ Yang: ...Je vous dois beaucoup.[end]</sn:pointer>
 Cecil: À Baron. Si les soldats nous entendent, on aura des ennuis.[new]
 Montons dans la chambre préparer un plan! [force_bold]Le moine Yang a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="76">Yang: Et qui sont vos compagnons?[new]
-Cecil: Tella, le sage. Sa fille et Edward...[new]
+Cecil: Tella, le sage. Sa fille et Edward étaient...[new]
 Tella: Ma fille a aimé cet homme au point d'en mourir...[new]
 Yang: Je vois... Je suis Yang, capitaine des moines de Fabul.[end]</sn:pointer>
     <sn:pointer id="77">Porom: Palom![new]
@@ -274,7 +274,7 @@ Tella: Ma fille unique. Elle s'est enfuie à Damcyan avec un barde... tout ça p
 [bold]Cecil[normal]: J'ai une amie à Kaïpo qui souffre d'une fièvre terrible.[new]
 [bold]Tella[normal]: La Lumière du désert, hein... Sans elle, même moi je ne peux rien. Vous êtes pressés, vous aussi...[new]
 [bold]Cecil[normal]: Quel est ce monstre, dans la grotte?[new]
-[bold]Tella[normal]: Un monstre effrayant, avec huit pattes immenses. Il nous faudra le battre si nous voulons sauver Anna et ton amie...[force_new]
+[bold]Tella[normal]: Un monstre effrayant, avec huit pattes immenses. Il nous faudra le battre, pour Anna comme pour ton amie...[force_new]
 Et ce mauvais pressentiment, du côté de Damcyan... pourvu que je me trompe...[end]</sn:pointer>
     <sn:pointer id="116">Cid: Bah, je reviens vite! Et gonflé à bloc![new]
 Soyez sages en m'attendant![end]</sn:pointer>
@@ -521,7 +521,7 @@ Alors j'ai pensé que peut-être...[new]
 [bold]Yang[normal]: Grâce à vous, nous voilà sauvés.[new]
 [bold]Edward[normal]: Oh... je n'ai rien fait de spécial... Aïe![end]</sn:pointer>
     <sn:pointer id="228">Edward: Maître Tella...[new]
-Tella: Anna était heureuse... Elle était aimée d'un homme aussi courageux que toi...[new]
+Tella: Anna était heureuse... d'être aimée d'un homme aussi courageux que toi...[new]
 Edward: Maître Tella...[new]
 Tella: Pour l'instant, ne pense qu'à guérir. Je vengerai Anna avec Météore! Edward... pour toi aussi.[new]
 Edward: ...Merci.[new]
@@ -573,7 +573,7 @@ Tella: Mais moi, j'ai des comptes à régler avec toi![end]</sn:pointer>
 Golbez: Ce Météore a brisé mon sort! De toute façon, tu ne me sers plus à rien. Vous me le paierez![end]</sn:pointer>
     <sn:pointer id="241">[bold]Cecil[normal]: Tu n'iras nulle part, Golbez![end]</sn:pointer>
     <sn:pointer id="242">[bold]Golbez[normal]: Grrr... Ne me sous-estime pas![end]</sn:pointer>
-    <sn:pointer id="243">[bold]Cecil[normal]: Argh... Pourquoi... ne m'achèves-tu pas...[new]
+    <sn:pointer id="243">[bold]Cecil[normal]: Argh... Pourquoi... ne m'achèves-tu pas...?[new]
 [bold]Golbez[normal]: Tu es...[new]
 [bold]Cecil[normal]: ?[new]
 [bold]Golbez[normal]: Mais qui es-tu donc...? Argh... Grrr![new]
@@ -629,7 +629,7 @@ Cid: Haaa![end]</sn:pointer>
     <sn:pointer id="265">Cid: Qu'est-ce qu'il y a?[new]
 Caïn: Il s'agit des cristaux...[new]
 Cecil: On nous a aussi pris le cristal de la Terre que Troia nous avait prêté... Golbez a donc tous les cristaux.[new]
-Caïn: Non, il n'en a que quatre![new]
+Caïn: Non, il n'en a encore que quatre![new]
 Rosa: Mais il n'en existe que quatre...[new]
 Cid: Il y a des rumeurs là-dessus![new]
 Rosa: Ne me dis pas que...[new]
@@ -687,7 +687,7 @@ Golbez: Merci pour l'autre jour. Mais celui qui maniait Météore n'est plus de 
 Pour vous remercier, je vais vous dire pourquoi je rassemble les cristaux.[force_new]
 Lumière et ténèbres réunies... huit cristaux... C'est la clé pour réveiller la tour de Babil, le chemin scellé vers la Lune.[force_new]
 On dit qu'il y a sur la Lune un pouvoir qui dépasse l'entendement. Avec ce cristal, j'en ai maintenant sept... Il n'en reste plus qu'un.[new]
-Et c'est grâce à vous. Il serait impoli de ne pas vous rendre la politesse.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
+Et c'est grâce à vous. Il serait impoli de ne pas vous rendre la pareille.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
     <sn:pointer id="279">[bold]Cecil[normal]: On l'a vaincu! On a battu Golbez![end]</sn:pointer>
     <sn:pointer id="280">Rosa: C'est grâce à toi, Rydia![new]
 Cecil: Mais... comment as-tu pu grandir si vite?[new]
@@ -906,7 +906,7 @@ Je t'affronterai quand tu voudras![end]</sn:pointer>
 Ce n'est plus qu'une question de temps. Il faut que vous preniez le cristal avant lui. Luca![end]</sn:pointer>
     <sn:pointer id="358">[bold]Cecil[normal]: Cid...[new]
 [bold]Rosa[normal]: Tu as été bien imprudent...[new]
-[bold]Cid[normal]: ...On dirait que mon tour est passé... Et dans l'état où je suis...[new]
+[bold]Cid[normal]: ...On dirait que j'ai fait mon temps... Et dans l'état où je suis...[new]
 Tout ce que je peux faire, c'est bricoler des aéronefs...[end]</sn:pointer>
     <sn:pointer id="359">Edge: Pfff... Pépé, chapeau![new]
 Rydia: Remets-toi vite...[end]</sn:pointer>
@@ -925,13 +925,13 @@ Tella: On dirait bien. Avec ce sort, je vengerai Anna![new]
 Ancien: Anna?[new]
 Tella: Golbez l'a tuée! Lui, c'est moi qui l'abattrai avec Météore![new]
 Ancien: Tella! Se battre par haine, c'est courir à sa perte! Et dans ton état, Météore est trop dangereux![new]
-Tella: Même si cela doit me détruire! Lui, je ne lui pardonnerai jamais![new]
+Tella: Même si je dois courir à ma perte! Lui, je ne lui pardonnerai jamais![new]
 Ancien: Je m'en doutais. Tu n'as pas changé.[new]
 Tella: Toi non plus...[new]
 Ancien: Et puis, messire Cecil est devenu paladin. Si vous unissez vos forces...![new]
 Cecil: Mais pour affronter Golbez, nous devons retourner à Baron et prendre un aéronef...[new]
 Ancien: Bien... Je vais briser le sceau de la Route du Démon![new]
-En tant que paladin, tu peux traverser la Route du Démon! Va à Baron![new]
+Maintenant que tu es paladin, tu devrais pouvoir l'emprunter! Va à Baron![new]
 J'entrerai dans la tour des Prières et prierai pour vous... Je compte sur toi... paladin Cecil![new]
 Cecil: Oui![end]</sn:pointer>
     <sn:pointer id="364">[bold]Luca[normal]: Père, qu'y a-t-il?[new]
@@ -967,7 +967,7 @@ Edge: Attends, enfoiré!![end]</sn:pointer>
     <sn:pointer id="374">Cecil: Le mur![new]
 Rydia: Il bouge![new]
 Caïn: La grotte Scellée porte bien son nom! Même après avoir pris le cristal, on ne peut pas baisser la garde![new]
-Edge: Alors on va le démolir![end]</sn:pointer>
+Edge: Alors on casse tout![end]</sn:pointer>
     <sn:pointer id="375">[bold]Rydia[normal]: On a réussi![new]
 [bold]Edge[normal]: Va te faire voir![end]</sn:pointer>
     <sn:pointer id="376">Golbez: Haaa ha ha ha ha...![end]</sn:pointer>
@@ -1005,8 +1005,8 @@ Porom: Quitte à jouer la comédie, soyez au moins plus convaincant![new]
 Cecil: Toi aussi, Golbez t'a...[new]
 Beigan: Je vous prierais de ne pas parler ainsi... Il m'a fait un don merveilleux.[new]
 Un pouvoir si magnifique![end]</sn:pointer>
-    <sn:pointer id="383">Vous avez fait de Léviathan votre allié. Mais pour cela, nul besoin du pouvoir de la Lumière.[new]
-Quant à savoir si la vraie Lumière réside en vous... c'est moi, le dieu des Chimères... Bahamut, qui en jugerai![end]</sn:pointer>
+    <sn:pointer id="383">Vous avez fait de Léviathan votre allié. Mais pour cela, nul besoin du pouvoir de la lumière.[new]
+Quant à savoir si la vraie lumière réside en vous... c'est moi, le dieu des Chimères... Bahamut, qui en jugerai![end]</sn:pointer>
     <sn:pointer id="384">[force_bold]Rydia a appris Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="385">Beigan: Vous êtes sain et sauf![new]
 Cecil: Beigan! Ne me dis pas que toi aussi...[new]

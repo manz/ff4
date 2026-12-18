@@ -41,7 +41,7 @@
     <sn:pointer id="38">Yang: C'est fou ! C'est vous qui n'y survivrez pas ![end]</sn:pointer>
     <sn:pointer id="39">Tella: Que toute ma vie se change en PM ![end]</sn:pointer>
     <sn:pointer id="40">Toi... je vais t'abattre !![end]</sn:pointer>
-    <sn:pointer id="41">Golbez: Quoi... impossible ! Météore... ![end]</sn:pointer>
+    <sn:pointer id="41">Golbez: Argh... impossible ! Météore ![end]</sn:pointer>
     <sn:pointer id="42">Golbez: Un vieillard comme toi...[end]</sn:pointer>
     <sn:pointer id="43">...n'a pas la force de me vaincre ![end]</sn:pointer>
     <sn:pointer id="44">Pauvre fou ![end]</sn:pointer>
@@ -141,10 +141,10 @@
     <sn:pointer id="138">Un monstre a surgi de la porte ![end]</sn:pointer>
     <sn:pointer id="139">T'es encore un bleu ![end]</sn:pointer>
     <sn:pointer id="140">Regarde un peu mon statut ![end]</sn:pointer>
-    <sn:pointer id="141">Vulnérable aux nuits blanches.[end]</sn:pointer>
-    <sn:pointer id="142">Vulnérable aux filles à lunettes.[end]</sn:pointer>
+    <sn:pointer id="141">Vulnérable aux nuits blanches[end]</sn:pointer>
+    <sn:pointer id="142">Vulnérable aux filles à lunettes[end]</sn:pointer>
     <sn:pointer id="143">Rubicante: Cette fois, je m'avoue vaincu, mais...[end]</sn:pointer>
-    <sn:pointer id="144">Vulnérable à tout.[end]</sn:pointer>
+    <sn:pointer id="144">Vulnérable à tout[end]</sn:pointer>
     <sn:pointer id="145">Ça ne devait pas se passer comme ça...[end]</sn:pointer>
     <sn:pointer id="146">Frapper un pauvre gars comme moi ?![end]</sn:pointer>
     <sn:pointer id="147">Aïe, pitié ![end]</sn:pointer>
@@ -160,10 +160,10 @@
     <sn:pointer id="157">Palom: Mon pote ![end]</sn:pointer>
     <sn:pointer id="158">Porom: Nous vous envoyons notre magie ![end]</sn:pointer>
     <sn:pointer id="159">Leur tendresse vous a donné la force de vivre ![end]</sn:pointer>
-    <sn:pointer id="160">Yang: Concentrez votre esprit ![end]</sn:pointer>
+    <sn:pointer id="160">Yang: Concentrez-vous ![end]</sn:pointer>
     <sn:pointer id="161">Cid: Surtout, reviens-nous ![end]</sn:pointer>
     <sn:pointer id="162">Leurs prières vous ont donné la force de tenir ![end]</sn:pointer>
-    <sn:pointer id="163">FuSoYa: Ô lune, accorde-nous ta lumière ![end]</sn:pointer>
+    <sn:pointer id="163">FuSoYa: Ô Lune, accorde-nous ta lumière ![end]</sn:pointer>
     <sn:pointer id="164">Golbez: Mon frère ![end]</sn:pointer>
     <sn:pointer id="165">Le pouvoir sacré qui dort en toi...[end]</sn:pointer>
     <sn:pointer id="166">confie-le au cristal ![end]</sn:pointer>
