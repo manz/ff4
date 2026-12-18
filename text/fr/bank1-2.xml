@@ -43,7 +43,7 @@ Edge: Il ne bouge plus![end]</sn:pointer>
     <sn:pointer id="23">[bold]Golbez[normal]: Comment avez-vous osé arrêter le géant!![new]
 [bold]FuSoYa[normal]: Toi![end]</sn:pointer>
     <sn:pointer id="24">[bold]Golbez[normal]: Qui es-tu, toi?![new]
-[bold]FuSoYa[normal]: Toi! Sais-tu seulement qui tu es?![new]
+[bold]FuSoYa[normal]: Sais-tu seulement qui tu es?![new]
 [bold]Golbez[normal]: Non, arrête!![new]
 [bold]FuSoYa[normal]: Ouvre les yeux![end]</sn:pointer>
     <sn:pointer id="25">[bold]Golbez[normal]: ...Pourquoi étais-je donc rongé par tant de haine...[new]
@@ -138,7 +138,7 @@ Cela vaut peut-être la peine d'écouter ce que tu as à dire.[new]
 [bold]Cecil[normal]: Je combats un certain Golbez, qui manipule Baron.[new]
 Mais une amie a été capturée, et alors que nous allions la secourir, Léviathan nous a attaqués, et mes autres compagnons...[new]
 [bold]Ancien[normal]: ...Cela aussi doit être une épreuve qui t'est imposée.[new]
-Mais tant que tu te fieras à la lame noire, non seulement tu ne pourras pas vaincre le mal véritable,[force_new] mais ton propre cœur risque à tout moment d'y sombrer.[new]
+Mais tant que tu te fieras à la lame noire, non seulement tu ne pourras pas vaincre le mal véritable,[force_new] mais ton propre cœur risque à tout moment de sombrer dans le mal.[new]
 Si tu souhaites combattre avec un cœur pur, va au mont de l'Épreuve, à l'est. Un grand destin t'y attend.[new]
 [bold]Cecil[normal]: Mais je dois sauver mon amie au plus vite![new]
 [bold]Ancien[normal]: Une personne qui t'est chère, n'est-ce pas? Mais ne te précipite pas! Tu sembles porter un lourd destin...[new]
@@ -172,7 +172,7 @@ Il les a sans doute fait rassembler pour mettre en marche l'ascenseur dimensionn
 Avec cet ascenseur, il veut faire descendre le géant de Babil sur votre planète et tout réduire en cendres...![new]
 [bold]Rosa[normal]: Non...[new]
 [bold]FuSoYa[normal]: Mais la plupart des Sélénites ne sont pas ainsi.[new]
-Nous attendons que les habitants de la Planète Bleue aient assez évolué pour parler avec nous d'égal à égal...[force_new]
+Nous veillons sur les habitants de la Planète Bleue, en attendant qu'ils aient assez évolué pour parler avec nous d'égal à égal...[force_new]
 Tous... dorment en rêvant de ce jour...[new]
 [bold]Cecil[normal]: Et le vaisseau magique qui nous a amenés ici?[new]
 [bold]FuSoYa[normal]: ...Il y a très longtemps, mon frère cadet, KluYa, le construisit et descendit sur la Planète Bleue.[force_new]
@@ -279,7 +279,7 @@ Sur ce mont de l'Épreuve, je vais parfaire mon art... Et quand je serai un chev
 il me semble que je pourrai revenir à Baron... D'ici là...[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="112">«Ah!»[delay][0xa][close_window][end]</sn:pointer>
     <sn:pointer id="113">[bold]Corio[normal]: Qu'y a-t-il? [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="114">«Oh non! La Lune...!»[delay][0x18][close_window][end]</sn:pointer>
+    <sn:pointer id="114">«Oh non! La lune...!»[delay][0x18][close_window][end]</sn:pointer>
     <sn:pointer id="115">[bold]Cecil[normal]: ...![delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="116">[bold]Rosa[normal]: Qu'est-ce qui ne va pas, Cecil? [delay][0x10][new]
 [bold]Cecil[normal]: Rien... J'ai cru... entendre... la voix de mon frère...[delay][0x30][new]
@@ -290,7 +290,7 @@ il me semble que je pourrai revenir à Baron... D'ici là...[delay][0x18][close_
 Rosa: Pardon, on s'est attardés...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="120">[bold]Cid[normal]: Franchement! Vous aurez tout le temps de roucouler plus tard! Maintenant, allez, Rosa![delay][0x20] ...[new]
 Non, non, je veux dire Majesté! [delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="121">[bold]Rosa[normal]: Non, appelle-moi juste Rosa. [delay][0x10][close_window][end]</sn:pointer>
+    <sn:pointer id="121">[bold]Rosa[normal]: Rosa tout court, ça ira très bien. [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="122">Cid: Vraiment?! Eh bien, Rosa! Pour une mariée, le maquillage, c'est sacré! Les servantes t'attendent! [delay][0x30][new]
 Allez, allez! On se dépêche![new]
 Rosa: J'arrive![delay][0x20][close_window][end]</sn:pointer>

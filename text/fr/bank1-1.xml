@@ -51,7 +51,7 @@ Elle a pris les flèches... à ma place...[end]</sn:pointer>
 [bold]Soldat[normal]: Piller des mages qui ne se défendent même pas![new]
 [bold]Cecil[normal]: Écoutez bien, vous tous! Notre royaume a besoin de ce cristal pour prospérer.[new]
 Sa Majesté juge que les Mysidiens en savent trop sur les secrets du cristal.[new]
-Nous sommes les Ailes Rouges, l'escadron de Baron.[force_new]
+Nous sommes les Ailes Rouges, l'escadron aérien de Baron.[force_new]
 On ne discute pas les ordres de Sa Majesté...[new]
 [bold]Soldat[normal]: Capitaine...[end]</sn:pointer>
     <sn:pointer id="34">[bold]Soldat[normal]: Capitaine! Des monstres![end]</sn:pointer>
@@ -117,7 +117,7 @@ Bref, ne te tourmente pas trop. Si tu flanches, je n'ai plus de rival. C'est moi
 [bold]Cecil[normal]: Je ne me laisserai pas battre![new]
 [bold]Caïn[normal]: On part tôt demain, va te reposer.[end]</sn:pointer>
     <sn:pointer id="56">[bold]Rosa[normal]: Cecil![end]</sn:pointer>
-    <sn:pointer id="57">[bold]Rosa[normal]: Dieu merci, tu es sain et sauf! Ta mission est tombée si vite... j'étais morte d'inquiétude.[new]
+    <sn:pointer id="57">[bold]Rosa[normal]: Dieu merci, tu es sain et sauf! On t'a envoyé en mission si brusquement... j'étais morte d'inquiétude.[new]
 [bold]Cecil[normal]: Oh, nous allons bien... Face à des mages sans défense, on ne risque pas grand-chose...[end]</sn:pointer>
     <sn:pointer id="58">Rosa: Je passerai dans ta chambre tout à l'heure...[new]
 Cecil: Oui...[end]</sn:pointer>
@@ -155,7 +155,7 @@ Yang: ...Je vous dois beaucoup.[end]</sn:pointer>
 Cecil: À Baron. Si les soldats nous entendent, on aura des ennuis.[new]
 Montons dans la chambre préparer un plan! [force_bold]Le moine Yang a rejoint l'équipe![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
     <sn:pointer id="76">Yang: Et qui sont vos compagnons?[new]
-Cecil: Tella, le sage. Edward et sa fille...[new]
+Cecil: Tella, le sage. Sa fille et Edward...[new]
 Tella: Ma fille a aimé cet homme au point d'en mourir...[new]
 Yang: Je vois... Je suis Yang, capitaine des moines de Fabul.[end]</sn:pointer>
     <sn:pointer id="77">Porom: Palom![new]
@@ -558,7 +558,7 @@ Si vous arrivez jusqu'à moi, j'échangerai la vie de Rosa contre le cristal.[ne
 [bold]Golbez[normal]: Le cristal d'abord.[new]
 [bold]Cecil[normal]: Rosa n'a rien, j'espère?[new]
 [bold]Golbez[normal]: Bien sûr qu'elle n'a rien. À présent, le cristal.[end]</sn:pointer>
-    <sn:pointer id="237">Vous avez remis le Cristal de la Terre à Golbez![new]
+    <sn:pointer id="237">Vous avez remis le cristal de la Terre à Golbez![new]
 Cecil: Rends-moi Rosa![new]
 Golbez: Rosa? De quoi parles-tu?[new]
 Cecil: Quoi?![new]
@@ -570,7 +570,7 @@ Tella: Mais moi, j'ai des comptes à régler avec toi![end]</sn:pointer>
 [bold]Cecil[normal]: Tella![end]</sn:pointer>
     <sn:pointer id="239">[bold]Golbez[normal]: Qu'importe... J'ai le cristal. Retirons-nous, Caïn![end]</sn:pointer>
     <sn:pointer id="240">Caïn: ...[new]
-Golbez: Ce Météore a brisé mon sort! De toute façon, tu ne me servais plus à rien. Vous me le paierez![end]</sn:pointer>
+Golbez: Ce Météore a brisé mon sort! De toute façon, tu ne me sers plus à rien. Vous me le paierez![end]</sn:pointer>
     <sn:pointer id="241">[bold]Cecil[normal]: Tu n'iras nulle part, Golbez![end]</sn:pointer>
     <sn:pointer id="242">[bold]Golbez[normal]: Grrr... Ne me sous-estime pas![end]</sn:pointer>
     <sn:pointer id="243">[bold]Cecil[normal]: Argh... Pourquoi... ne m'achèves-tu pas...[new]
@@ -690,7 +690,7 @@ On dit qu'il y a sur la Lune un pouvoir qui dépasse l'entendement. Avec ce cris
 Et c'est grâce à vous. Il serait impoli de ne pas vous en remercier.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
     <sn:pointer id="279">[bold]Cecil[normal]: On l'a vaincu! On a battu Golbez![end]</sn:pointer>
     <sn:pointer id="280">Rosa: C'est grâce à toi, Rydia![new]
-Cecil: Mais... comment as-tu grandi comme ça?[new]
+Cecil: Mais... comment as-tu pu grandir si vite?[new]
 Rydia: Léviathan m'a avalée et m'a emmenée dans le monde des Chimères.[new]
 Cecil: Le monde des Chimères?[new]
 Rydia: C'est là que vivent les Chimères. Elles sont devenues mes amies.[new]
@@ -753,7 +753,7 @@ Edge: La honte... Moi... me faire battre![new]
 Rydia: Nous aussi, on court après le cristal que détient Rubicante.[new]
 Edge: Ne vous en mêlez pas! Lui... je vais le démolir... de mes propres mains![new]
 Caïn: C'est un des quatre Empereurs, mon prince.[new]
-Cecil: Tu as goûté à sa force![new]
+Cecil: Tu as vu de quoi il est capable![new]
 Edge: Hé! Ne me prenez pas pour un fils à papa.[new]
 La famille royale d'Eblana hérite de génération en génération des techniques ninjas...[force_new] J'ai un ou deux crans d'avance sur vous... ouais![new]
 Rydia: Ça suffit! Je ne veux plus voir personne mourir![end]</sn:pointer>
@@ -815,8 +815,8 @@ Vous autres, on rentre![end]</sn:pointer>
 [bold]Edge[normal]: Comptez sur moi![end]</sn:pointer>
     <sn:pointer id="319">[bold]Edge[normal]: Aïe...![new]
 [bold]Caïn[normal]: On dirait qu'on est tombés jusqu'au monde souterrain...[end]</sn:pointer>
-    <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella! Inquiet, je suis parti pour Damcyan, mais plus loin, dans le lac souterrain, un monstre énorme me donne du fil à retordre. Il est d'une force prodigieuse![new]
-Ma magie seule n'y suffit pas! Mais avec ta lame noire... ?![force_new]
+    <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella! Inquiet, j'étais en route pour Damcyan, mais plus loin, dans le lac souterrain, un monstre énorme me donne du fil à retordre. Il est d'une force prodigieuse![new]
+Ma magie seule n'y suffit pas! Mais avec ta lame noire, on y arrivera! ...?![force_new]
 Oh![new]
 Cette petite est une invocatrice? Elle a de grandes dispositions.[new]
 [bold]Cecil[normal]: Nous aussi, nous devons aller à Damcyan![new]
@@ -870,7 +870,7 @@ Depuis la nuit des temps, c'est par le combat que je juge cet esprit... Alors, v
 [force_bold]Le cristal d'Obscurité a été volé![force_normal][music][0x1f][delay][0x1d][end]</sn:pointer>
     <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
 [bold]Rosa[normal]: Caïn! Que fais-tu?![new]
-[bold]Golbez[normal]: Vous avez tort de sous-estimer mon sortilège. J'attendais ce moment![new]
+[bold]Golbez[normal]: Il ne fallait pas sous-estimer mon sortilège. J'attendais ce moment![new]
 La tour de Babil va être achevée! Je vais pouvoir aller sur la Lune![force_new]
 Viens, Caïn![new]
 [bold]Cecil[normal]: Caïn! Réveille-toi![new]
@@ -982,7 +982,7 @@ Cecil: C'est la légende de Mysidia![new]
 Giotto: Vous connaissez Mysidia?[new]
 Cecil: C'est le village des mages, à la surface![new]
 Giotto: Alors Mysidia existe vraiment![new]
-Cecil: L'Ancien est entré dans le tour des Prières et continue de prier.[new]
+Cecil: L'Ancien est entré dans la tour des Prières et continue de prier.[new]
 Giotto: Se pourrait-il que cette personne...[new]
 Cecil: ?[new]
 Giotto: Veut-il ramener le vaisseau magique à la vie? Non... Il faut y croire, c'est notre seul espoir![force_new]
