@@ -647,7 +647,7 @@ Cid: Faudrait creuser un trou pour y aller![new]
 Caïn: En tout cas, Golbez a dit qu'une fois réunis les cristaux de la surface et ceux des profondeurs, de la lumière et des ténèbres,[force_new] le chemin vers la Lune s'ouvrirait.[new]
 Cecil: Le chemin vers la Lune?[new]
 Caïn: Je n'en sais pas plus... mais la clé, ce serait ça. Tiens, prends-la.[end]</sn:pointer>
-    <sn:pointer id="267">Vous avez obtenu la Pierre de magma.
+    <sn:pointer id="267">Vous avez obtenu la Pierre de magma!
 [bold]Cecil[normal]: Qu'est-ce que c'est?[new]
 [bold]Caïn[normal]: Il paraît qu'en la brandissant au bon endroit, on ouvre le passage vers le monde souterrain...[new]
 [bold]Yang[normal]: Quel endroit?[new]
@@ -1122,7 +1122,7 @@ Cecil: Golbez exige le cristal de la Terre de Troia en échange... Mais le crist
     <sn:pointer id="445">Edward: Cecil, prends ça...[new]
 Cecil: Qu'est-ce que c'est?[new]
 Edward: Il me remplacera... Prends-le...[end]</sn:pointer>
-    <sn:pointer id="446">Vous avez obtenu le Murmure.[end]</sn:pointer>
+    <sn:pointer id="446">Vous avez obtenu le Murmure![end]</sn:pointer>
     <sn:pointer id="447">Cecil: Le voilà! Où est Rosa?![new]
 Caïn: Du calme. Suis mon aéronef.[end]</sn:pointer>
     <sn:pointer id="448">[bold]Cecil[normal]: Tiens, le voilà![end]</sn:pointer>
