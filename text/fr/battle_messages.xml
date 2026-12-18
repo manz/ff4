@@ -16,7 +16,7 @@
     <sn:pointer id="13">ALORS JE N'AI PLUS QU'À CHANGER DE FORME ![end]</sn:pointer>
     <sn:pointer id="14">Réveille-toi, Yang ![end]</sn:pointer>
     <sn:pointer id="15">Meurs !![end]</sn:pointer>
-    <sn:pointer id="16">C'est Cecil ! Tu ne me reconnais pas ?[end]</sn:pointer>
+    <sn:pointer id="16">C'est moi, Cecil ! Tu me reconnais pas ?[end]</sn:pointer>
     <sn:pointer id="17">Yaaah ![end]</sn:pointer>
     <sn:pointer id="18">Aïe...[end]</sn:pointer>
     <sn:pointer id="19">Fille: Ça suffit ! J'en peux plus ![end]</sn:pointer>
@@ -41,7 +41,7 @@
     <sn:pointer id="38">Yang: C'est fou ! C'est vous qui n'y survivrez pas ![end]</sn:pointer>
     <sn:pointer id="39">Tella: Que toute ma vie se change en PM ![end]</sn:pointer>
     <sn:pointer id="40">Toi... je vais t'abattre !![end]</sn:pointer>
-    <sn:pointer id="41">Golbez: Argh... impossible ! Météore ![end]</sn:pointer>
+    <sn:pointer id="41">Golbez: Ah... Météore ? Impossible ![end]</sn:pointer>
     <sn:pointer id="42">Golbez: Un vieillard comme toi...[end]</sn:pointer>
     <sn:pointer id="43">...n'a pas la force de me vaincre ![end]</sn:pointer>
     <sn:pointer id="44">Pauvre fou ![end]</sn:pointer>
@@ -77,14 +77,14 @@
     <sn:pointer id="74">Golbez: Ha ha ha ha ![end]</sn:pointer>
     <sn:pointer id="75">C'est donc ça, votre force...[end]</sn:pointer>
     <sn:pointer id="76">Tenez-vous tranquilles un moment ![end]</sn:pointer>
-    <sn:pointer id="77">Figés, il ne vous reste que vos yeux...[end]</sn:pointer>
+    <sn:pointer id="77">Figés, vous n'avez plus que vos yeux...[end]</sn:pointer>
     <sn:pointer id="78">...pour goûter la vraie terreur ![end]</sn:pointer>
     <sn:pointer id="79">Viens, Dragon obscur ![end]</sn:pointer>
     <sn:pointer id="80">Golbez: Cecil, à ton tour ![end]</sn:pointer>
     <sn:pointer id="81">Capitaine: À l'assaut ![end]</sn:pointer>
     <sn:pointer id="82">Général: Chargez ![end]</sn:pointer>
     <sn:pointer id="83">Golbez: Un... un dragon...[end]</sn:pointer>
-    <sn:pointer id="84">????: Ça va, vous pouvez bouger maintenant ![end]</sn:pointer>
+    <sn:pointer id="84">????: C'est bon, vous pouvez bouger ![end]</sn:pointer>
     <sn:pointer id="85">Cette voix...[end]</sn:pointer>
     <sn:pointer id="86">Moi... vaincu...[end]</sn:pointer>
     <sn:pointer id="87">Docteur: Va, Barnabas ! Réduis-les en miettes ![end]</sn:pointer>
@@ -101,7 +101,7 @@
     <sn:pointer id="98">Transformation ![end]</sn:pointer>
     <sn:pointer id="99">Docteur: Hein, c'est quoi ce bouton... Clic ![end]</sn:pointer>
     <sn:pointer id="100">Dog: Grande sœur, on y va ![end]</sn:pointer>
-    <sn:pointer id="101">Rag: Grande sœur Mag, renvoie-leur ça ![end]</sn:pointer>
+    <sn:pointer id="101">Rag: Mag, renvoie-leur ça ![end]</sn:pointer>
     <sn:pointer id="102">Les trois sœurs Magus: Attaque Delta !![end]</sn:pointer>
     <sn:pointer id="103">Tu vas mourir.[end]</sn:pointer>
     <sn:pointer id="104">Le courant électrique a transpercé Odin ![end]</sn:pointer>

@@ -22,7 +22,7 @@
     <sn:pointer id="18">[bold]Tella[normal]: Anna... tu es encore en vie...[new]
 [bold]Anna[normal]: Père... il... Edward est le prince de Damcyan... Il est venu à Kaïpo déguisé en barde pour cacher son identité...[new]
 Pardonne-moi, père... de m'être enfuie ainsi... J'aime Edward... Mais il me fallait ta bénédiction, à toi que j'aime tant...[new]
-Alors que nous retournions à Kaïpo...[new]
+Nous allions repartir pour Kaïpo quand...[new]
 [bold]Edward[normal]: Les Ailes Rouges de Baron, menées par un certain Golbez...[new]
 [bold]Cecil[normal]: Mais qui est ce Golbez?[new]
 [bold]Edward[normal]: Je ne sais pas... Il porte une étrange armure noire... et sa force n'a rien d'humain...[new]
@@ -321,7 +321,7 @@ Yang: À vos ordres![end]</sn:pointer>
     <sn:pointer id="132">[bold]Yang[normal]: Pardonnez-moi de vous entraîner dans une bataille perdue d'avance![new]
 [bold]Cecil[normal]: Je te l'ai dit, c'est aussi notre combat! Et rien n'est perdu![new]
 [bold]Edward[normal]: Ils... ils arrivent![end]</sn:pointer>
-    <sn:pointer id="133">Yang: Rah! On recule![end]</sn:pointer>
+    <sn:pointer id="133">Yang: Rah! Repli![end]</sn:pointer>
     <sn:pointer id="134">Cecil: La salle du trône est juste au-dessus...?![new]
 Yang: Soyez sans crainte! Le roi, les femmes et les enfants sont à l'abri! Nous allons attirer l'ennemi ici et...[end]</sn:pointer>
     <sn:pointer id="135">Yang: ...l'écraser![end]</sn:pointer>
@@ -637,7 +637,7 @@ Caïn: Si... les cristaux d'Obscurité![music][0x2d][end]</sn:pointer>
     <sn:pointer id="266">Cid: Les quatre cristaux de ce monde sont, pour ainsi dire, ceux de la surface.[new]
 Yang: Et ceux de l'envers...?[new]
 Cecil: Ce sont donc les cristaux d'Obscurité![new]
-Caïn: Exactement. Golbez n'en a encore que la moitié![new]
+Caïn: Exactement. Golbez n'a donc encore que la moitié des cristaux![new]
 Cid: J'ai entendu parler des cristaux d'Obscurité, mais où ils se trouvent, ça...[new]
 Caïn: Mais Golbez, lui, les a trouvés.[new]
 Cecil: Il faut faire vite! Mais où sont-ils?[new]
@@ -668,7 +668,7 @@ Caïn: Les cristaux d'ici sont-ils encore intacts?[new]
 Giotto: Hélas, ils en ont déjà pris deux sur quatre.[new]
 Yang: Nous sommes donc arrivés trop tard...[new]
 Giotto: Mais le cristal de ce château est, lui, toujours en sécurité.[new]
-Nos chars nains ont réussi à les repousser.[new]
+Nos chars ont réussi, tant bien que mal, à les repousser.[new]
 Rosa: Alors c'étaient vos chars qui combattaient les aéronefs.[new]
 Giotto: Tiens, vous appelez ça des aéronefs? Dire que le monde d'en haut possède de telles machines...[new]
 Nous sommes fiers de nos chars, mais attaqués du ciel, ils peinent un peu... Pourriez-vous nous couvrir avec votre... aéronef?[new]
@@ -928,7 +928,7 @@ Ancien: Tella! Se battre par haine, c'est courir à sa perte! Et dans ton état,
 Tella: Même si je dois courir à ma perte! Lui, je ne lui pardonnerai jamais![new]
 Ancien: Je m'en doutais. Tu n'as pas changé.[new]
 Tella: Toi non plus...[new]
-Ancien: Et puis, messire Cecil est devenu paladin. Si vous unissez vos forces...![new]
+Ancien: Mais messire Cecil est devenu paladin, lui aussi. Si vous unissez vos forces...![new]
 Cecil: Mais pour affronter Golbez, nous devons retourner à Baron et prendre un aéronef...[new]
 Ancien: Bien... Je vais briser le sceau de la Route du Démon![new]
 Maintenant que tu es paladin, tu devrais pouvoir l'emprunter! Va à Baron![new]
@@ -1159,7 +1159,7 @@ Avec Caïn, capitaine des chevaliers dragons, il quitta le château de Baron pou
 Les aéronefs, ces vaisseaux qui fendaient le ciel, étaient le rêve des hommes...[force_new]
 Mais ils ne servirent pas qu'à réaliser ce rêve...[force_new]
 Ils devinrent un moyen d'assouvir la convoitise.[force_new]
-Le pays de Baron devint la plus forte puissance militaire au monde grâce à son escadron, les Ailes Rouges...[force_new]
+Le pays de Baron devint la première puissance militaire du monde grâce à son escadron, les Ailes Rouges...[force_new]
 Mais pourquoi un pays aussi puissant recherchait-il les cristaux?[force_new]
 Et pourquoi les monstres se mirent-ils à apparaître, même en plein jour?[force_new]
 Les cristaux luisaient silencieusement...[end]</sn:pointer>

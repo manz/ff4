@@ -10,7 +10,7 @@ Edge: Merde!![end]</sn:pointer>
     <sn:pointer id="4">[bold]Rydia[normal]: On ne peut... on ne peut plus rien faire?[new]
 [bold]Cecil[normal]: Qu'est-ce que c'est?![end]</sn:pointer>
     <sn:pointer id="5">[bold]Cid[normal]: Maintenant que je suis là, plus besoin de vous en faire! Moteurs à fond!![end]</sn:pointer>
-    <sn:pointer id="6">[bold]Edward[normal]: Cecil! Regarde le courage que vous m'avez appris![end]</sn:pointer>
+    <sn:pointer id="6">[bold]Edward[normal]: Cecil! Regarde le courage que vous m'avez tous appris![end]</sn:pointer>
     <sn:pointer id="7">[bold]Edge[normal]: On arrive trop tard! C'est moi qui devais lui régler son compte![new]
 [bold]Golbez[normal]: Cecil...[end]</sn:pointer>
     <sn:pointer id="8">[bold]Giotto[normal]: Les chars des Nains sont là! Pour notre Terre Mère, nous aussi, nous allons nous battre![end]</sn:pointer>
@@ -133,7 +133,7 @@ Je ne peux pas... Je ne peux pas perdre...![end]</sn:pointer>
 [bold]Cecil[normal]: Je m'appelle Cecil, et je commandais l'escadron de Baron. Ce jour-là, je n'ai pas eu le courage de désobéir aux ordres du roi...[new]
 [bold]Ancien[normal]: Tes excuses ne rendront pas la vie à ceux qui sont morts.[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Ancien[normal]: Toutefois... Je vois briller en toi une lueur qui n'était pas là ce jour-là.[new]
+[bold]Ancien[normal]: Toutefois... Malgré ton apparence, je vois briller en toi une lueur.[new]
 Cela vaut peut-être la peine d'écouter ce que tu as à dire.[new]
 [bold]Cecil[normal]: Je combats un certain Golbez, qui manipule Baron.[new]
 Mais une amie a été capturée, et alors que nous allions la secourir, Léviathan nous a attaqués, et mes autres compagnons...[new]
@@ -231,7 +231,7 @@ Mais ce sera un long sommeil.[new]
     <sn:pointer id="81">[bold]Palom[normal]: Et là, avec mon fameux sort Glace, sur le mont de l'Épreuve...[delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="82">Palom: Aïe, aïe, aïe![new]
 Porom: Ça suffit, maintenant! L'Ancien est furieux![delay][0x10][close_window][end]</sn:pointer>
-    <sn:pointer id="83">[bold]Ancien[normal]: Combien de fois faudra-t-il te le répéter! Avec une telle attitude, viser le niveau de Tella? Tu as encore dix ans de travail![new]
+    <sn:pointer id="83">[bold]Ancien[normal]: Combien de fois faudra-t-il te le répéter! Avec une attitude pareille, tu veux viser le niveau de Tella? Tu as encore dix ans de travail![new]
 En punition, tu vas recopier des formules![delay][0x40][close_window][end]</sn:pointer>
     <sn:pointer id="84">[bold]Palom[normal]: Oh nooon! [delay][0x10][close_window][end]</sn:pointer>
     <sn:pointer id="85">[bold]Porom[normal]: Tu l'as bien cherché![delay][0x10][close_window][end]</sn:pointer>

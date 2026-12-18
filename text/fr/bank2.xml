@@ -429,7 +429,7 @@ Il nous a laissé l'entretien des aéronefs et il réfléchit à je ne sais quoi
 <sn:string index="4">[italic]Croa-a! Croa-a![/italic][end]</sn:string>
 <sn:string index="5">Vous êtes là pour le cristal? Alors vous devriez parler aux clercs dans le château.[end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">Les clercs sont de vénérables femmes au service des dieux. Surtout, ne leur manquez pas de respect.[end]</sn:string>
+<sn:string index="7">Les clercs sont de vénérables femmes au service du divin. Surtout, ne leur manquez pas de respect.[end]</sn:string>
 </sn:area>
 
 <sn:area id="40">
@@ -778,7 +778,7 @@ Il est...[end]</sn:string>
 <sn:string index="0">[bold]Tella[normal]: Bien, reposons-nous ici.[end]</sn:string>
 <sn:string index="1">[bold]Tella[normal]: Sur ce cercle magique, une barrière empêche les monstres d'entrer.[new]
 Nous pouvons nous reposer ici dans une tente ou un chalet, et sauvegarder la partie.[new]
-En prévision du combat contre ce monstre, montons ma tente et reprenons des forces![end]</sn:string>
+En prévision du combat qui nous attend, montons ma tente et reprenons des forces![end]</sn:string>
 </sn:area>
 
 <sn:area id="85">
@@ -818,7 +818,7 @@ Pour compenser ce point faible... il a recouvert sa grotte d'un champ magnétiqu
 <sn:string index="21">Le pouvoir du cristal change selon celui qui le possède![new]
 Entre des mains maléfiques, il devient terrible![end]</sn:string>
 <sn:string index="22">S'il y a vraiment plus de quatre cristaux, comme on le dit, il reste de l'espoir.[end]</sn:string>
-<sn:string index="23">C'est nous, les huit clercs, qui gouvernons Troia. Nous avions reçu la bénédiction du cristal de la Terre, mais maintenant...[end]</sn:string>
+<sn:string index="23">C'est nous, les huit clercs, qui gouvernons Troia. Nous vivions des bienfaits du cristal de la Terre, mais maintenant...[end]</sn:string>
 <sn:string index="24">Mais que s'est-il donc passé?![end]</sn:string>
 <sn:string index="25">Oh non! Ce n'est plus seulement Troia, c'est le monde entier qui est en danger![end]</sn:string>
 <sn:string index="26">[bold]Clercs[normal]: C'est...![end]</sn:string>
@@ -939,7 +939,7 @@ Les monstres continueront alors de t'attaquer pendant que tu choisis un objet ou
 Si ça sent le chocobo, utilise un Légume Gysahl![end]</sn:string>
 <sn:string index="4">Le monsieur là-bas, c'est Namingway, de l'état civil. Si tu veux changer de nom, tu n'as qu'à lui demander![end]</sn:string>
 <sn:string index="5">Un combat imprudent peut te coûter la vie! Si ça tourne mal, n'hésite pas à te sauver.[new]
-Appuie sur L et R en même temps pour fuir un combat! De plus, certains sorts peuvent viser plusieurs cibles.[new]
+Pour ça, appuie sur L et R en même temps! De plus, certains sorts peuvent viser plusieurs cibles.[new]
 En combat, appuie vers la gauche pour viser tous les ennemis... et vers la droite pour viser tous tes alliés![new]
 Dans le menu aussi, appuie à gauche ou à droite pour viser tout ton groupe![end]</sn:string>
 </sn:area>
@@ -1276,7 +1276,7 @@ Au sous-sol, il y a la salle d'entraînement.[end]</sn:string>
 [bold]Cid[normal]: Qui c'est, lui?[new]
 [bold]Cecil[normal]: C'est FuSoYa, un Sélénite.[new]
 [bold]Cid[normal]: Un Sélénite?![new]
-[bold]FuSoYa[normal]: En es-tu capable?[new]
+[bold]FuSoYa[normal]: Tu en es capable?[new]
 [bold]Cid[normal]: Pour qui tu me prends?! Je suis Cid, le roi des aéronefs! Laisse-moi faire![end]</sn:string>
 <sn:string index="1">[bold]FuSoYa[normal]: Maintenant![new]
 [bold]Cid[normal]: Accrochez-vous, tout le monde![end]</sn:string>
@@ -1920,7 +1920,7 @@ Mais pour l'instant, la lave nous empêche d'y aller![end]</sn:string>
 
 <sn:area id="283">
 <sn:string index="0">Vous aussi, vous combattez Golbez? Prenez ce trésor, et courage![end]</sn:string>
-<sn:string index="1">Le roi Giotto vous a donné sa permission! Faites bon usage de ce trésor![end]</sn:string>
+<sn:string index="1">Le roi Giotto vous a donné sa permission! Faites-en bon usage![end]</sn:string>
 </sn:area>
 
 <sn:area id="284">
@@ -2002,8 +2002,8 @@ Oups...[end]</sn:string>
 <sn:string index="2">Graphismes -
 [bold]Masanori Hoshino[normal]: C'est moi qui ai dessiné tous les monstres que vous combattez. S'il y en a un que vous préférez, dites-moi lequel![end]</sn:string>
 <sn:string index="3">Je suis Taka, le pixelleur! Je veux devenir le légendaire Super Pixelleur. À la fin de ce jeu, je le serai sûrement![end]</sn:string>
-<sn:string index="4">Graphismes - Ryoko Tanaka: C'est le dernier jeu auquel je participe. J'espère qu'il te plaira![end]</sn:string>
-<sn:string index="5">Graphismes - Hiromi Nakada: ...Bref, me voilà la seule femme qui reste dans l'équipe Final Fantasy! Envoyez-moi des lettres d'encouragement![end]</sn:string>
+<sn:string index="4">Graphismes - Ryoko Tanaka: C'est le dernier jeu auquel je participe. J'espère qu'il vous plaira![end]</sn:string>
+<sn:string index="5">Graphismes - Hiromi Nakada: ...Du coup, me voilà la seule femme qui reste dans l'équipe Final Fantasy! Envoyez-moi des lettres d'encouragement![end]</sn:string>
 <sn:string index="6">Programme des menus -
 [bold]Keitaro Adachi[normal]: Hé hé... Les doigts dans le nez![end]</sn:string>
 <sn:string index="7">Nouveau -
@@ -2134,7 +2134,7 @@ Revenez vivants![end]</sn:string>
 <sn:area id="316">
 <sn:string index="0">Ça faisait longtemps, Rydia![end]</sn:string>
 <sn:string index="1">Ici, ce sont la reine Asura et le roi des Chimères qui gouvernent.[end]</sn:string>
-<sn:string index="2">On raconte que nos copains de l'autre monde font des bêtises![end]</sn:string>
+<sn:string index="2">On raconte que nos copains font des bêtises dans le monde des humains![end]</sn:string>
 <sn:string index="3">Il paraît que tant que vous n'aurez pas vaincu dame Asura, le roi ne vous écoutera même pas![end]</sn:string>
 <sn:string index="4">Salut, Rydia! Quoi? C'est bizarre que je parle?[end]</sn:string>
 <sn:string index="5">C'est la bibliothèque des Chimères. Tout le savoir du monde y est réuni![end]</sn:string>
@@ -2158,7 +2158,7 @@ Revenez vivants![end]</sn:string>
 <sn:string index="8">La magie d'invocation... La magie qui appelle les Chimères...[new]
 Ceux qui possèdent ce pouvoir ne sont plus qu'une poignée.[end]</sn:string>
 <sn:string index="9">Le monde des Chimères a une histoire bien plus ancienne que celle du monde des humains...[end]</sn:string>
-<sn:string index="10">La grotte qui relie notre monde et celui des humains... Seuls ceux qui ont l'esprit et le corps forts peuvent passer...[end]</sn:string>
+<sn:string index="10">La grotte qui relie notre monde et celui des humains... Seuls ceux qui sont forts de corps et d'esprit peuvent passer...[end]</sn:string>
 <sn:string index="11">Les Chimères sont des animaux fantastiques...[new]
 Aux méchants, elles paraissent terrifiantes... aux justes, elles apparaissent comme des dieux...[end]</sn:string>
 </sn:area>
@@ -2239,7 +2239,7 @@ Il n'a jamais été vaincu, sauf quand la foudre est tombée sur son épée.[end
 <sn:string index="7">Nous l'avons trouvé évanoui à l'entrée de notre grotte. Et depuis, il n'a plus rouvert les yeux... Pourtant, nous le soignons sans relâche...[new]
 Notre amour ne suffit donc pas...?[end]</sn:string>
 <sn:string index="8">Et si Yang mourait, hein?![end]</sn:string>
-<sn:string index="9">[bold]Yang[normal]: Mmh... Hmm... est-ce déjà l'heure de l'entraînement? Laissez-moi dormir encore un peu...[end]</sn:string>
+<sn:string index="9">[bold]Yang[normal]: Mmh... Hmm... c'est déjà l'heure de l'entraînement? Laissez-moi dormir encore un peu...[end]</sn:string>
 <sn:string index="10">[bold]Yang[normal]: Ah! Messire Cecil?[new]
 [bold]Cecil[normal]: Yang![new]
 [bold]Rydia[normal]: Quel soulagement![new]
@@ -2370,7 +2370,7 @@ Quand vous aurez besoin de moi, prononcez mon nom... Bahamut...![end]</sn:string
 <sn:string index="4">C'est nous, les huit cristaux, qui maintenons Zémus sous notre sceau.[end]</sn:string>
 <sn:string index="5">Zémus a utilisé Golbez pour réunir les cristaux de la Planète Bleue... et a amplifié leur puissance avec la tour de Babil.[end]</sn:string>
 <sn:string index="6">De l'intérieur, Zémus a dressé une barrière qui scelle le chemin du noyau.[end]</sn:string>
-<sn:string index="7">Le sol au centre de notre cercle mène au noyau où se trouve Zémus, mais...[end]</sn:string>
+<sn:string index="7">Depuis le sol au centre de notre cercle, on peut gagner le noyau où se trouve Zémus, mais...[end]</sn:string>
 <sn:string index="8">La tour de Babil a été détruite, et le sceau de Zémus s'est rompu. Vous devriez maintenant pouvoir atteindre Zémus.[end]</sn:string>
 <sn:string index="9">En dessous, des armes terribles qui menaçaient jadis les Sélénites sont scellées avec Zémus.[end]</sn:string>
 <sn:string index="10">FuSoYa et le fils de KluYa sont entrés il y a déjà un bon moment...[end]</sn:string>
