@@ -466,7 +466,7 @@ Cecil: A... attendez![end]</sn:pointer>
     <sn:pointer id="205">Cecil est devenu paladin![delay][0x50][end]</sn:pointer>
     <sn:pointer id="206">Porom: Vous allez bien?[new]
 Palom: T'es vraiment...[new]
-Porom: [italic]Shh[/italic]![new]
+Porom: [italic]Chut[/italic]![new]
 Cecil: Qu'est-ce que je ressens...? C'est étrangement familier... Et cette voix...?[new]
 Tella: Oh... Oh![new]
 Porom: Maître Tella?[end]</sn:pointer>
@@ -905,8 +905,8 @@ Je t'affronterai quand tu voudras![end]</sn:pointer>
 [bold]Giotto[normal]: Je vois... Golbez tente de forcer l'entrée de la grotte Scellée pour s'emparer du dernier cristal![new]
 Ce n'est plus qu'une question de temps. Il faut que vous preniez le cristal avant lui. Luca![end]</sn:pointer>
     <sn:pointer id="358">[bold]Cecil[normal]: Cid...[new]
-[bold]Rosa[normal]: Quelle imprudence...[new]
-[bold]Cid[normal]: ...On dirait que c'est plus à moi de jouer... Et dans l'état où je suis...[new]
+[bold]Rosa[normal]: Tu as été bien imprudent...[new]
+[bold]Cid[normal]: ...On dirait que mon tour est passé... Et dans l'état où je suis...[new]
 Tout ce que je peux faire, c'est bricoler des aéronefs...[end]</sn:pointer>
     <sn:pointer id="359">Edge: Pfff... Pépé, chapeau![new]
 Rydia: Remets-toi vite...[end]</sn:pointer>
@@ -1157,7 +1157,7 @@ Direction l'entrée du monde souterrain, mais d'abord, au lit![end]</sn:pointer>
     <sn:pointer id="464">[center][force_book]Ainsi, le chevalier noir Cecil perdit sa place de capitaine des Ailes Rouges.[force_new]
 Avec Caïn, capitaine des chevaliers dragons, il quitta le château de Baron pour Mist,[force_new] un village reculé au fond d'une vallée noyée dans un épais brouillard...[force_new]
 Les aéronefs, ces vaisseaux qui fendaient le ciel, étaient le rêve des hommes...[force_new]
-Mais ces vaisseaux ne servirent pas qu'à réaliser ce rêve...[force_new]
+Mais ils ne servirent pas qu'à réaliser ce rêve...[force_new]
 Ils devinrent un moyen d'assouvir la convoitise.[force_new]
 Le pays de Baron devint la plus forte puissance militaire au monde grâce à son escadron, les Ailes Rouges...[force_new]
 Mais pourquoi un pays aussi puissant recherchait-il les cristaux?[force_new]
