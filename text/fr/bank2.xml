@@ -324,7 +324,7 @@ Cecil: Je vais essayer![end]</sn:string>
 <sn:area id="29">
 <sn:string index="0">Rare, hein? Ce sont des chocobos noirs.[new]
 Ils se sont habitués aux humains, et du coup, ils ne savent plus voler.[new]
-Mais les sauvages, au village Chocobo du nord, volent encore, même si c'est pas très haut.[new]
+Mais les chocobos noirs sauvages du village Chocobo, au nord, volent encore, même si c'est pas très haut.[new]
 Par contre, ils ne peuvent se poser qu'en forêt.[end]</sn:string>
 <sn:string index="1">Les chocobos noirs se souviennent du chemin du retour et rentrent tout seuls.[new]
 Mais comme ils ont un sale caractère, ils se sauvent après un seul aller-retour.[end]</sn:string>
@@ -398,7 +398,7 @@ Ben dis donc, t'en tires une tronche![new]
 Cecil: Eh bien, en fait, Cid...[new]
 Cid: Quoi?! Aller chasser les Chimères? Personne d'autre que toi ne pourrait commander les Ailes Rouges![new]
 Pffff... qu'est-ce qui lui prend, au roi, en ce moment?[new]
-Il veut que je fasse un nouveau modèle d'aéronef, mais moi, je veux pas en faire des machines à tuer![new]
+Il veut que je fasse un nouveau modèle d'aéronef, mais moi, je veux pas faire de mes aéronefs des machines à tuer![new]
 Les gens en ville s'interrogent aussi... Enfin, de toute façon, sois prudent! Ta lame noire viendra à bout de ces Chimères en un coup![new]
 Moi, je rentre à la maison. Ça fait un moment que je suis pas rentré, et ma fille n'arrête pas de rouspéter![end]</sn:string>
 <sn:string index="13">Avez-vous vu Cid, le patron?[new]
@@ -429,7 +429,7 @@ Il nous a laissé l'entretien des aéronefs et il réfléchit à je ne sais quoi
 <sn:string index="4">[italic]Croa-a! Croa-a![/italic][end]</sn:string>
 <sn:string index="5">Vous êtes là pour le cristal? Alors vous devriez parler aux clercs dans le château.[end]</sn:string>
 <sn:string index="6">T[end]</sn:string>
-<sn:string index="7">Les clercs sont de vénérables femmes au service du divin. Surtout, ne leur manquez pas de respect.[end]</sn:string>
+<sn:string index="7">Les clercs sont de vénérables femmes au service des dieux. Surtout, ne leur manquez pas de respect.[end]</sn:string>
 </sn:area>
 
 <sn:area id="40">
@@ -757,7 +757,7 @@ Yang: Grâce à eux, Fabul et moi, nous voilà sauvés.[new]
 Femme de Yang: Merci d'avoir veillé sur mon homme![new]
 Yang: Et toi, tu n'es pas blessée?[new]
 Femme de Yang: Bien sûr que non! Je suis ta femme, quand même![new]
-Un soldat de Baron est bien venu, mais je lui ai fichu un coup de ma poêle à frire sur la tête![end]</sn:string>
+Un soldat de Baron est venu, mais je lui ai fichu un coup de ma poêle à frire sur la tête![end]</sn:string>
 <sn:string index="2">Ne reste pas là à traîner! Ne reviens qu'après avoir battu les méchants pour de bon![end]</sn:string>
 <sn:string index="3">Mon mari? Qu'est-ce que vous racontez! Ce n'est pas ça qui va le tuer![new]
 Il est...[end]</sn:string>
@@ -933,7 +933,7 @@ et déplace le curseur tout en haut pour sélectionner ton arme![new]
 Utilise ça aussi pour changer d'arme ou refaire le plein de flèches![end]</sn:string>
 <sn:string index="1">En combat, il faut se décider vite! Si tu n'es pas sûr de toi, baisse la vitesse de combat![new]
 Si tu es sûr de toi, tu peux régler le mode de combat sur Actif dans les Options.[new]
-Les monstres t'attaqueront alors même pendant que tu sélectionnes des objets ou des sorts... pour rendre la bataille encore plus palpitante![end]</sn:string>
+Les monstres continueront alors de t'attaquer pendant que tu choisis un objet ou un sort... pour rendre la bataille encore plus palpitante![end]</sn:string>
 <sn:string index="2">Il y a des endroits dans les grottes où tu peux sauvegarder ta partie. Profites-en![end]</sn:string>
 <sn:string index="3">Si tu ne peux plus porter d'objets supplémentaires, tu peux les confier au Gros Chocobo dans la forêt Chocobo![new]
 Si ça sent le chocobo, utilise un Légume Gysahl![end]</sn:string>
@@ -1133,7 +1133,7 @@ Rydia: ...[end]</sn:string>
 <sn:string index="0">«Krê krê krê... Ainsi vous avez réussi à me vaincre... Mais voyez-vous, je n'aime pas être seul... Krê krê krê... Même mort, je reste redoutable! Goûtez donc à la terreur de Cagnazzo de l'Eau, et mourez! Je vous attends en enfer! Hé hé hé!»[end]</sn:string>
 <sn:string index="1">[bold]Tella[normal]: Les murs![end]</sn:string>
 <sn:string index="2">[bold]Cid[normal]: Ça s'ouvre pas![music][0x23][new]
-[bold]Tella[normal]: Cette porte aussi![end]</sn:string>
+[bold]Tella[normal]: Ici non plus![end]</sn:string>
 <sn:string index="3">[bold]Cecil[normal]: Palom! Porom![end]</sn:string>
 <sn:string index="4">Palom: Merci, mon pote![new]
 Porom: J'étais si heureuse, c'était comme avoir un grand frère![new]
@@ -1505,7 +1505,7 @@ Il creuse un passage vers la tour de Babil pour venger le roi et la reine. Mais 
 <sn:string index="7">Mais d'où peuvent bien sortir ces monstres?[end]</sn:string>
 <sn:string index="8">Oh, ce petit...[end]</sn:string>
 <sn:string index="9">Le jeune maître a dit qu'il allait battre les méchants! On va bientôt pouvoir rentrer au château, hein?[end]</sn:string>
-<sn:string index="10">Je m'occupe de tout, ici! Soyez bien prudents! Si vous disparaissiez vous aussi, jeune maître, Eblana...[end]</sn:string>
+<sn:string index="10">Je m'occupe de tout, ici! Soyez bien prudent! Si vous disparaissiez vous aussi, jeune maître, Eblana...[end]</sn:string>
 </sn:area>
 
 <sn:area id="207">
@@ -1799,7 +1799,7 @@ Vous avez obtenu Excalibur![music][0x29][delay][0x28][end]</sn:string>
 [bold]Giotto[normal]: Dans la grotte Scellée, au sud-ouest. Golbez s'y dirige, mais inutile de vous affoler.[new]
 Sans la clé pour briser le sceau, personne ne peut y entrer.[new]
 Et justement, j'ai un service à vous demander![new]
-[bold]Cecil[normal]: Si le cristal a été volé, c'est aussi notre faute! Si nous pouvons vous aider en quoi que ce soit...[new]
+[bold]Cecil[normal]: Le vol du cristal, c'est aussi notre faute! Si nous pouvons vous aider en quoi que ce soit...[new]
 [bold]Giotto[normal]: Golbez est en route pour la grotte Scellée, c'est l'occasion...[new]
 Pourriez-vous vous introduire dans la tour de Babil et reprendre les sept cristaux?[new]
 [bold]Caïn[normal]: La tour de Babil?[new]
@@ -2002,7 +2002,7 @@ Oups...[end]</sn:string>
 <sn:string index="2">Graphismes -
 [bold]Masanori Hoshino[normal]: C'est moi qui ai dessiné tous les monstres que tu combats. S'il y en a un que tu préfères, dis-moi lequel![end]</sn:string>
 <sn:string index="3">Je suis Taka, le pixelleur! Je veux devenir le légendaire Super Pixelleur. À la fin de ce jeu, je le serai sûrement![end]</sn:string>
-<sn:string index="4">Graphismes - Ryoko Tanaka: C'est ma toute dernière œuvre. J'espère qu'elle te plaira![end]</sn:string>
+<sn:string index="4">Graphismes - Ryoko Tanaka: C'est le dernier jeu auquel je participe. J'espère qu'il te plaira![end]</sn:string>
 <sn:string index="5">Graphismes - Hiromi Nakada: ...Bref, me voilà la seule femme qui reste dans l'équipe Final Fantasy! Envoyez-moi des lettres d'encouragement![end]</sn:string>
 <sn:string index="6">Programme des menus -
 [bold]Keitaro Adachi[normal]: Hé hé... Les doigts dans le nez![end]</sn:string>
@@ -2232,7 +2232,7 @@ Il n'a jamais été vaincu, sauf quand la foudre est tombée sur son épée.[end
 <sn:string index="0">Yang: Merci... Combattez aussi pour moi![end]</sn:string>
 <sn:string index="1">Hiii! Des humains![end]</sn:string>
 <sn:string index="2">On s'occupe de Yang![end]</sn:string>
-<sn:string index="3">Que venez-vous faire ici? Partez![end]</sn:string>
+<sn:string index="3">Qu'est-ce que vous venez faire ici? Allez-vous-en![end]</sn:string>
 <sn:string index="4">N'emmenez pas Yang![end]</sn:string>
 <sn:string index="5">Yang, vous ne l'aurez pas![end]</sn:string>
 <sn:string index="6">Vous, les humains, vous êtes si violents![end]</sn:string>

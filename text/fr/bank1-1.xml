@@ -291,7 +291,7 @@ Soyez sages en m'attendant![end]</sn:pointer>
     <sn:pointer id="122">Les aéronefs nous pilonnent sans relâche...[end]</sn:pointer>
     <sn:pointer id="123">Roi Fabul: Yang, tu es de retour![new]
 Yang: Oui! Mais il y a plus urgent, Majesté![new]
-Un certain Golbez manipule Baron, et vient s'emparer du cristal![new]
+Un certain Golbez manipule Baron et va venir s'emparer du cristal![new]
 Roi Fabul: Est-ce vrai?![new]
 Yang: Ces gens sont venus nous prévenir.[new]
 Roi Fabul: Et qui êtes-vous donc?[end]</sn:pointer>
@@ -687,7 +687,7 @@ Golbez: Merci pour l'autre jour. Mais celui qui maniait Météore n'est plus de 
 Pour vous remercier, je vais vous dire pourquoi je rassemble les cristaux.[force_new]
 Lumière et ténèbres réunies... huit cristaux... C'est la clé pour réveiller la tour de Babil, le chemin scellé vers la Lune.[force_new]
 On dit qu'il y a sur la Lune un pouvoir qui dépasse l'entendement. Avec ce cristal, j'en ai maintenant sept... Il n'en reste plus qu'un.[new]
-Et c'est grâce à vous. Il serait impoli de ne pas vous en remercier.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
+Et c'est grâce à vous. Il serait impoli de ne pas vous rendre la politesse.[force_new] Recevez ceci! Mon dernier cadeau![end]</sn:pointer>
     <sn:pointer id="279">[bold]Cecil[normal]: On l'a vaincu! On a battu Golbez![end]</sn:pointer>
     <sn:pointer id="280">Rosa: C'est grâce à toi, Rydia![new]
 Cecil: Mais... comment as-tu pu grandir si vite?[new]
@@ -815,7 +815,7 @@ Vous autres, on rentre![end]</sn:pointer>
 [bold]Edge[normal]: Comptez sur moi![end]</sn:pointer>
     <sn:pointer id="319">[bold]Edge[normal]: Aïe...![new]
 [bold]Caïn[normal]: On dirait qu'on est tombés jusqu'au monde souterrain...[end]</sn:pointer>
-    <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella! Inquiet, j'étais en route pour Damcyan, mais plus loin, dans le lac souterrain, un monstre énorme me donne du fil à retordre. Il est d'une force prodigieuse![new]
+    <sn:pointer id="320">[bold]Tella[normal]: C'est bien moi, Tella! Inquiet, je suis en route pour Damcyan, mais plus loin, dans le lac souterrain, un monstre énorme me donne du fil à retordre. Il est d'une force prodigieuse![new]
 Ma magie seule n'y suffit pas! Mais avec ta lame noire, on y arrivera! ...?![force_new]
 Oh![new]
 Cette petite est une invocatrice? Elle a de grandes dispositions.[new]
@@ -869,7 +869,7 @@ Depuis la nuit des temps, c'est par le combat que je juge cet esprit... Alors, v
     <sn:pointer id="340">[bold]Cecil[normal]: Ah![new]
 [force_bold]Le cristal d'Obscurité a été volé![force_normal][music][0x1f][delay][0x1d][end]</sn:pointer>
     <sn:pointer id="341">[bold]Edge[normal]: Espèce d'ordure![new]
-[bold]Rosa[normal]: Caïn! Que fais-tu?![new]
+[bold]Rosa[normal]: Caïn! Qu'est-ce que tu fais?![new]
 [bold]Golbez[normal]: Il ne fallait pas sous-estimer mon sortilège. J'attendais ce moment![new]
 La tour de Babil va être achevée! Je vais pouvoir aller sur la Lune![force_new]
 Viens, Caïn![new]
