@@ -16,8 +16,7 @@
 
 <sn:pointer id="7">Good night...[delay][0x5][close_window][end]</sn:pointer>
 
-<sn:pointer id="8">Alright!
-Let's go.[end]</sn:pointer>
+<sn:pointer id="8">Alright! Let's go.[end]</sn:pointer>
 
 <sn:pointer id="9">Your HP and status have been restored![end]</sn:pointer>
 
@@ -25,8 +24,7 @@ Let's go.[end]</sn:pointer>
 
 <sn:pointer id="11">Found a Chocobo![end]</sn:pointer>
 
-<sn:pointer id="12">[bold]Cecil[normal]: Golbez!
-FuSoYa![end]</sn:pointer>
+<sn:pointer id="12">[bold]Cecil[normal]: Golbez! FuSoYa![end]</sn:pointer>
 
 <sn:pointer id="13">Found a Black Chocobo![end]</sn:pointer>
 
@@ -40,24 +38,14 @@ FuSoYa![end]</sn:pointer>
 <sn:pointer id="17">Enter the Fat Chocobo![end]</sn:pointer>
 
 <sn:pointer id="18">[bold]Tellah[normal]: Anna, you're still alive...[new]
-[bold]Anna[normal]: Father...he...
-Edward is the Prince of Damcyan...
-In order to hide his identity, he came to
-Kaipo as a bard...[new]
-Forgive me for running away, Father...
-I...love...Edward...
-But I needed my dear father's
-blessing...[new]
+[bold]Anna[normal]: Father...he... Edward is the Prince of Damcyan... In order to hide his identity, he came to Kaipo as a bard...[new]
+Forgive me for running away, Father... I...love...Edward... But I needed my dear father's blessing...[new]
 So as we were heading back to Kaipo...[new]
-[bold]Edward[normal]: The Red Wings of Baron, led
-by a man who calls himself Golbez...[new]
+[bold]Edward[normal]: The Red Wings of Baron, led by a man who calls himself Golbez...[new]
 [bold]Cecil[normal]: Who is this Golbez?[new]
-[bold]Edward[normal]: I don't know...
-He was clad in strange black armor...
-with strength beyond any human...[new]
+[bold]Edward[normal]: I don't know... He was clad in strange black armor... with strength beyond any human...[new]
 [bold]Cecil[normal]: The Red Wings? But why!?[new]
-[bold]Edward[normal]: They stole the Crystal and
-set the castle on fire...[force_new]
+[bold]Edward[normal]: They stole the Crystal and set the castle on fire...[force_new]
 My father...my mother...dead... Anna too...[force_new]
 She shielded me... from the arrows...[end]</sn:pointer>
 
@@ -75,9 +63,7 @@ She shielded me... from the arrows...[end]</sn:pointer>
 
 <sn:pointer id="25">I'm afraid you don't have enough money.[end]</sn:pointer>
 
-<sn:pointer id="26">Welcome!
-One night is [gils] Gil.
-Will you be staying?[close_window][end]</sn:pointer>
+<sn:pointer id="26">Welcome! One night is [gils] Gil. Will you be staying?[close_window][end]</sn:pointer>
 
 <sn:pointer id="27">Come again![end]</sn:pointer>
 
@@ -87,87 +73,57 @@ Will you be staying?[close_window][end]</sn:pointer>
 
 <sn:pointer id="30">...[end]</sn:pointer>
 
-<sn:pointer id="31">[bold]Soldier[normal]: Captain Cecil!
-We are about to arrive at Baron.[new]
+<sn:pointer id="31">[bold]Soldier[normal]: Captain Cecil! We are about to arrive at Baron.[new]
 [bold]Cecil[normal]: Yeah...[end]</sn:pointer>
 
-<sn:pointer id="32">[bold]Soldier[normal]: Looks like it's bothering the
-Captain as well...[new]
-[bold]Soldier[normal]: Even if we were ordered to do
-so...[new]
-[bold]Soldier[normal]: Taking the Crystal from innocent
-people is...[end]</sn:pointer>
+<sn:pointer id="32">[bold]Soldier[normal]: Looks like it's bothering the Captain as well...[new]
+[bold]Soldier[normal]: Even if we were ordered to do so...[new]
+[bold]Soldier[normal]: Taking the Crystal from innocent people is...[end]</sn:pointer>
 
 <sn:pointer id="33">[bold]Soldier[normal]: But Captain![new]
-[bold]Soldier[normal]: Plundering mages who
-didn't even resist!?[new]
-[bold]Cecil[normal]: Listen, everyone!
-The Crystal is absolutely necessary for
-the prosperity of our kingdom of Baron.[new]
-His Majesty has judged that the people
-of Mysidia knew too much about the
-secret of the Crystal.[new]
-We are the Red Wings, Baron's airship
-corps.[force_new]
+[bold]Soldier[normal]: Plundering mages who didn't even resist!?[new]
+[bold]Cecil[normal]: Listen, everyone! The Crystal is absolutely necessary for the prosperity of our kingdom of Baron.[new]
+His Majesty has judged that the people of Mysidia knew too much about the secret of the Crystal.[new]
+We are the Red Wings, Baron's airship corps.[force_new]
 His Majesty's orders are absolute...[new]
 [bold]Soldier[normal]: Captain...[end]</sn:pointer>
 
-<sn:pointer id="34">[bold]Soldier[normal]: Captain!
-Monsters![end]</sn:pointer>
+<sn:pointer id="34">[bold]Soldier[normal]: Captain! Monsters![end]</sn:pointer>
 
 <sn:pointer id="35">[bold]Soldier[normal]: Agh![new]
 [bold]Cecil[normal]: Are you all right?[new]
 [bold]Soldier[normal]: There's more of them![new]
 [bold]Cecil[normal]: Damn![end]</sn:pointer>
 
-<sn:pointer id="36">Beyond this point lies my land, the
-Zemus Zone...
-None escape my servants...![new]
-Fade into the darkness before you
-ever reach me![new]
+<sn:pointer id="36">Beyond this point lies my land, the Zemus Zone... None escape my servants...![new]
+Fade into the darkness before you ever reach me![new]
 Mwa ha ha ha ha![end]</sn:pointer>
 
-<sn:pointer id="37">[bold]Soldier[normal]: Captain!
-We have arrived at Baron![new]
-[bold]Cecil[normal]: Good.
-Prepare to land.[end]</sn:pointer>
+<sn:pointer id="37">[bold]Soldier[normal]: Captain! We have arrived at Baron![new]
+[bold]Cecil[normal]: Good. Prepare to land.[end]</sn:pointer>
 
-<sn:pointer id="38">[bold]Beigan[normal]: Oh!
-You have the Crystal![new]
-[bold]Cecil[normal]: ...But the Mysidians
-didn't resist at all...[new]
-[bold]Beigan[normal]: What are you saying? ...Come, His
-Majesty is waiting.[end]</sn:pointer>
+<sn:pointer id="38">[bold]Beigan[normal]: Oh! You have the Crystal![new]
+[bold]Cecil[normal]: ...But the Mysidians didn't resist at all...[new]
+[bold]Beigan[normal]: What are you saying? ...Come, His Majesty is waiting.[end]</sn:pointer>
 
 <sn:pointer id="39">...[end]</sn:pointer>
 
-<sn:pointer id="40">[bold]Beigan[normal]: Sir Cecil, please wait here
-a moment.[end]</sn:pointer>
+<sn:pointer id="40">[bold]Beigan[normal]: Sir Cecil, please wait here a moment.[end]</sn:pointer>
 
-<sn:pointer id="41">[bold]Beigan[normal]: If I may, Your Majesty...
-That wretch Cecil seems to have
-grown distrustful of you...[new]
-[bold]King Baron[normal]: Truly?
-Well done, Captain of the Guards!
-Thank you for letting me know!
-But all that matters is the Crystal...[new]
+<sn:pointer id="41">[bold]Beigan[normal]: If I may, Your Majesty... That wretch Cecil seems to have grown distrustful of you...[new]
+[bold]King Baron[normal]: Truly? Well done, Captain of the Guards! Thank you for letting me know! But all that matters is the Crystal...[new]
 Call in Cecil.[new]
 [bold]Beigan[normal]: Yes, my liege.[end]</sn:pointer>
 
-<sn:pointer id="42">[bold]Beigan[normal]: Sir Cecil, His Majesty
-awaits.
-Please enter.[end]</sn:pointer>
+<sn:pointer id="42">[bold]Beigan[normal]: Sir Cecil, His Majesty awaits. Please enter.[end]</sn:pointer>
 
-<sn:pointer id="43">[bold]King Baron[normal]: Well done, Cecil.
-So, where is the Crystal?[new]
+<sn:pointer id="43">[bold]King Baron[normal]: Well done, Cecil. So, where is the Crystal?[new]
 [bold]Cecil[normal]: My lord, I have it.[end]</sn:pointer>
 
 <sn:pointer id="44">You handed over the Water Crystal to the King.[end]</sn:pointer>
 
 <sn:pointer id="45">[bold]Beigan[normal]: Hmm...It appears to be genuine.[new]
-[bold]King Baron[normal]: Excellent!
-Oh, how dazzling!
-You may leave, Cecil![end]</sn:pointer>
+[bold]King Baron[normal]: Excellent! Oh, how dazzling! You may leave, Cecil![end]</sn:pointer>
 
 <sn:pointer id="46">[bold]Cecil[normal]: ...[end]</sn:pointer>
 
@@ -176,215 +132,125 @@ You may leave, Cecil![end]</sn:pointer>
 <sn:pointer id="48">[bold]King Baron[normal]: Wh-what!?[new]
 [bold]Beigan[normal]: Wh-what is it!?[end]</sn:pointer>
 
-<sn:pointer id="49">[bold]Cecil[normal]: Your Majesty, what do you
-intend?
-Everyone is starting to distrust you![new]
+<sn:pointer id="49">[bold]Cecil[normal]: Your Majesty, what do you intend? Everyone is starting to distrust you![new]
 [bold]King Baron[normal]: Starting with you?[new]
-[bold]Cecil[normal]: !
-Never, I...[new]
-[bold]King Baron[normal]: Did you think I knew
-nothing!?[force_new]
-To think that even you would not trust
-me...[new]
-I regret it, but I can no longer entrust
-the Red Wings to you![force_new]
-As of now, you are relieved of your post
-as Commander of the airship fleet![end]</sn:pointer>
+[bold]Cecil[normal]: ! Never, I...[new]
+[bold]King Baron[normal]: Did you think I knew nothing!?[force_new]
+To think that even you would not trust me...[new]
+I regret it, but I can no longer entrust the Red Wings to you![force_new]
+As of now, you are relieved of your post as Commander of the airship fleet![end]</sn:pointer>
 
-<sn:pointer id="50">[bold]King Baron[normal]: Instead, I charge you
-with slaying the Phantom!
-They say a Phantom, a monster of
-illusion, haunts the Valley of Mist.[new]
-Defeat it, and deliver this Bomb Ring to
-the village of Mist.[force_new]
+<sn:pointer id="50">[bold]King Baron[normal]: Instead, I charge you with slaying the Phantom! They say a Phantom, a monster of illusion, haunts the Valley of Mist.[new]
+Defeat it, and deliver this Bomb Ring to the village of Mist.[force_new]
 You leave tomorrow morning![end]</sn:pointer>
 
 <sn:pointer id="51">[bold]Cain[normal]: Please wait![end]</sn:pointer>
 
 <sn:pointer id="52">[bold]Cain[normal]: Cecil isn't the kind of man to...[end]</sn:pointer>
 
-<sn:pointer id="53">[bold]King Baron[normal]: Cain, if you're so
-worried about Cecil, then go with
-him![new]
+<sn:pointer id="53">[bold]King Baron[normal]: Cain, if you're so worried about Cecil, then go with him![new]
 [bold]Cecil[normal]: But Your Majesty![new]
-[bold]King Baron[normal]: I have nothing more to say!
-Here!
-Take this ring and go![end]</sn:pointer>
+[bold]King Baron[normal]: I have nothing more to say! Here! Take this ring and go![end]</sn:pointer>
 
-<sn:pointer id="54">[bold]Cecil[normal]: Sorry for getting you mixed up
-in all of this, Cain.[new]
-[bold]Cain[normal]: Once we defeat this
-Phantom, His Majesty will forgive you.
-You'll be back with the Red Wings.[new]
+<sn:pointer id="54">[bold]Cecil[normal]: Sorry for getting you mixed up in all of this, Cain.[new]
+[bold]Cain[normal]: Once we defeat this Phantom, His Majesty will forgive you. You'll be back with the Red Wings.[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Cain[normal]: Don't worry about it.
-Leave the preparations to me, and get
-some rest tonight.[end]</sn:pointer>
+[bold]Cain[normal]: Don't worry about it. Leave the preparations to me, and get some rest tonight.[end]</sn:pointer>
 
 <sn:pointer id="55">[bold]Cain[normal]: What's wrong?[new]
 [bold]Cecil[normal]: I'm sorry, Cain...[new]
-[bold]Cain[normal]: Still saying that?
-That's not like you.[new]
-[bold]Cecil[normal]: I mastered the Dark Sword
-on His Majesty's orders.
-But that was meant to protect Baron...[new]
+[bold]Cain[normal]: Still saying that? That's not like you.[new]
+[bold]Cecil[normal]: I mastered the Dark Sword on His Majesty's orders. But that was meant to protect Baron...[new]
 Not to plunder innocent people.[new]
-[bold]Cain[normal]: Don't be so hard on yourself.
-His Majesty must have his reasons.[new]
+[bold]Cain[normal]: Don't be so hard on yourself. His Majesty must have his reasons.[new]
 [bold]Cecil[normal]: Cain, I envy you.[new]
-[bold]Cain[normal]: My father was a Dragon Knight
-too.
-If I mastered the Dark Sword, I would
-probably rise in rank, but this suits
-me better.[force_new]
-Besides, as a Dragon Knight, I feel I can
-always sense my father, who died when
-I was a child...[new]
+[bold]Cain[normal]: My father was a Dragon Knight too. If I mastered the Dark Sword, I would probably rise in rank, but this suits me better.[force_new]
+Besides, as a Dragon Knight, I feel I can always sense my father, who died when I was a child...[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Cain[normal]: Heh, listen to me.
-That's not like me either.
-Anyway, don't think too much about it.[new]
-If you're like this, where's the fun in
-competing?
-I'm the one who'll defeat the Phantom.[new]
+[bold]Cain[normal]: Heh, listen to me. That's not like me either. Anyway, don't think too much about it.[new]
+If you're like this, where's the fun in competing? I'm the one who'll defeat the Phantom.[new]
 [bold]Cecil[normal]: I won't lose to you![new]
-[bold]Cain[normal]: We leave early tomorrow.
-Get some rest.[end]</sn:pointer>
+[bold]Cain[normal]: We leave early tomorrow. Get some rest.[end]</sn:pointer>
 
 <sn:pointer id="56">[bold]Rosa[normal]: Cecil![end]</sn:pointer>
 
-<sn:pointer id="57">[bold]Rosa[normal]: Thank goodness you're all right!
-Your mission was so sudden, I was
-worried.[new]
-[bold]Cecil[normal]: We're fine...
-Nobody gets hurt fighting mages who
-don't fight back...[end]</sn:pointer>
+<sn:pointer id="57">[bold]Rosa[normal]: Thank goodness you're all right! Your mission was so sudden, I was worried.[new]
+[bold]Cecil[normal]: We're fine... Nobody gets hurt fighting mages who don't fight back...[end]</sn:pointer>
 
-<sn:pointer id="58">[bold]Rosa[normal]: I'll come by your room
-later...[new]
+<sn:pointer id="58">[bold]Rosa[normal]: I'll come by your room later...[new]
 [bold]Cecil[normal]: All right...[end]</sn:pointer>
 
-<sn:pointer id="59">[bold]Cecil[normal]: Why is His Majesty behaving
-this way?
-He was once a famous knight, kind
-and strong.[new]
-Cain and I were orphans, but he
-took us in and raised us like his own sons.
-Mysidia's Crystal...[new]
-Is it something so necessary that we
-must take it by force from innocent
-villagers?[new]
-To think that we would do such a thing,
-even under orders!![end]</sn:pointer>
+<sn:pointer id="59">[bold]Cecil[normal]: Why is His Majesty behaving this way? He was once a famous knight, kind and strong.[new]
+Cain and I were orphans, but he took us in and raised us like his own sons. Mysidia's Crystal...[new]
+Is it something so necessary that we must take it by force from innocent villagers?[new]
+To think that we would do such a thing, even under orders!![end]</sn:pointer>
 
-<sn:pointer id="60">[bold]Rosa[normal]: What happened?
-One second you're being sent to Mysidia,
-the next you're being sent off to hunt a
-Phantom.[new]
-And you've been acting strange since
-you came back.[new]
+<sn:pointer id="60">[bold]Rosa[normal]: What happened? One second you're being sent to Mysidia, the next you're being sent off to hunt a Phantom.[new]
+And you've been acting strange since you came back.[new]
 [bold]Cecil[normal]: No, it's nothing...[end]</sn:pointer>
 
 <sn:pointer id="61">[bold]Rosa[normal]: Then look at me.[end]</sn:pointer>
 
-<sn:pointer id="62">[bold]Cecil[normal]: In Mysidia...
-I took the Crystal from innocent people![new]
-My heart has become as dark as this
-Dark Knight's armor...![end]</sn:pointer>
+<sn:pointer id="62">[bold]Cecil[normal]: In Mysidia... I took the Crystal from innocent people![new]
+My heart has become as dark as this Dark Knight's armor...![end]</sn:pointer>
 
 <sn:pointer id="63">[bold]Rosa[normal]: ...You're not like that.[end]</sn:pointer>
 
-<sn:pointer id="64">[bold]Cecil[normal]: I'm just a coward of a Dark Knight
-who can't stand up to the King...[end]</sn:pointer>
+<sn:pointer id="64">[bold]Cecil[normal]: I'm just a coward of a Dark Knight who can't stand up to the King...[end]</sn:pointer>
 
-<sn:pointer id="65">[bold]Rosa[normal]: The Cecil of the Red
-Wings I know would never whimper like
-that!
-Not the Cecil I love...[end]</sn:pointer>
+<sn:pointer id="65">[bold]Rosa[normal]: The Cecil of the Red Wings I know would never whimper like that! Not the Cecil I love...[end]</sn:pointer>
 
-<sn:pointer id="66">[bold]Rosa[normal]: You're going to Mist tomorrow,
-right?
-If anything happens to you, I...[end]</sn:pointer>
+<sn:pointer id="66">[bold]Rosa[normal]: You're going to Mist tomorrow, right? If anything happens to you, I...[end]</sn:pointer>
 
-<sn:pointer id="67">[bold]Cecil[normal]: Don't worry.
-Cain is coming with me...[end]</sn:pointer>
+<sn:pointer id="67">[bold]Cecil[normal]: Don't worry. Cain is coming with me...[end]</sn:pointer>
 
-<sn:pointer id="68">[bold]Cecil[normal]: It's late now...
-Get some rest.[end]</sn:pointer>
+<sn:pointer id="68">[bold]Cecil[normal]: It's late now... Get some rest.[end]</sn:pointer>
 
 <sn:pointer id="69">[bold]Rosa[normal]: Be careful...![end]</sn:pointer>
 
-<sn:pointer id="70">[bold]Cecil[normal]: Thanks, Rosa...
-But I am a Dark Knight...
-You and I...[end]</sn:pointer>
+<sn:pointer id="70">[bold]Cecil[normal]: Thanks, Rosa... But I am a Dark Knight... You and I...[end]</sn:pointer>
 
-<sn:pointer id="71">[bold]Cecil[normal]: Yang!
-You're alive![new]
+<sn:pointer id="71">[bold]Cecil[normal]: Yang! You're alive![new]
 [bold]Yang[normal]: You![new]
-[bold]Cecil[normal]: You don't recognize me?
-It's me, Cecil!
-I became a Paladin...[new]
-[bold]Yang[normal]: Cecil!
-I've been looking for you!
-You dog, defying the King of Baron!
-Attack![new]
+[bold]Cecil[normal]: You don't recognize me? It's me, Cecil! I became a Paladin...[new]
+[bold]Yang[normal]: Cecil! I've been looking for you! You dog, defying the King of Baron! Attack![new]
 [bold]Guards[normal]: Yes, sir![end]</sn:pointer>
 
-<sn:pointer id="72">[bold]Cecil[normal]: Yang, don't you recognize
-me?[new]
+<sn:pointer id="72">[bold]Cecil[normal]: Yang, don't you recognize me?[new]
 [bold]Yang[normal]: I recognize you, you fugitive![end]</sn:pointer>
 
-<sn:pointer id="73">[bold]Yang[normal]: Sir Cecil!
-I was swallowed by Leviathan...[new]
-[bold]Tellah[normal]: It seems Baron made use of
-you while you'd lost your memory.[new]
+<sn:pointer id="73">[bold]Yang[normal]: Sir Cecil! I was swallowed by Leviathan...[new]
+[bold]Tellah[normal]: It seems Baron made use of you while you'd lost your memory.[new]
 [bold]Yang[normal]: ...I am grateful.[end]</sn:pointer>
 
-<sn:pointer id="74">[bold]Yang[normal]: Rydia was swallowed by
-Leviathan.
-Edward...I don't know.[new]
+<sn:pointer id="74">[bold]Yang[normal]: Rydia was swallowed by Leviathan. Edward...I don't know.[new]
 [bold]Cecil[normal]: Oh...[end]</sn:pointer>
 
 <sn:pointer id="75">[bold]Yang[normal]: Where are we?[new]
-[bold]Cecil[normal]: We're in Baron.
-If the soldiers overhear us, we're in
-trouble.[new]
+[bold]Cecil[normal]: We're in Baron. If the soldiers overhear us, we're in trouble.[new]
 Let's take a room and work out a plan!
 [force_bold]Monk Yang joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="76">[bold]Yang[normal]: And who is this?[new]
-[bold]Cecil[normal]: He's Tellah, the Sage.
-Edward's...[new]
-[bold]Tellah[normal]: My daughter loved that man
-with her very life...[new]
-[bold]Yang[normal]: I see...
-I am Yang, captain of the monks of
-Fabul.[end]</sn:pointer>
+[bold]Cecil[normal]: He's Tellah, the Sage. Edward's...[new]
+[bold]Tellah[normal]: My daughter loved that man with her very life...[new]
+[bold]Yang[normal]: I see... I am Yang, captain of the monks of Fabul.[end]</sn:pointer>
 
 <sn:pointer id="77">[bold]Porom[normal]: Palom![new]
 [bold]Yang[normal]: I am ashamed...[new]
-[bold]Cecil[normal]: Anyhow, we've got to save
-Cid...[new]
-[bold]Tellah[normal]: But it won't be so easy to get
-in the castle...[end]</sn:pointer>
+[bold]Cecil[normal]: Anyhow, we've got to save Cid...[new]
+[bold]Tellah[normal]: But it won't be so easy to get in the castle...[end]</sn:pointer>
 
-<sn:pointer id="78">[bold]Cecil[normal]: This is the Baron Key!
-I see!
-Because they had Yang command the
-guards...[new]
-With this we might be able to do
-something!
-You received the Baron Key![music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="78">[bold]Cecil[normal]: This is the Baron Key! I see! Because they had Yang command the guards...[new]
+With this we might be able to do something! You received the Baron Key![music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="79">[bold]Cecil[normal]: The ring is glowing...!?[end]</sn:pointer>
 
 <sn:pointer id="80">[bold]Cain[normal]: What is this!?[new]
-[bold]Cecil[normal]: This is why we were sent
-here...![new]
+[bold]Cecil[normal]: This is why we were sent here...![new]
 [bold]Cain[normal]: To burn the village...!?[end]</sn:pointer>
 
-<sn:pointer id="81">[bold]Cecil[normal]: Why!?
-King Baron!![force_new]
+<sn:pointer id="81">[bold]Cecil[normal]: Why!? King Baron!![force_new]
 '[italic]Waaah... Waaah...[/italic]'[end]</sn:pointer>
 
 <sn:pointer id="82">[bold]Cecil[normal]: Who's that?[end]</sn:pointer>
@@ -393,91 +259,60 @@ King Baron!![force_new]
 [italic]sniff[/italic], [italic]sniff[/italic][end]</sn:pointer>
 
 <sn:pointer id="84">[bold]Cecil[normal]: ![new]
-[bold]Cain[normal]: Come to think of it, I've heard
-of this.
-People with the power to call monsters...
-They are called Summoners![new]
-[bold]Cecil[normal]: It can't be...
-Because we killed that dragon, this
-girl's mother...?[end]</sn:pointer>
+[bold]Cain[normal]: Come to think of it, I've heard of this. People with the power to call monsters... They are called Summoners![new]
+[bold]Cecil[normal]: It can't be... Because we killed that dragon, this girl's mother...?[end]</sn:pointer>
 
 <sn:pointer id="85">[bold]Girl[normal]: You guys killed Mom's dragon?![new]
-[bold]Cecil[normal]: We didn't know... that it
-would kill your mother...[end]</sn:pointer>
+[bold]Cecil[normal]: We didn't know... that it would kill your mother...[end]</sn:pointer>
 
-<sn:pointer id="86">[bold]Cain[normal]: The King sent us here to wipe
-out the Summoners...[new]
+<sn:pointer id="86">[bold]Cain[normal]: The King sent us here to wipe out the Summoners...[new]
 [bold]Cecil[normal]: How could this happen...[new]
-[bold]Cain[normal]: ...Poor kid. But it looks like we'll
-have to kill her too.[end]</sn:pointer>
+[bold]Cain[normal]: ...Poor kid. But it looks like we'll have to kill her too.[end]</sn:pointer>
 
 <sn:pointer id="87">[bold]Cecil[normal]: Cain![new]
 [bold]Cain[normal]: If we don't, they'll kill us![new]
 [bold]Cecil[normal]: But she's just a child![new]
 [bold]Cain[normal]: ...Can you defy the King?[new]
-[bold]Cecil[normal]: If he expects us to murder
-like this...
-I have no intention of following him![end]</sn:pointer>
+[bold]Cecil[normal]: If he expects us to murder like this... I have no intention of following him![end]</sn:pointer>
 
-<sn:pointer id="88">[bold]Cain[normal]: Heh. I knew you'd say that.
-I'm not letting you desert Baron on
-your own.[new]
+<sn:pointer id="88">[bold]Cain[normal]: Heh. I knew you'd say that. I'm not letting you desert Baron on your own.[new]
 [bold]Cecil[normal]: Cain?[new]
-[bold]Cain[normal]: No matter how much I owe the
-King, I won't do anything to shame the
-name of Dragon Knight.[new]
+[bold]Cain[normal]: No matter how much I owe the King, I won't do anything to shame the name of Dragon Knight.[new]
 [bold]Cecil[normal]: Then, Cain, you're...[new]
-[bold]Cain[normal]: Baron is the strongest military
-power in the world.
-Just the two of us opposing it would
-mean nothing against their might.[new]
-We must warn the other countries and
-ask for their aid![force_new]
+[bold]Cain[normal]: Baron is the strongest military power in the world. Just the two of us opposing it would mean nothing against their might.[new]
+We must warn the other countries and ask for their aid![force_new]
 And there's no way we're leaving Rosa behind![new]
 [bold]Cecil[normal]: Thanks, Cain.[new]
 [bold]Cain[normal]: It's not like I'm doing it for you.[new]
 [bold]Cecil[normal]: ?[end]</sn:pointer>
 
-<sn:pointer id="89">[bold]Cain[normal]: Anyway, it's too dangerous
-for us to stay here.
-We've got to get out of this village.
-What should we do with the girl?[new]
-[bold]Cecil[normal]: Only one choice!
-She goes with us![end]</sn:pointer>
+<sn:pointer id="89">[bold]Cain[normal]: Anyway, it's too dangerous for us to stay here. We've got to get out of this village. What should we do with the girl?[new]
+[bold]Cecil[normal]: Only one choice! She goes with us![end]</sn:pointer>
 
-<sn:pointer id="90">[bold]Cecil[normal]: Come on, it's dangerous here.
-Come with us.[new]
+<sn:pointer id="90">[bold]Cecil[normal]: Come on, it's dangerous here. Come with us.[new]
 [bold]Girl[normal]: No![end]</sn:pointer>
 
-<sn:pointer id="91">[bold]Cain[normal]: We've got no choice!
-We'll have to force her to come with us![new]
+<sn:pointer id="91">[bold]Cain[normal]: We've got no choice! We'll have to force her to come with us![new]
 [bold]Girl[normal]: Don't come any closer![end]</sn:pointer>
 
 <sn:pointer id="92">[bold]Cecil[normal]: Wait![end]</sn:pointer>
 
-<sn:pointer id="93">[bold]Girl[normal]: I can't stand it!
-I hate you!
-I hate you all![end]</sn:pointer>
+<sn:pointer id="93">[bold]Girl[normal]: I can't stand it! I hate you! I hate you all![end]</sn:pointer>
 
 <sn:pointer id="94">[bold]Cecil[normal]: Phew, the girl's all right...[new]
 !![end]</sn:pointer>
 
-<sn:pointer id="95">[bold]Cecil[normal]: I can't stay here forever...I've
-got to get this girl out of here...[new]
+<sn:pointer id="95">[bold]Cecil[normal]: I can't stay here forever...I've got to get this girl out of here...[new]
 Cain...Please be alive![end]</sn:pointer>
 
 <sn:pointer id="96">[bold]Cecil[normal]: She needs some rest...[end]</sn:pointer>
 
-<sn:pointer id="97">'Welcome!
-Oh no, she looks ill!
-Quick, take her to a room!
-Never mind the charge!'
+<sn:pointer id="97">'Welcome! Oh no, she looks ill! Quick, take her to a room! Never mind the charge!'
 [bold]Cecil[normal]: Thanks.[end]</sn:pointer>
 
 <sn:pointer id="98">[bold]Cecil[normal]: You've come to...[new]
 [bold]Girl[normal]: ...[new]
-[bold]Cecil[normal]: ...I never asked your
-name.[new]
+[bold]Cecil[normal]: ...I never asked your name.[new]
 [bold]Girl[normal]: ...[new]
 [bold]Cecil[normal]: ...I as good as killed your mother.[force_new]
 I know you can never forgive me...[force_new]
@@ -486,151 +321,84 @@ But please, let me protect you...[new]
 
 <sn:pointer id="99">[bold]General[normal]: We've found you, Cecil!![new]
 [bold]Girl[normal]: !![new]
-[bold]Cecil[normal]: Wait!
-The King of Baron is...[new]
-[bold]General[normal]: King's orders.
-If you turn over the survivor from Mist,
-he will forgive you.[new]
-It seems the people of Mist are
-dangerous![new]
+[bold]Cecil[normal]: Wait! The King of Baron is...[new]
+[bold]General[normal]: King's orders. If you turn over the survivor from Mist, he will forgive you.[new]
+It seems the people of Mist are dangerous![new]
 [bold]Cecil[normal]: What!?[new]
 [bold]Girl[normal]: !![new]
 [bold]General[normal]: Now hand over the girl![new]
 [bold]Cecil[normal]: I refuse![end]</sn:pointer>
 
 <sn:pointer id="100">[bold]Girl[normal]: I'm sorry, this is my fault...[new]
-[bold]Cecil[normal]: I should be the one
-apologizing.
-And an apology can't make up for what
-I did...[new]
+[bold]Cecil[normal]: I should be the one apologizing. And an apology can't make up for what I did...[new]
 [bold]Girl[normal]: But... you protected me...[new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
 
 <sn:pointer id="101">[bold]Girl[normal]: I'm...Rydia...[new]
-[bold]Cecil[normal]: Thanks...
-Rydia. [force_bold]Summoner Rydia joined the party![force_normal][end]</sn:pointer>
+[bold]Cecil[normal]: Thanks... Rydia. [force_bold]Summoner Rydia joined the party![force_normal][end]</sn:pointer>
 
 <sn:pointer id="102">You held the Desert Light over Rosa![end]</sn:pointer>
 
 <sn:pointer id="103">[bold]Rosa[normal]: Ooh...[end]</sn:pointer>
 
-<sn:pointer id="104">[bold]Rosa[normal]: Cecil!
-You're alive!
-I'm so glad...[new]
+<sn:pointer id="104">[bold]Rosa[normal]: Cecil! You're alive! I'm so glad...[new]
 [bold]Cecil[normal]: You're so reckless...[music][0x13][new]
-[bold]Rosa[normal]: I heard you died in the
-earthquake at Mist...
-But I didn't believe it...[new]
-[bold]Cecil[normal]: I'm sorry...
-But tell me, Rosa, who is Golbez?[new]
-[bold]Rosa[normal]: The King of Baron called him
-to take your place as the commander of
-the Red Wings.[new]
-Ever since he came, the King has been
-acting stranger and stranger...
-Golbez must be controlling the King to
-gather the Crystals.[new]
-The Water Crystal you took from Mysidia...
-The Fire Crystal from Damcyan...
-The Wind Crystal from Fabul... and the
-Earth Crystal from Troia.[end]</sn:pointer>
+[bold]Rosa[normal]: I heard you died in the earthquake at Mist... But I didn't believe it...[new]
+[bold]Cecil[normal]: I'm sorry... But tell me, Rosa, who is Golbez?[new]
+[bold]Rosa[normal]: The King of Baron called him to take your place as the commander of the Red Wings.[new]
+Ever since he came, the King has been acting stranger and stranger... Golbez must be controlling the King to gather the Crystals.[new]
+The Water Crystal you took from Mysidia... The Fire Crystal from Damcyan... The Wind Crystal from Fabul... and the Earth Crystal from Troia.[end]</sn:pointer>
 
 <sn:pointer id="105">[bold]Edward[normal]: He's taken the Fire Crystal...[new]
-[bold]Cecil[normal]: This is Edward, the prince
-of Damcyan.
-It's because of him that we were able to
-heal you.[new]
+[bold]Cecil[normal]: This is Edward, the prince of Damcyan. It's because of him that we were able to heal you.[new]
 This girl is Rydia, from Mist.[new]
 [bold]Rydia[normal]: Are you OK?[new]
-[bold]Rosa[normal]: Thank you, Rydia...
-Edward...[force_new]
-If Damcyan has already been attacked,
-then Fabul is next![new]
+[bold]Rosa[normal]: Thank you, Rydia... Edward...[force_new]
+If Damcyan has already been attacked, then Fabul is next![new]
 We can't just stay here... [italic]cough, cough[/italic][end]</sn:pointer>
 
-<sn:pointer id="106">[bold]Cecil[normal]: Rosa, don't overdo it.
-We'll go to Fabul.[new]
-[bold]Edward[normal]: But the way to Fabul over
-Mt. Hobs is frozen over...[end]</sn:pointer>
+<sn:pointer id="106">[bold]Cecil[normal]: Rosa, don't overdo it. We'll go to Fabul.[new]
+[bold]Edward[normal]: But the way to Fabul over Mt. Hobs is frozen over...[end]</sn:pointer>
 
 <sn:pointer id="107">[bold]Rosa[normal]: ...Rydia, can you cast Fire?[new]
 [bold]Rydia[normal]: ! ...No... I can't...[end]</sn:pointer>
 
-<sn:pointer id="108">[bold]Rosa[normal]: If you're a Summoner, you
-should be able to cast a basic Black Magic
-spell like Fire...[italic]cough[/italic][end]</sn:pointer>
+<sn:pointer id="108">[bold]Rosa[normal]: If you're a Summoner, you should be able to cast a basic Black Magic spell like Fire...[italic]cough[/italic][end]</sn:pointer>
 
-<sn:pointer id="109">[bold]Cecil[normal]: Rosa!
-You'll have to stay here after all![end]</sn:pointer>
+<sn:pointer id="109">[bold]Cecil[normal]: Rosa! You'll have to stay here after all![end]</sn:pointer>
 
-<sn:pointer id="110">[bold]Edward[normal]: Anna...
-I miss you so...[end]</sn:pointer>
+<sn:pointer id="110">[bold]Edward[normal]: Anna... I miss you so...[end]</sn:pointer>
 
 <sn:pointer id="111">[bold]Edward[normal]: Anna![new]
-[bold]Anna[normal]: Edward, I must go soon...
-To become one with the great spirit...[new]
-[bold]Edward[normal]: Anna!
-Please don't go![end]</sn:pointer>
+[bold]Anna[normal]: Edward, I must go soon... To become one with the great spirit...[new]
+[bold]Edward[normal]: Anna! Please don't go![end]</sn:pointer>
 
-<sn:pointer id="112">[bold]Anna[normal]: Edward, find your courage!
-You must not let Golbez get the Crystals...
-You loved me.[new]
-Now give that love to the people of this
-earth.[end]</sn:pointer>
+<sn:pointer id="112">[bold]Anna[normal]: Edward, find your courage! You must not let Golbez get the Crystals... You loved me.[new]
+Now give that love to the people of this earth.[end]</sn:pointer>
 
-<sn:pointer id="113">[bold]Edward[normal]: Anna, I'll fight.
-But courage...
-Anna, what should I do...?[end]</sn:pointer>
+<sn:pointer id="113">[bold]Edward[normal]: Anna, I'll fight. But courage... Anna, what should I do...?[end]</sn:pointer>
 
-<sn:pointer id="114">[bold]Tellah[normal]: Fast asleep already...
-Must have been an exhausting day for
-one so young...
-Is this girl...[new]
+<sn:pointer id="114">[bold]Tellah[normal]: Fast asleep already... Must have been an exhausting day for one so young... Is this girl...[new]
 [bold]Cecil[normal]: She's a Summoner from Mist.[new]
-[bold]Tellah[normal]: I sense great potential within
-her.
-With training, she'll master other kinds of
-magic too.[force_new]
-Such a peaceful face...
-So much like Anna when she was a
-child.[new]
+[bold]Tellah[normal]: I sense great potential within her. With training, she'll master other kinds of magic too.[force_new]
+Such a peaceful face... So much like Anna when she was a child.[new]
 [bold]Cecil[normal]: Anna is...[new]
-[bold]Tellah[normal]: My only daughter.
-She ran off to Damcyan with a bard...
-All because I wouldn't give my
-consent...[end]</sn:pointer>
+[bold]Tellah[normal]: My only daughter. She ran off to Damcyan with a bard... All because I wouldn't give my consent...[end]</sn:pointer>
 
-<sn:pointer id="115">[bold]Tellah[normal]: Why are you headed for
-Damcyan?[new]
-[bold]Cecil[normal]: A friend of mine in Kaipo has
-an extremely high fever.[new]
-[bold]Tellah[normal]: So it's the Desert Light you need...
-Without it, even I can do nothing.
-You're in a hurry too, then...[new]
-[bold]Cecil[normal]: What is the monster in this
-cavern?[new]
-[bold]Tellah[normal]: It's a huge creature with eight
-legs.
-For Anna's sake and your friend's,
-we must defeat it first![force_new]
-I hope this horrible feeling I have about
-Damcyan is just my imagination, but...[end]</sn:pointer>
+<sn:pointer id="115">[bold]Tellah[normal]: Why are you headed for Damcyan?[new]
+[bold]Cecil[normal]: A friend of mine in Kaipo has an extremely high fever.[new]
+[bold]Tellah[normal]: So it's the Desert Light you need... Without it, even I can do nothing. You're in a hurry too, then...[new]
+[bold]Cecil[normal]: What is the monster in this cavern?[new]
+[bold]Tellah[normal]: It's a huge creature with eight legs. For Anna's sake and your friend's, we must defeat it first![force_new]
+I hope this horrible feeling I have about Damcyan is just my imagination, but...[end]</sn:pointer>
 
-<sn:pointer id="116">[bold]Cid[normal]: What're y'all worrying about?
-I'll be back in no time, all souped up!
-Just sit tight and wait like good little
-children![end]</sn:pointer>
+<sn:pointer id="116">[bold]Cid[normal]: What're y'all worrying about? I'll be back in no time, all souped up! Just sit tight and wait like good little children![end]</sn:pointer>
 
 <sn:pointer id="117">[bold]Rosa[normal]: Be careful...[new]
-[bold]Cid[normal]: Ho ho, Rosa!
-Don't be falling for me now![end]</sn:pointer>
+[bold]Cid[normal]: Ho ho, Rosa! Don't be falling for me now![end]</sn:pointer>
 
-<sn:pointer id="118">[bold]Cecil[normal]: King Giott.
-Where is the Crystal in this castle?[new]
-[bold]Giott[normal]: Truth be told, it's in a secret room
-behind this very throne!
-Nobody's touching it while I still draw
-breath![end]</sn:pointer>
+<sn:pointer id="118">[bold]Cecil[normal]: King Giott. Where is the Crystal in this castle?[new]
+[bold]Giott[normal]: Truth be told, it's in a secret room behind this very throne! Nobody's touching it while I still draw breath![end]</sn:pointer>
 
 <sn:pointer id="119">[bold]Yang[normal]: ![end]</sn:pointer>
 
@@ -641,83 +409,53 @@ breath![end]</sn:pointer>
 <sn:pointer id="121">[bold]Giott[normal]: Open the door![new]
 [bold]Dwarf[normal]: Lali![end]</sn:pointer>
 
-<sn:pointer id="122">A terrible bombardment from the
-airships...[end]</sn:pointer>
+<sn:pointer id="122">A terrible bombardment from the airships...[end]</sn:pointer>
 
 <sn:pointer id="123">[bold]King Fabul[normal]: Yang, you're back![new]
-[bold]Yang[normal]: Yes, sire. Your Majesty, a man
-called Golbez is mobilizing the forces of Baron
-to take our Crystal![new]
-[bold]King Fabul[normal]: What!?
-Can this be so?[new]
-[bold]Yang[normal]: These people came to let us
-know.[new]
+[bold]Yang[normal]: Yes, sire. Your Majesty, a man called Golbez is mobilizing the forces of Baron to take our Crystal![new]
+[bold]King Fabul[normal]: What!? Can this be so?[new]
+[bold]Yang[normal]: These people came to let us know.[new]
 [bold]King Fabul[normal]: And who might you be?[end]</sn:pointer>
 
-<sn:pointer id="124">[bold]Cecil[normal]: There's not much time.
-We must fortify the castle![new]
-[bold]King Fabul[normal]: But you are a Dark Knight of Baron...
-Can I truly trust you?[new]
-[bold]Yang[normal]: Your Majesty!
-They can be trusted!
-They came to my aid when I was
-attacked...[new]
+<sn:pointer id="124">[bold]Cecil[normal]: There's not much time. We must fortify the castle![new]
+[bold]King Fabul[normal]: But you are a Dark Knight of Baron... Can I truly trust you?[new]
+[bold]Yang[normal]: Your Majesty! They can be trusted! They came to my aid when I was attacked...[new]
 [bold]Cecil[normal]: Time is of the essence![new]
 [bold]Rosa[normal]: Please hurry![end]</sn:pointer>
 
-<sn:pointer id="125">[bold]Edward[normal]: It's been quite a while, King
-Fabul.[new]
+<sn:pointer id="125">[bold]Edward[normal]: It's been quite a while, King Fabul.[new]
 [bold]King Fabul[normal]: Prince Edward![new]
-[bold]Edward[normal]: Damcyan has already been
-attacked and our Crystal stolen!
-My father... my mother... the woman I
-loved... all gone...![new]
-Would you have Fabul share Damcyan's
-fate!?[end]</sn:pointer>
+[bold]Edward[normal]: Damcyan has already been attacked and our Crystal stolen! My father... my mother... the woman I loved... all gone...![new]
+Would you have Fabul share Damcyan's fate!?[end]</sn:pointer>
 
 <sn:pointer id="126">[bold]Yang[normal]: Well then, Sir Cecil![end]</sn:pointer>
 
-<sn:pointer id="127">[bold]Yang[normal]: These people are extremely
-skilled in the fighting arts.
-They will take the front line with
-me![new]
-[bold]King Fabul[normal]: If you vouch for them so strongly, I
-shall place my trust in you all![new]
+<sn:pointer id="127">[bold]Yang[normal]: These people are extremely skilled in the fighting arts. They will take the front line with me![new]
+[bold]King Fabul[normal]: If you vouch for them so strongly, I shall place my trust in you all![new]
 Ladies, you will tend to the wounded.[new]
 [bold]Rosa[normal]: Very well.[new]
-[bold]King Fabul[normal]: I'm counting on
-all of you![new]
+[bold]King Fabul[normal]: I'm counting on all of you![new]
 [bold]Yang[normal]: Yes, Your Majesty![end]</sn:pointer>
 
 <sn:pointer id="128">[bold]Rosa[normal]: Take care, Cecil...[new]
-[bold]Cecil[normal]: You too...
-Rydia!
-Take care of Rosa![end]</sn:pointer>
+[bold]Cecil[normal]: You too... Rydia! Take care of Rosa![end]</sn:pointer>
 
 <sn:pointer id="129">'Here they come!'
 [bold]Yang[normal]: Move out to meet them![end]</sn:pointer>
 
 <sn:pointer id="130">'It's the Red Wings!'[end]</sn:pointer>
 
-<sn:pointer id="131">[bold]Cecil[normal]: We're just going to get killed
-like this![new]
+<sn:pointer id="131">[bold]Cecil[normal]: We're just going to get killed like this![new]
 [bold]Yang[normal]: Fall back to the castle for now![end]</sn:pointer>
 
-<sn:pointer id="132">[bold]Yang[normal]: I'm sorry, bringing you into a
-hopeless battle![new]
-[bold]Cecil[normal]: As I said before, this is our
-fight as well!
-And we haven't lost yet![new]
+<sn:pointer id="132">[bold]Yang[normal]: I'm sorry, bringing you into a hopeless battle![new]
+[bold]Cecil[normal]: As I said before, this is our fight as well! And we haven't lost yet![new]
 [bold]Edward[normal]: H-here they come![end]</sn:pointer>
 
-<sn:pointer id="133">[bold]Yang[normal]: Ngh!
-Pull back![end]</sn:pointer>
+<sn:pointer id="133">[bold]Yang[normal]: Ngh! Pull back![end]</sn:pointer>
 
-<sn:pointer id="134">[bold]Cecil[normal]: Isn't the throne room right
-above us!?[new]
-[bold]Yang[normal]: Don't worry!
-The King and the women and children
-have taken shelter![new]
+<sn:pointer id="134">[bold]Cecil[normal]: Isn't the throne room right above us!?[new]
+[bold]Yang[normal]: Don't worry! The King and the women and children have taken shelter![new]
 We'll draw the enemy in here and...[end]</sn:pointer>
 
 <sn:pointer id="135">[bold]Yang[normal]: ...strike them down![end]</sn:pointer>
@@ -725,66 +463,50 @@ We'll draw the enemy in here and...[end]</sn:pointer>
 <sn:pointer id="136">[bold]Edward[normal]: It's hopeless here![new]
 [bold]Yang[normal]: Curses![end]</sn:pointer>
 
-<sn:pointer id="137">[bold]Yang[normal]: The door is locked!
-We've got to hold them here![new]
+<sn:pointer id="137">[bold]Yang[normal]: The door is locked! We've got to hold them here![new]
 [bold]Cecil[normal]: Where's the Crystal?![new]
 [bold]Yang[normal]: Up above![end]</sn:pointer>
 
 <sn:pointer id="138">[bold]Yang[normal]: What are you doing!?[new]
 [bold]Edward[normal]: He's not... human![end]</sn:pointer>
 
-<sn:pointer id="139">[bold]Yang[normal]: There's no end to them!
-We have no choice!
-Fall back to the Crystal Room![end]</sn:pointer>
+<sn:pointer id="139">[bold]Yang[normal]: There's no end to them! We have no choice! Fall back to the Crystal Room![end]</sn:pointer>
 
 <sn:pointer id="140">[bold]Cain[normal]: It's been a while...[new]
-[bold]Cecil[normal]: Cain!
-You're alive![end]</sn:pointer>
+[bold]Cecil[normal]: Cain! You're alive![end]</sn:pointer>
 
-<sn:pointer id="141">[bold]Cecil[normal]: Don't tell me... Golbez has you
-too!?[new]
-[bold]Cain[normal]: Let me put you out of
-your misery![new]
+<sn:pointer id="141">[bold]Cecil[normal]: Don't tell me... Golbez has you too!?[new]
+[bold]Cain[normal]: Let me put you out of your misery![new]
 [bold]Yang[normal]: I won't let you![end]</sn:pointer>
 
 <sn:pointer id="142">'Stop it!'[end]</sn:pointer>
 
 <sn:pointer id="143">[bold]Cain[normal]: Rosa![new]
 [bold]Rosa[normal]: Cain, not you too!?[new]
-[bold]Cain[normal]: Ngh... Agh...!
-Don't... look at me![end]</sn:pointer>
+[bold]Cain[normal]: Ngh... Agh...! Don't... look at me![end]</sn:pointer>
 
 <sn:pointer id="144">'Have you lost your senses, Cain...'[end]</sn:pointer>
 
 <sn:pointer id="145">[bold]Edward[normal]: Golbez![new]
 [bold]Cecil[normal]: You're Golbez...![new]
-[bold]Golbez[normal]: So you're Cecil...
-A pity we've only just met,[force_new] but this
-is my greeting![new]
+[bold]Golbez[normal]: So you're Cecil... A pity we've only just met,[force_new] but this is my greeting![new]
 [bold]Edward[normal]: Cecil![new]
 [bold]Yang[normal]: Over my dead body![end]</sn:pointer>
 
-<sn:pointer id="146">[bold]Golbez[normal]: I have no business with
-insects![end]</sn:pointer>
+<sn:pointer id="146">[bold]Golbez[normal]: I have no business with insects![end]</sn:pointer>
 
-<sn:pointer id="147">[bold]Golbez[normal]: Cain...
-Enough games.
-Get the Crystal.[new]
+<sn:pointer id="147">[bold]Golbez[normal]: Cain... Enough games. Get the Crystal.[new]
 [bold]Cain[normal]: Yes, sir![end]</sn:pointer>
 
 <sn:pointer id="148">[bold]Rosa[normal]: Stop, Cain![new]
 [bold]Cain[normal]: ![new]
 [bold]Cecil[normal]: Get back, Rosa...![new]
-[bold]Golbez[normal]: Oh?
-This woman means that much to you?
-Then I'll take her with me.[new]
-I would very much like to meet you
-again.[force_new]
+[bold]Golbez[normal]: Oh? This woman means that much to you? Then I'll take her with me.[new]
+I would very much like to meet you again.[force_new]
 She will be the token of that promise.[force_new]
 Let's go, Cain![end]</sn:pointer>
 
-<sn:pointer id="149">[bold]Cain[normal]: Looks like you get to live a bit
-longer, Cecil![end]</sn:pointer>
+<sn:pointer id="149">[bold]Cain[normal]: Looks like you get to live a bit longer, Cecil![end]</sn:pointer>
 
 <sn:pointer id="150">[bold]Cecil[normal]: W-wait...![end]</sn:pointer>
 
@@ -793,90 +515,59 @@ longer, Cecil![end]</sn:pointer>
 <sn:pointer id="152">[bold]Rydia[normal]: Cure![end]</sn:pointer>
 
 <sn:pointer id="153">[bold]Rydia[normal]: Are you all right?[new]
-[bold]Edward[normal]: Thank you, Rydia.
-But Rosa... has been kidnapped...[new]
-[bold]Yang[normal]: ...We couldn't protect the
-Crystal...[new]
+[bold]Edward[normal]: Thank you, Rydia. But Rosa... has been kidnapped...[new]
+[bold]Yang[normal]: ...We couldn't protect the Crystal...[new]
 [bold]Cecil[normal]: Rosa...[end]</sn:pointer>
 
-<sn:pointer id="154">[bold]Rydia[normal]: Hey!
-Don't give up so easily!
-Rosa's gonna be all right...
-And we can get back the Crystal![end]</sn:pointer>
+<sn:pointer id="154">[bold]Rydia[normal]: Hey! Don't give up so easily! Rosa's gonna be all right... And we can get back the Crystal![end]</sn:pointer>
 
 <sn:pointer id="155">[bold]Edward[normal]: ...That's right![end]</sn:pointer>
 
-<sn:pointer id="156">'Sir Yang, you must be tired.
-Please rest.'[end]</sn:pointer>
+<sn:pointer id="156">'Sir Yang, you must be tired. Please rest.'[end]</sn:pointer>
 
 <sn:pointer id="157">[bold]Edward[normal]: We have to save Rosa![new]
-[bold]Cecil[normal]: To stand against Golbez,
-we're going to need an airship.
-But only Baron can build them...[new]
-[bold]Yang[normal]: I wonder if there's any way to
-sneak into Baron...[end]</sn:pointer>
+[bold]Cecil[normal]: To stand against Golbez, we're going to need an airship. But only Baron can build them...[new]
+[bold]Yang[normal]: I wonder if there's any way to sneak into Baron...[end]</sn:pointer>
 
-<sn:pointer id="158">[bold]Cecil[normal]: As Baron's military strength
-lies in the Red Wings, their navy is
-comparatively weak.[new]
-If we're going to sneak in we'll have to
-do it by sea.[new]
-[bold]Rydia[normal]: Then we're going to need a
-ship.[new]
-[bold]Yang[normal]: Let's ask the King first thing
-tomorrow morning.
-You came to his aid in a time of need.[new]
-The King will most certainly grant you
-one.[new]
+<sn:pointer id="158">[bold]Cecil[normal]: As Baron's military strength lies in the Red Wings, their navy is comparatively weak.[new]
+If we're going to sneak in we'll have to do it by sea.[new]
+[bold]Rydia[normal]: Then we're going to need a ship.[new]
+[bold]Yang[normal]: Let's ask the King first thing tomorrow morning. You came to his aid in a time of need.[new]
+The King will most certainly grant you one.[new]
 [bold]Cecil[normal]: Please...[end]</sn:pointer>
 
 <sn:pointer id="159">[bold]Yang[normal]: Who was that Dragon Knight?[new]
-[bold]Cecil[normal]: His name is Cain.
-He was... my best friend...
-We swore we'd leave Baron together,
-and yet...[new]
+[bold]Cecil[normal]: His name is Cain. He was... my best friend... We swore we'd leave Baron together, and yet...[new]
 [bold]Yang[normal]: I see...[new]
-[bold]Edward[normal]: Anyway, let's get some rest
-tonight.[new]
+[bold]Edward[normal]: Anyway, let's get some rest tonight.[new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
 
-<sn:pointer id="160">[bold]Yang's wife[normal]: Dear!
-Be careful, and fight hard![new]
+<sn:pointer id="160">[bold]Yang's wife[normal]: Dear! Be careful, and fight hard![new]
 [bold]Yang[normal]: I will![new]
-[bold]Yang's wife[normal]: You too, Mr. Cecil, all of
-you, give it your all![new]
+[bold]Yang's wife[normal]: You too, Mr. Cecil, all of you, give it your all![new]
 [bold]Cecil[normal]: Yes, ma'am![end]</sn:pointer>
 
-<sn:pointer id="161">[bold]Captain[normal]: So you're Cecil!
-I've heard about you!
-Just sit back and relax.
-We'll be at Baron before you know it![new]
+<sn:pointer id="161">[bold]Captain[normal]: So you're Cecil! I've heard about you! Just sit back and relax. We'll be at Baron before you know it![new]
 All right, cast off, mates![end]</sn:pointer>
 
 <sn:pointer id="162">[bold]Captain[normal]: Weigh anchor, you dogs![new]
 [bold]Sailors[normal]: Yahoo![end]</sn:pointer>
 
-<sn:pointer id="163">[bold]Yang[normal]: So, what do you intend to do
-once you reach Baron?[end]</sn:pointer>
+<sn:pointer id="163">[bold]Yang[normal]: So, what do you intend to do once you reach Baron?[end]</sn:pointer>
 
 <sn:pointer id="164">[bold]Cecil[normal]: What the--?[end]</sn:pointer>
 
 <sn:pointer id="165">[bold]Sailor[normal]: It can't be![end]</sn:pointer>
 
-<sn:pointer id="166">[bold]Captain[normal]: You lot!
-Quit panicking and get us through
-this![end]</sn:pointer>
+<sn:pointer id="166">[bold]Captain[normal]: You lot! Quit panicking and get us through this![end]</sn:pointer>
 
 <sn:pointer id="167">[bold]Rydia[normal]: Aaah![end]</sn:pointer>
 
 <sn:pointer id="168">[bold]Yang[normal]: Rydia![end]</sn:pointer>
 
-<sn:pointer id="169">[bold]Cecil[normal]: Rydia!
-Yang![end]</sn:pointer>
+<sn:pointer id="169">[bold]Cecil[normal]: Rydia! Yang![end]</sn:pointer>
 
-<sn:pointer id="170">[bold]Cecil[normal]: .. ... .... .....
-Ugh...
-Ooh...[end]</sn:pointer>
+<sn:pointer id="170">[bold]Cecil[normal]: .. ... .... ..... Ugh... Ooh...[end]</sn:pointer>
 
 <sn:pointer id="171">[bold]Cecil[normal]: Where am I?[end]</sn:pointer>
 
@@ -896,94 +587,59 @@ Ooh...[end]</sn:pointer>
 
 <sn:pointer id="179">[bold]Golbez[normal]: Come forth, Scarmiglione![end]</sn:pointer>
 
-<sn:pointer id="180">[bold]Scarmiglione[normal]: [italic]Gurgle[/italic]...
-Scarmiglione of Earth... at your service...[new]
+<sn:pointer id="180">[bold]Scarmiglione[normal]: [italic]Gurgle[/italic]... Scarmiglione of Earth... at your service...[new]
 [bold]Golbez[normal]: This Cecil is not to be taken lightly. Best we deal with him now.[new]
-Fortunately, he is a Dark Knight. Against the undead you command, his sword will be dulled.
-But he's climbing Mt. Ordeals.[new]
-[bold]Scarmiglione[normal]: Then... he intends to
-become... [italic]hiss[/italic]... a Paladin?[new]
+Fortunately, he is a Dark Knight. Against the undead you command, his sword will be dulled. But he's climbing Mt. Ordeals.[new]
+[bold]Scarmiglione[normal]: Then... he intends to become... [italic]hiss[/italic]... a Paladin?[new]
 [bold]Golbez[normal]: Your task is to dispose of him before he does.[new]
-[bold]Scarmiglione[normal]: Do not worry.
-Lord Golbez, sit back and watch from here...[new]
+[bold]Scarmiglione[normal]: Do not worry. Lord Golbez, sit back and watch from here...[new]
 [bold]Golbez[normal]: Then go![new]
 [bold]Scarmiglione[normal]: As you wish...[end]</sn:pointer>
 
-<sn:pointer id="181">[bold]Golbez[normal]: This is getting interesting...
-Cain.[end]</sn:pointer>
+<sn:pointer id="181">[bold]Golbez[normal]: This is getting interesting... Cain.[end]</sn:pointer>
 
-<sn:pointer id="182">[bold]Cain[normal]: Yes... But you should not underestimate
-Cecil's power...[end]</sn:pointer>
+<sn:pointer id="182">[bold]Cain[normal]: Yes... But you should not underestimate Cecil's power...[end]</sn:pointer>
 
 <sn:pointer id="183">[bold]Cain[normal]: Let me deal with him myself![end]</sn:pointer>
 
 <sn:pointer id="184">[bold]Golbez[normal]: After that blunder of yours the other day? You just keep watch over Rosa![end]</sn:pointer>
 
-<sn:pointer id="185">[bold]Tellah[normal]: So you're here to search for
-Meteor as well?[new]
+<sn:pointer id="185">[bold]Tellah[normal]: So you're here to search for Meteor as well?[new]
 [bold]Cecil[normal]: Meteor?[new]
-[bold]Porom[normal]: If he knows of Meteor...
-then you're...[new]
+[bold]Porom[normal]: If he knows of Meteor... then you're...[new]
 [bold]Palom[normal]: Hey, old man! You're the famous Tellah?[end]</sn:pointer>
 
-<sn:pointer id="186">[bold]Porom[normal]: Call him Master Tellah!
-You're so rude![end]</sn:pointer>
+<sn:pointer id="186">[bold]Porom[normal]: Call him Master Tellah! You're so rude![end]</sn:pointer>
 
-<sn:pointer id="187">[bold]Porom[normal]: It truly is an honor to meet
-you, Master Tellah.
-We have been sent by the village elder
-of Mysidia to...[new]
+<sn:pointer id="187">[bold]Porom[normal]: It truly is an honor to meet you, Master Tellah. We have been sent by the village elder of Mysidia to...[new]
 [bold]Palom[normal]: Keep an eye on Cecil...[end]</sn:pointer>
 
 <sn:pointer id="188">Wham![delay][0x8][close_window][end]</sn:pointer>
 
-<sn:pointer id="189">[bold]Porom[normal]: Tee-hee!
-We are to guide Mr.
-Cecil through Mt. Ordeals.
-My name is Porom.[new]
-[bold]Palom[normal]: I'm Palom!
-So you're Tellah!
-You're real famous in Mysidia![end]</sn:pointer>
+<sn:pointer id="189">[bold]Porom[normal]: Tee-hee! We are to guide Mr. Cecil through Mt. Ordeals. My name is Porom.[new]
+[bold]Palom[normal]: I'm Palom! So you're Tellah! You're real famous in Mysidia![end]</sn:pointer>
 
-<sn:pointer id="190">[bold]Tellah[normal]: So these are children from
-Mysidia.
-What happened to Edward and
-Rydia?[new]
-[bold]Cecil[normal]: When we were going to Baron,
-we were attacked by Leviathan...[new]
+<sn:pointer id="190">[bold]Tellah[normal]: So these are children from Mysidia. What happened to Edward and Rydia?[new]
+[bold]Cecil[normal]: When we were going to Baron, we were attacked by Leviathan...[new]
 [bold]Tellah[normal]: ...They died!?[new]
-[bold]Cecil[normal]: Yes...
-And Rosa was captured by
-Golbez...[end]</sn:pointer>
+[bold]Cecil[normal]: Yes... And Rosa was captured by Golbez...[end]</sn:pointer>
 
 <sn:pointer id="191">[bold]Palom[normal]: That's gotta be his girlfriend![end]</sn:pointer>
 
 <sn:pointer id="192">[bold]Porom[normal]: Hush![new]
-[bold]Cecil[normal]: But weren't you going to find
-Golbez?[end]</sn:pointer>
+[bold]Cecil[normal]: But weren't you going to find Golbez?[end]</sn:pointer>
 
-<sn:pointer id="193">[bold]Tellah[normal]: I can't beat someone as
-powerful as him with just the magic I have
-now.[new]
-I was searching for the legendary sealed
-magic Meteor... and I felt a strong aura
-coming from this mountain![new]
+<sn:pointer id="193">[bold]Tellah[normal]: I can't beat someone as powerful as him with just the magic I have now.[new]
+I was searching for the legendary sealed magic Meteor... and I felt a strong aura coming from this mountain![new]
 Could Meteor be here...?[new]
-[bold]Porom[normal]: That spell is dangerous!
-Master Tellah, at your age...[new]
-[bold]Tellah[normal]: Yes, I am old!
-But!
-Even if it costs me my life...
-I must be the one to defeat him...
-Golbez![new]
+[bold]Porom[normal]: That spell is dangerous! Master Tellah, at your age...[new]
+[bold]Tellah[normal]: Yes, I am old! But! Even if it costs me my life... I must be the one to defeat him... Golbez![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
 
-<sn:pointer id="194">[bold]Palom[normal]: Hmph!
-This is why grown-ups are such a pain![end]</sn:pointer>
+<sn:pointer id="194">[bold]Palom[normal]: Hmph! This is why grown-ups are such a pain![end]</sn:pointer>
 
 <sn:pointer id="195">[bold]Palom[normal]: So who's this Golbez?[new]
-[bold]Porom[normal]: You're so ignorant!
-He's the one controlling Baron![end]</sn:pointer>
+[bold]Porom[normal]: You're so ignorant! He's the one controlling Baron![end]</sn:pointer>
 
 <sn:pointer id="196">'[italic]Gurgle[/italic]...'[new]
 [bold]Tellah[normal]: An evil presence!?[new]
@@ -994,23 +650,17 @@ He's the one controlling Baron![end]</sn:pointer>
 
 <sn:pointer id="198">'[italic]Gurgle[/italic]... So you have killed me... Now taste the power of Scarmiglione of Earth, more fearsome still in death... and die slowly!'[end]</sn:pointer>
 
-<sn:pointer id="199">[bold]Scarmiglione[normal]: Curse you...
-That I should fall to the likes of
-you...![end]</sn:pointer>
+<sn:pointer id="199">[bold]Scarmiglione[normal]: Curse you... That I should fall to the likes of you...![end]</sn:pointer>
 
-<sn:pointer id="200">'I've been waiting for you...' 'Something is happening right now that grieves me...' '...I shall entrust you with my power...'
-'And giving it to you will only deepen my sorrow...' '...But this
-is the only way left.'[end]</sn:pointer>
+<sn:pointer id="200">'I've been waiting for you...' 'Something is happening right now that grieves me...' '...I shall entrust you with my power...' 'And giving it to you will only deepen my sorrow...' '...But this is the only way left.'[end]</sn:pointer>
 
 <sn:pointer id="201">'Now break with your bloodied past. Unless you overcome who you have been, the holy power will not accept you.'[new]'Overcome... the Dark Knight that is yourself!'[end]</sn:pointer>
 
 <sn:pointer id="202">[bold]Tellah[normal]: Two Cecils?[new]
 [bold]Palom[normal]: What's going on!?[new]
-[bold]Porom[normal]: Mr.
-Cecil![end]</sn:pointer>
+[bold]Porom[normal]: Mr. Cecil![end]</sn:pointer>
 
-<sn:pointer id="203">[bold]Cecil[normal]: Stay back!
-This is a fight against myself! To atone for my past, I will defeat him... the Dark Knight![end]</sn:pointer>
+<sn:pointer id="203">[bold]Cecil[normal]: Stay back! This is a fight against myself! To atone for my past, I will defeat him... the Dark Knight![end]</sn:pointer>
 
 <sn:pointer id="204">'Well done... I will now turn my very being into light and entrust it to you. Receive it... my... last light! My son... stop Golbez!' [bold]Cecil[normal]: W-wait, please![end]</sn:pointer>
 
@@ -1019,300 +669,200 @@ This is a fight against myself! To atone for my past, I will defeat him... the D
 <sn:pointer id="206">[bold]Porom[normal]: Are you all right?[new]
 [bold]Palom[normal]: You really...[new]
 [bold]Porom[normal]: [italic]Shh[/italic]![new]
-[bold]Cecil[normal]: What's this feeling...?
-It seems so... familiar...
-What was that voice...?[new]
+[bold]Cecil[normal]: What's this feeling...? It seems so... familiar... What was that voice...?[new]
 [bold]Tellah[normal]: Oh...Oh!![new]
 [bold]Porom[normal]: Master Tellah?[end]</sn:pointer>
 
-<sn:pointer id="207">[bold]Tellah[normal]: I'm beginning to remember...
-I'm beginning to remember all my spells!
+<sn:pointer id="207">[bold]Tellah[normal]: I'm beginning to remember... I'm beginning to remember all my spells!
 [force_bold]Tellah remembered all the magic that he had forgotten![force_normal][end]</sn:pointer>
 
 <sn:pointer id="208">[bold]Porom[normal]: That's Master Tellah for you...[new]
 [bold]Palom[normal]: Hey, Porom...[end]</sn:pointer>
 
-<sn:pointer id="209">[bold]Porom[normal]: Mr.
-Cecil...[new]
+<sn:pointer id="209">[bold]Porom[normal]: Mr. Cecil...[new]
 [bold]Palom[normal]: To tell the truth, we...[end]</sn:pointer>
 
-<sn:pointer id="210">[bold]Tellah[normal]: All right!
-I'm all ready!
-Let's go get Golbez![end]</sn:pointer>
+<sn:pointer id="210">[bold]Tellah[normal]: All right! I'm all ready! Let's go get Golbez![end]</sn:pointer>
 
-<sn:pointer id="211">[bold]Tellah[normal]: What are you waiting for,
-Cecil?
-Come on, let's go![new]
+<sn:pointer id="211">[bold]Tellah[normal]: What are you waiting for, Cecil? Come on, let's go![new]
 [bold]Cecil[normal]: Yeah...[end]</sn:pointer>
 
 <sn:pointer id="212">[bold]Cecil[normal]: Edward![end]</sn:pointer>
 
-<sn:pointer id="213">[bold]Edward[normal]: It's you, Cecil...
-You survived...
-I'll...fight too...[new]
-[bold]Tellah[normal]: What can you possibly do in
-your condition!?
-Stay in bed and sleep![new]
-[bold]Edward[normal]: Master Tellah...
-You're alive...
-I'm sorry... It's as if I killed Anna
-myself...[new]
+<sn:pointer id="213">[bold]Edward[normal]: It's you, Cecil... You survived... I'll...fight too...[new]
+[bold]Tellah[normal]: What can you possibly do in your condition!? Stay in bed and sleep![new]
+[bold]Edward[normal]: Master Tellah... You're alive... I'm sorry... It's as if I killed Anna myself...[new]
 [bold]Tellah[normal]: ...[new]
 [bold]Edward[normal]: I'm truly... sorry...[end]</sn:pointer>
 
 <sn:pointer id="214">[bold]Yang[normal]: Sir Edward, you must rest for now...[end]</sn:pointer>
 
-<sn:pointer id="215">[bold]Edward[normal]: Yang...
-You made it too!
-Then Rydia is too...?[new]
+<sn:pointer id="215">[bold]Edward[normal]: Yang... You made it too! Then Rydia is too...?[new]
 [bold]Yang[normal]: I am ashamed...[end]</sn:pointer>
 
 <sn:pointer id="216">[bold]Edward[normal]: I see... the poor thing... Everyone's out fighting, and here I am, useless...[end]</sn:pointer>
 
-<sn:pointer id="217">[bold]Edward[normal]: You are Cid?
-Then the airship... you managed... !![end]</sn:pointer>
+<sn:pointer id="217">[bold]Edward[normal]: You are Cid? Then the airship... you managed... !![end]</sn:pointer>
 
 <sn:pointer id="218">[bold]Edward[normal]: Dark Elf...[end]</sn:pointer>
 
-<sn:pointer id="219">[bold]Dark Elf[normal]: YOU-MADE-IT-HERE!
-BUT-YOU-CANNOT-TAKE-BACK
-THE-EARTH-CRYSTAL.[new]
+<sn:pointer id="219">[bold]Dark Elf[normal]: YOU-MADE-IT-HERE! BUT-YOU-CANNOT-TAKE-BACK THE-EARTH-CRYSTAL.[new]
 DO-YOU-THINK-YOU-CAN-BEAT-MY MAGIC-WITH-EQUIPMENT-LIKE-THAT?[new]
 [bold]Yang[normal]: Sir Cecil![new]
 [bold]Tellah[normal]: Leave this to us![end]</sn:pointer>
 
-<sn:pointer id="220">[bold]Edward[normal]: Cecil and the others...are
-in danger![end]</sn:pointer>
+<sn:pointer id="220">[bold]Edward[normal]: Cecil and the others...are in danger![end]</sn:pointer>
 
 <sn:pointer id="221">'You're in no condition to be moving!'[new]'Where do you think you're going!?'[new]
-[bold]Edward[normal]: ...Don't worry.
-Just to my harp over there... Ugh![new]
+[bold]Edward[normal]: ...Don't worry. Just to my harp over there... Ugh![new]
 'You can barely even walk! Don't overexert yourself!'[new]
-[bold]Edward[normal]: I don't care...
-I'm the only one... who can save... Cecil and the others![end]</sn:pointer>
+[bold]Edward[normal]: I don't care... I'm the only one... who can save... Cecil and the others![end]</sn:pointer>
 
-<sn:pointer id="222">Edward's harp can be heard through
-the Whisperweed!
+<sn:pointer id="222">Edward's harp can be heard through the Whisperweed!
 [bold]Yang[normal]: Oh...[new]
 [bold]Tellah[normal]: This warm sound is...[new]
 [bold]Cecil[normal]: Edward's harp![new]
-[bold]Dark Elf[normal]: WHAT-THE-...
-WHAT-IS-THIS-HORRIBLE-SOUND?
-UGH...ACK, UCK![end]</sn:pointer>
+[bold]Dark Elf[normal]: WHAT-THE-... WHAT-IS-THIS-HORRIBLE-SOUND? UGH...ACK, UCK![end]</sn:pointer>
 
-<sn:pointer id="223">[bold]Edward[normal]: Cecil, attack now!
-While this music is playing he shouldn't be
-able to control the magnetism!
-Your sword![new]
+<sn:pointer id="223">[bold]Edward[normal]: Cecil, attack now! While this music is playing he shouldn't be able to control the magnetism! Your sword![new]
 Draw your sword![end]</sn:pointer>
 
-<sn:pointer id="224">[bold]Dark Elf[normal]: URGH!
-HOW-DOES-THAT-SOUND REACH-ME-HERE!?[new] WITH-THE-CRYSTAL... I-WOULD-HAVE-HAD... ETERNAL-LIFE...
-ARGH![end]</sn:pointer>
+<sn:pointer id="224">[bold]Dark Elf[normal]: URGH! HOW-DOES-THAT-SOUND REACH-ME-HERE!?[new] WITH-THE-CRYSTAL... I-WOULD-HAVE-HAD... ETERNAL-LIFE... ARGH![end]</sn:pointer>
 
 <sn:pointer id="225">[bold]Cecil[normal]: You did it, Edward![end]</sn:pointer>
 
 <sn:pointer id="226">[bold]Edward[normal]: Looks like you did it...[new]
-[bold]Cecil[normal]: Edward!
-It's all thanks to you![new]
+[bold]Cecil[normal]: Edward! It's all thanks to you![new]
 [bold]Edward[normal]: No, not really...[new]
-[bold]Cid[normal]: But why did that song affect
-him?[end]</sn:pointer>
+[bold]Cid[normal]: But why did that song affect him?[end]</sn:pointer>
 
 <sn:pointer id="227">[bold]Edward[normal]: Back when I wandered as a bard, I heard of a song that wards off evil fairies... So I thought, maybe...[new]
 [bold]Yang[normal]: We owe you our lives.[new]
 [bold]Edward[normal]: No...it wasn't me...ugh![end]</sn:pointer>
 
 <sn:pointer id="228">[bold]Edward[normal]: Master Tellah...[new]
-[bold]Tellah[normal]: Anna was happy...
-She was loved by a man as brave as
-you...[new]
+[bold]Tellah[normal]: Anna was happy... She was loved by a man as brave as you...[new]
 [bold]Edward[normal]: Master Tellah...[new]
-[bold]Tellah[normal]: For now, think only of
-getting well.
-I will avenge Anna with my Meteor!
-Edward... for your sake too.[new]
+[bold]Tellah[normal]: For now, think only of getting well. I will avenge Anna with my Meteor! Edward... for your sake too.[new]
 [bold]Edward[normal]: Thank you...[new]
-[bold]Cecil[normal]: Edward, you are... a brave
-man![new]
-[bold]Edward[normal]: Anna...
-I think I'm beginning to understand...[end]</sn:pointer>
+[bold]Cecil[normal]: Edward, you are... a brave man![new]
+[bold]Edward[normal]: Anna... I think I'm beginning to understand...[end]</sn:pointer>
 
 <sn:pointer id="229">[bold]Cain[normal]: Where's the Earth Crystal?[end]</sn:pointer>
 
 <sn:pointer id="230">[bold]Cecil[normal]: Cain![new]
 [bold]Cid[normal]: Where've you been hidin'!?[new]
-[bold]Cain[normal]: Don't get so uptight...
-Lord Golbez wants to thank you
-personally.[new]
+[bold]Cain[normal]: Don't get so uptight... Lord Golbez wants to thank you personally.[new]
 [bold]Tellah[normal]: Golbez![end]</sn:pointer>
 
-<sn:pointer id="231">[bold]Golbez[normal]: I am delighted that you
-kept your promise...[new]
+<sn:pointer id="231">[bold]Golbez[normal]: I am delighted that you kept your promise...[new]
 [bold]Tellah[normal]: Show yourself![new]
-[bold]Golbez[normal]: I understand your haste, but
-I would like you to accept my thanks.[new]
+[bold]Golbez[normal]: I understand your haste, but I would like you to accept my thanks.[new]
 [bold]Yang[normal]: Thanks?[new]
-[bold]Golbez[normal]: I am at the top of this
-Tower of Zot with your beloved Rosa.
-If you can make it this far, I will trade
-Rosa's life for the Crystal.[new]
+[bold]Golbez[normal]: I am at the top of this Tower of Zot with your beloved Rosa. If you can make it this far, I will trade Rosa's life for the Crystal.[new]
 [bold]Cecil[normal]: Golbez... You wretch![new]
-[bold]Golbez[normal]: If you don't hurry, I cannot
-guarantee your precious Rosa's
-life...[music][0x19][force_new] Now, climb![end]</sn:pointer>
+[bold]Golbez[normal]: If you don't hurry, I cannot guarantee your precious Rosa's life...[music][0x19][force_new] Now, climb![end]</sn:pointer>
 
 <sn:pointer id="232">'Welcome to the Tower of Zot!'[end]</sn:pointer>
 
 <sn:pointer id="233">'Pleased to make your acquaintance!'[end]</sn:pointer>
 
-<sn:pointer id="234">'We serve the ruler of this tower,
-Barbariccia of Wind, one of the Elemental
-Lords!' 'I am Dog of the three Magus
-sisters!' 'And I am Mag!' 'I am Lag!'
-'Too bad, but this is as far as you go.'
-'We will take the Crystal from you.' 'Our
-Delta Attack will make you say goodbye
-to Rosa!'[end]</sn:pointer>
+<sn:pointer id="234">'We serve the ruler of this tower, Barbariccia of Wind, one of the Elemental Lords!' 'I am Dog of the three Magus sisters!' 'And I am Mag!' 'I am Lag!' 'Too bad, but this is as far as you go.' 'We will take the Crystal from you.' 'Our Delta Attack will make you say goodbye to Rosa!'[end]</sn:pointer>
 
-<sn:pointer id="235">'It can't be!' 'You withstood our Delta
-Attack...' 'Big sister!'[end]</sn:pointer>
+<sn:pointer id="235">'It can't be!' 'You withstood our Delta Attack...' 'Big sister!'[end]</sn:pointer>
 
 <sn:pointer id="236">[bold]Golbez[normal]: Well done, gentlemen.[new]
 [bold]Tellah[normal]: Golbez![new]
 [bold]Cecil[normal]: Where's Rosa!?[new]
 [bold]Golbez[normal]: The Crystal comes first.[new]
 [bold]Cecil[normal]: Rosa had better be safe![new]
-[bold]Golbez[normal]: Of course she is.
-Now, give me the Crystal.[end]</sn:pointer>
+[bold]Golbez[normal]: Of course she is. Now, give me the Crystal.[end]</sn:pointer>
 
-<sn:pointer id="237">You handed over the Earth Crystal to
-Golbez![new]
+<sn:pointer id="237">You handed over the Earth Crystal to Golbez![new]
 [bold]Cecil[normal]: Give Rosa back![new]
-[bold]Golbez[normal]: Rosa?
-What are you talking about?[new]
+[bold]Golbez[normal]: Rosa? What are you talking about?[new]
 [bold]Cecil[normal]: What!?[new]
 [bold]Cid[normal]: That wasn't the deal![new]
 [bold]Tellah[normal]: Rotten to the core![new]
-[bold]Golbez[normal]: I have no business with you,
-old fool.[new]
+[bold]Golbez[normal]: I have no business with you, old fool.[new]
 [bold]Tellah[normal]: But I have some with you![end]</sn:pointer>
 
-<sn:pointer id="238">[bold]Golbez[normal]: You...used...Meteor...
-Argh![new]
+<sn:pointer id="238">[bold]Golbez[normal]: You...used...Meteor... Argh![new]
 [bold]Cecil[normal]: Tellah![end]</sn:pointer>
 
-<sn:pointer id="239">[bold]Golbez[normal]: However...
-I have the Crystal!
-We withdraw, Cain![end]</sn:pointer>
+<sn:pointer id="239">[bold]Golbez[normal]: However... I have the Crystal! We withdraw, Cain![end]</sn:pointer>
 
 <sn:pointer id="240">[bold]Cain[normal]: ...[new]
-[bold]Golbez[normal]: So that Meteor broke my
-spell!
-No matter, I have no more use for you.
-You will pay for this, mark my words![end]</sn:pointer>
+[bold]Golbez[normal]: So that Meteor broke my spell! No matter, I have no more use for you. You will pay for this, mark my words![end]</sn:pointer>
 
-<sn:pointer id="241">[bold]Cecil[normal]: You're not going anywhere,
-Golbez![end]</sn:pointer>
+<sn:pointer id="241">[bold]Cecil[normal]: You're not going anywhere, Golbez![end]</sn:pointer>
 
-<sn:pointer id="242">[bold]Golbez[normal]: Ugh...
-Don't underestimate me![end]</sn:pointer>
+<sn:pointer id="242">[bold]Golbez[normal]: Ugh... Don't underestimate me![end]</sn:pointer>
 
-<sn:pointer id="243">[bold]Cecil[normal]: Ugh...
-Why...why don't you finish me off...[new]
+<sn:pointer id="243">[bold]Cecil[normal]: Ugh... Why...why don't you finish me off...[new]
 [bold]Golbez[normal]: You're...?[new]
 [bold]Cecil[normal]: ?[new]
-[bold]Golbez[normal]: Who... are you...?
-Ugh... ugh![new]
+[bold]Golbez[normal]: Who... are you...? Ugh... ugh![new]
 [bold]Cecil[normal]: ...?[new]
 [bold]Golbez[normal]: Th-this fight is not over yet![end]</sn:pointer>
 
 <sn:pointer id="244">[bold]Yang[normal]: Sir Cecil![new]
 [bold]Cid[normal]: Are you all right!?[new]
-[bold]Cecil[normal]: Y-yeah...
-The Meteor must have hurt him...
-But Tellah![end]</sn:pointer>
+[bold]Cecil[normal]: Y-yeah... The Meteor must have hurt him... But Tellah![end]</sn:pointer>
 
 <sn:pointer id="245">[bold]Tellah[normal]: I couldn't kill him...[new]
 [bold]Cid[normal]: Don't talk![new]
-[bold]Tellah[normal]: This may be... the price
-for fighting... blinded by hatred...
-Avenge... Anna... I beg...[end]</sn:pointer>
+[bold]Tellah[normal]: This may be... the price for fighting... blinded by hatred... Avenge... Anna... I beg...[end]</sn:pointer>
 
 <sn:pointer id="246">[bold]Cecil[normal]: Tellah![new]
 [bold]Yang[normal]: ![new]
 [bold]Tellah[normal]: ...[end]</sn:pointer>
 
-<sn:pointer id="247">[bold]Cecil[normal]: Cain!!
-Cain![end]</sn:pointer>
+<sn:pointer id="247">[bold]Cecil[normal]: Cain!! Cain![end]</sn:pointer>
 
-<sn:pointer id="248">[bold]Cecil[normal]: !
-Where's Rosa!?[end]</sn:pointer>
+<sn:pointer id="248">[bold]Cecil[normal]: ! Where's Rosa!?[end]</sn:pointer>
 
 <sn:pointer id="249">[bold]Rosa[normal]: Cecil![end]</sn:pointer>
 
 <sn:pointer id="250">[bold]Cecil[normal]: Rosa...[new]
-[bold]Rosa[normal]: I knew you would come for
-me...[music][0x13][end]</sn:pointer>
+[bold]Rosa[normal]: I knew you would come for me...[music][0x13][end]</sn:pointer>
 
-<sn:pointer id="251">[bold]Cecil[normal]: With you gone, I realized...
-I... you...[new]
+<sn:pointer id="251">[bold]Cecil[normal]: With you gone, I realized... I... you...[new]
 [bold]Rosa[normal]: Cecil...[new]
 [bold]Cain[normal]: ...[new]
-[bold]Cid[normal]: My, my!
-Ain't that sweet![end]</sn:pointer>
+[bold]Cid[normal]: My, my! Ain't that sweet![end]</sn:pointer>
 
 <sn:pointer id="252">[bold]Rosa[normal]: Cain!?[new]
 [bold]Cecil[normal]: He's come to his senses...[new]
-[bold]Cain[normal]: Forgive me, Rosa...
-It wasn't only that I was controlled![new]
+[bold]Cain[normal]: Forgive me, Rosa... It wasn't only that I was controlled![new]
 I... I wanted you by my side![end]</sn:pointer>
 
 <sn:pointer id="253">[bold]Rosa[normal]: Cain...[new]
 [bold]Cain[normal]: ...[new]
 [bold]Cecil[normal]: ...[new]
-[bold]Rosa[normal]: Let's fight together,
-Cain...[end]</sn:pointer>
+[bold]Rosa[normal]: Let's fight together, Cain...[end]</sn:pointer>
 
-<sn:pointer id="254">[bold]Cain[normal]: I'm sorry!
-Forgive me, Rosa! Cecil![new]
+<sn:pointer id="254">[bold]Cain[normal]: I'm sorry! Forgive me, Rosa! Cecil![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
 
 <sn:pointer id="255">[bold]Cid[normal]: Blast it! This ain't no time for all this fussin'! It's dangerous here![music][0x0][end]</sn:pointer>
 
 <sn:pointer id="256">[bold]Namingway[normal]: Oh, my! Would you care to change your name?[end]</sn:pointer>
 
-<sn:pointer id="257">[bold]Namingway[normal]: Very well.
-If you ever desire my services, please
-come again.[end]</sn:pointer>
+<sn:pointer id="257">[bold]Namingway[normal]: Very well. If you ever desire my services, please come again.[end]</sn:pointer>
 
 <sn:pointer id="258">[bold]Cecil[normal]: Let's go, Cain![end]</sn:pointer>
 
-<sn:pointer id="259">'So you managed to wound Lord
-Golbez... It seems I underestimated you!'
-[bold]Cain[normal]: One of Golbez's Elemental
-Lords!
-Barbariccia of Wind![end]</sn:pointer>
+<sn:pointer id="259">'So you managed to wound Lord Golbez... It seems I underestimated you!'
+[bold]Cain[normal]: One of Golbez's Elemental Lords! Barbariccia of Wind![end]</sn:pointer>
 
-<sn:pointer id="260">[bold]Barbariccia[normal]: Cain.
-So you've turned against us too, with
-all the power you have![new]
-[bold]Cain[normal]: I didn't turn against you.
-Say rather that I've come to my senses,
-Barbariccia![new]
-[bold]Barbariccia[normal]: How dare you call me
-by name!
-I should have done away with you and
-Rosa when I had the chance.[new]
-But the one who cast Meteor is gone now.
-Now that you're all here, I'll bury you
-together![new]
-[bold]Cain[normal]: Heh. You're not the only one
-who can fight in the air![end]</sn:pointer>
+<sn:pointer id="260">[bold]Barbariccia[normal]: Cain. So you've turned against us too, with all the power you have![new]
+[bold]Cain[normal]: I didn't turn against you. Say rather that I've come to my senses, Barbariccia![new]
+[bold]Barbariccia[normal]: How dare you call me by name! I should have done away with you and Rosa when I had the chance.[new]
+But the one who cast Meteor is gone now. Now that you're all here, I'll bury you together![new]
+[bold]Cain[normal]: Heh. You're not the only one who can fight in the air![end]</sn:pointer>
 
-<sn:pointer id="261">[bold]Barbariccia[normal]: Cain, you...!
-Even if you defeat me...
-the last Elemental Lord remains![new]
+<sn:pointer id="261">[bold]Barbariccia[normal]: Cain, you...! Even if you defeat me... the last Elemental Lord remains![new]
 Vanish along with this Tower of Zot!![end]</sn:pointer>
 
 <sn:pointer id="262">[bold]Cecil[normal]: Th-the tower is collapsing![new]
@@ -1322,53 +872,36 @@ Vanish along with this Tower of Zot!![end]</sn:pointer>
 <sn:pointer id="263">[bold]Cecil[normal]: This is...[end]</sn:pointer>
 
 <sn:pointer id="264">[bold]Rosa[normal]: ...Your room in Baron.[new]
-[bold]Cid[normal]: We beat that phony king,
-so we oughta be safe now![new]
-[bold]Cain[normal]: Cecil...
-There's something I need to talk to you
-about.[end]</sn:pointer>
+[bold]Cid[normal]: We beat that phony king, so we oughta be safe now![new]
+[bold]Cain[normal]: Cecil... There's something I need to talk to you about.[end]</sn:pointer>
 
 <sn:pointer id="265">[bold]Cid[normal]: What is it?[new]
 [bold]Cain[normal]: It concerns the Crystals.[new]
-[bold]Cecil[normal]: The Earth Crystal we borrowed
-from Troia was taken too... which means
-he now has all the Crystals.[new]
+[bold]Cecil[normal]: The Earth Crystal we borrowed from Troia was taken too... which means he now has all the Crystals.[new]
 [bold]Cain[normal]: No, he only has four of them![new]
 [bold]Rosa[normal]: But four is all of them...[new]
 [bold]Cid[normal]: I've heard rumors about that![new]
 [bold]Rosa[normal]: It can't be...[new]
-[bold]Cain[normal]: Right...
-The Dark Crystals![end]</sn:pointer>
+[bold]Cain[normal]: Right... The Dark Crystals![end]</sn:pointer>
 
 <sn:pointer id="266">[bold]Cid[normal]: The four Crystals of this world are, you might say, the Crystals of the surface...[new]
 [bold]Yang[normal]: Then there are Crystals of the other side...?[new]
 [bold]Cecil[normal]: So those are the Dark Crystals![new]
-[bold]Cain[normal]: Right.
-Which means Golbez has only half of them so far![new]
-[bold]Cid[normal]: I've heard rumors of the
-Dark Crystals, but where they
-are...[new]
+[bold]Cain[normal]: Right. Which means Golbez has only half of them so far![new]
+[bold]Cid[normal]: I've heard rumors of the Dark Crystals, but where they are...[new]
 [bold]Cain[normal]: Golbez has found them.[new]
-[bold]Cecil[normal]: We must hurry!
-Where are they?[new]
+[bold]Cecil[normal]: We must hurry! Where are they?[new]
 [bold]Cain[normal]: The other side, quite literally... the underworld![new]
 [bold]Yang[normal]: The underworld!?[new]
-[bold]Cid[normal]: You'd have to dig a hole to
-get there![new]
-[bold]Cain[normal]: At any rate, Golbez said that
-when the Crystals of the surface and below,
-of Light and Darkness, are all gathered,[force_new]
+[bold]Cid[normal]: You'd have to dig a hole to get there![new]
+[bold]Cain[normal]: At any rate, Golbez said that when the Crystals of the surface and below, of Light and Darkness, are all gathered,[force_new]
 the way to the moon would open.[new]
 [bold]Cecil[normal]: The way to the moon?[new]
-[bold]Cain[normal]: I'm not quite sure what that
-means... but this seems to be the key.
-Here, take it.[end]</sn:pointer>
+[bold]Cain[normal]: I'm not quite sure what that means... but this seems to be the key. Here, take it.[end]</sn:pointer>
 
 <sn:pointer id="267">You received the Magma Stone!
 [bold]Cecil[normal]: What's this?[new]
-[bold]Cain[normal]: Held up in the right place,
-this stone apparently opens the way to
-the underworld...[new]
+[bold]Cain[normal]: Held up in the right place, this stone apparently opens the way to the underworld...[new]
 [bold]Yang[normal]: The right place?[new]
 [bold]Rosa[normal]: Where would this be?[new]
 [bold]Cain[normal]: I don't know...[end]</sn:pointer>
@@ -1378,8 +911,7 @@ the underworld...[new]
 <sn:pointer id="269">[bold]Cecil[normal]: What's that!?[new]
 [bold]Cain[normal]: The Red Wings![end]</sn:pointer>
 
-<sn:pointer id="270">[bold]Cid[normal]: Does it hurt, Enterprise?
-Hang in there![new]
+<sn:pointer id="270">[bold]Cid[normal]: Does it hurt, Enterprise? Hang in there![new]
 [bold]Cecil[normal]: We're going to crash![end]</sn:pointer>
 
 <sn:pointer id="271">[bold]Dwarf King[normal]: Oh, you're all right![new]
@@ -1388,23 +920,13 @@ Hang in there![new]
 [bold]Cecil[normal]: What about the Dark Crystals!?[new]
 [bold]Giott[normal]: So that's what brings you here. For friends of theirs, you were taking an awful lot of fire.[force_new]
 We nearly shot you down ourselves![new]
-[bold]Cain[normal]: Are the underworld's Crystals
-still safe?[new]
-[bold]Giott[normal]: Unfortunately, they've already
-gotten two of the four.[new]
+[bold]Cain[normal]: Are the underworld's Crystals still safe?[new]
+[bold]Giott[normal]: Unfortunately, they've already gotten two of the four.[new]
 [bold]Yang[normal]: So we were too late...[new]
-[bold]Giott[normal]: But the Crystal in this castle is still
-safe.
-Our Dwarf tanks managed to drive them back.[new]
-[bold]Rosa[normal]: So those were your tanks
-fighting with the airships.[new]
-[bold]Giott[normal]: Oh, so you call those things
-airships...
-To think the upper world has such
-things![new]
-We are proud of our tanks, but attacks
-from the sky are hard on them.
-Would you cover us with that... airship of yours?[new]
+[bold]Giott[normal]: But the Crystal in this castle is still safe. Our Dwarf tanks managed to drive them back.[new]
+[bold]Rosa[normal]: So those were your tanks fighting with the airships.[new]
+[bold]Giott[normal]: Oh, so you call those things airships... To think the upper world has such things![new]
+We are proud of our tanks, but attacks from the sky are hard on them. Would you cover us with that... airship of yours?[new]
 [bold]Cid[normal]: Thing is, what with that shelling and the crash, she's a bit busted.[end]</sn:pointer>
 
 <sn:pointer id="272">[bold]Cecil[normal]: Cid![end]</sn:pointer>
@@ -1414,214 +936,126 @@ Would you cover us with that... airship of yours?[new]
 <sn:pointer id="274">[bold]Cecil[normal]: Nobody's here.[new]
 [bold]Yang[normal]: I sense a presence up ahead![end]</sn:pointer>
 
-<sn:pointer id="275">[bold]Cain[normal]: It won't open!
-'Kya-ho-ho-ho-'[end]</sn:pointer>
+<sn:pointer id="275">[bold]Cain[normal]: It won't open! 'Kya-ho-ho-ho-'[end]</sn:pointer>
 
-<sn:pointer id="276">'We're the cheerful Calcabrina!' 'Scary
-and cute little dolls!' 'Dummies!'
-'Walking right in like that!' 'We'll beat
-you...' '...and bring you to Lord Golbez as
-a present!'
-'Kya-ho-ho!'[end]</sn:pointer>
+<sn:pointer id="276">'We're the cheerful Calcabrina!' 'Scary and cute little dolls!' 'Dummies!' 'Walking right in like that!' 'We'll beat you...' '...and bring you to Lord Golbez as a present!' 'Kya-ho-ho!'[end]</sn:pointer>
 
 <sn:pointer id="277">[bold]Cecil[normal]: What!? 'It's been a while...'[end]</sn:pointer>
 
 <sn:pointer id="278">[bold]Cecil[normal]: Golbez...![new]
-[bold]Golbez[normal]: I owe you for the other
-day.
-But the one who cast Meteor is gone now.[new]
-In return for that day, I will tell you
-why I gather the Crystals.[force_new]
-Light and Darkness together, eight
-Crystals...[new]
-They are the key that revives the Tower
-of Babil, the sealed way to the moon.[force_new]
-On the moon, they say, lies a power
-beyond our understanding.[new]
-This Crystal makes seven...
-Only one remains.
-And I have you to thank for it.[new]
+[bold]Golbez[normal]: I owe you for the other day. But the one who cast Meteor is gone now.[new]
+In return for that day, I will tell you why I gather the Crystals.[force_new]
+Light and Darkness together, eight Crystals...[new]
+They are the key that revives the Tower of Babil, the sealed way to the moon.[force_new]
+On the moon, they say, lies a power beyond our understanding.[new]
+This Crystal makes seven... Only one remains. And I have you to thank for it.[new]
 It would be rude not to repay you.[force_new]
 Take this! My final gift to you![end]</sn:pointer>
 
-<sn:pointer id="279">[bold]Cecil[normal]: We defeated him!
-We defeated Golbez![end]</sn:pointer>
+<sn:pointer id="279">[bold]Cecil[normal]: We defeated him! We defeated Golbez![end]</sn:pointer>
 
-<sn:pointer id="280">[bold]Rosa[normal]: Rydia, we owe it to
-you![new]
+<sn:pointer id="280">[bold]Rosa[normal]: Rydia, we owe it to you![new]
 [bold]Cecil[normal]: But what happened to you?[new]
-[bold]Rydia[normal]: Leviathan swallowed me and
-took me to the Land of Phantoms.[new]
+[bold]Rydia[normal]: Leviathan swallowed me and took me to the Land of Phantoms.[new]
 [bold]Cecil[normal]: The Land of Phantoms?[new]
-[bold]Rydia[normal]: The world where the
-Phantoms live.
-The Phantoms there became my
-friends.[new]
-I can't use White Magic any more, but
-my summoning and Black Magic got much
-stronger![force_new]
-But time flows differently in the Land of
-Phantoms...[new]
-[bold]Rosa[normal]: And that's why you've grown
-up?[new]
+[bold]Rydia[normal]: The world where the Phantoms live. The Phantoms there became my friends.[new]
+I can't use White Magic any more, but my summoning and Black Magic got much stronger![force_new]
+But time flows differently in the Land of Phantoms...[new]
+[bold]Rosa[normal]: And that's why you've grown up?[new]
 [bold]Cain[normal]: Cecil, who is she?[new]
-[bold]Cecil[normal]: It's Rydia, from the village
-of Mist.[new]
+[bold]Cecil[normal]: It's Rydia, from the village of Mist.[new]
 [bold]Cain[normal]: That child!?[new]
 [bold]Yang[normal]: Well, this is a surprise...[new]
-[bold]Cecil[normal]: But why help us...?
-I... your mother...[new]
-[bold]Rydia[normal]: Don't say it!
-The Queen of the Land of Phantoms told
-me.
-A greater destiny is in motion now...[force_new]
+[bold]Cecil[normal]: But why help us...? I... your mother...[new]
+[bold]Rydia[normal]: Don't say it! The Queen of the Land of Phantoms told me. A greater destiny is in motion now...[force_new]
 and we are the ones who must face it...[new]
-[bold]Cecil[normal]: Rydia...! [force_bold]Summoner
-Rydia joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+[bold]Cecil[normal]: Rydia...! [force_bold]Summoner Rydia joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="281">'I will...not...die!'[end]</sn:pointer>
 
 <sn:pointer id="282">[bold]Cecil[normal]: He took the Crystal![end]</sn:pointer>
 
-<sn:pointer id="283">Do you have the permission of the
-Clerics?[end]</sn:pointer>
+<sn:pointer id="283">Do you have the permission of the Clerics?[end]</sn:pointer>
 
-<sn:pointer id="284">[bold]Edge[normal]: Awright!
-Let's all go and break into their base![new]
-[bold]Rydia[normal]: Aren't you
-smooth! [force_bold]Ninja Edge joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="284">[bold]Edge[normal]: Awright! Let's all go and break into their base![new]
+[bold]Rydia[normal]: Aren't you smooth! [force_bold]Ninja Edge joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="285">[bold]Cid[normal]: Now you can fly without
-worrying about lava or anything else![new]
+<sn:pointer id="285">[bold]Cid[normal]: Now you can fly without worrying about lava or anything else![new]
 [bold]Rosa[normal]: Thank you, Cid.[new]
 [bold]Cid[normal]: ...[new]
 [bold]Cain[normal]: Cid![music][0x2a][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="286">Hold up the token that breaks the seal...
-and the way to the Dark Crystal
-shall open...[end]</sn:pointer>
+<sn:pointer id="286">Hold up the token that breaks the seal... and the way to the Dark Crystal shall open...[end]</sn:pointer>
 
 <sn:pointer id="287">'You've entertained me quite a bit...'[end]</sn:pointer>
 
 <sn:pointer id="288">[bold]Cecil[normal]: Golbez![new]
-[bold]Golbez[normal]: So the mice play while the
-cat's away?
-Playtime's over...
-Time to say goodbye.
-Farewell...![end]</sn:pointer>
+[bold]Golbez[normal]: So the mice play while the cat's away? Playtime's over... Time to say goodbye. Farewell...![end]</sn:pointer>
 
 <sn:pointer id="289">'Right in the nick of time!'
 [bold]Rosa[normal]: Cid![end]</sn:pointer>
 
-<sn:pointer id="290">[bold]Cid[normal]: ?
-Where's Yang?[new]
+<sn:pointer id="290">[bold]Cid[normal]: ? Where's Yang?[new]
 [bold]Rosa[normal]: ...[new]
-[bold]Cecil[normal]: He...in order to stop the Giant
-Cannon...[new]
-[bold]Cid[normal]: I see...
-Yang...[new]
+[bold]Cecil[normal]: He...in order to stop the Giant Cannon...[new]
+[bold]Cid[normal]: I see... Yang...[new]
 [bold]Rydia[normal]: [italic]sniff[/italic]...[new]
 [bold]Cid[normal]: Who's the girl?[new]
-[bold]Cecil[normal]: A survivor from Mist,
-Rydia.[end]</sn:pointer>
+[bold]Cecil[normal]: A survivor from Mist, Rydia.[end]</sn:pointer>
 
-<sn:pointer id="291">[bold]Cid[normal]: The engine won't hold!
-Take the wheel, Cecil![end]</sn:pointer>
+<sn:pointer id="291">[bold]Cid[normal]: The engine won't hold! Take the wheel, Cecil![end]</sn:pointer>
 
 <sn:pointer id="292">[bold]Rosa[normal]: Cid![new]
 [bold]Cecil[normal]: Where are you going!?[end]</sn:pointer>
 
-<sn:pointer id="293">[bold]Cid[normal]: When the Enterprise breaks
-the surface, I'll plug the hole with this
-bomb and hold them off![end]</sn:pointer>
+<sn:pointer id="293">[bold]Cid[normal]: When the Enterprise breaks the surface, I'll plug the hole with this bomb and hold them off![end]</sn:pointer>
 
-<sn:pointer id="294">[bold]Cid[normal]: Golbez!
-Behold the finest hour of Cid, the
-Airship Engineer![end]</sn:pointer>
+<sn:pointer id="294">[bold]Cid[normal]: Golbez! Behold the finest hour of Cid, the Airship Engineer![end]</sn:pointer>
 
-<sn:pointer id="295">[bold]Cid[normal]: Listen!
-Hurry to Baron Castle![end]</sn:pointer>
+<sn:pointer id="295">[bold]Cid[normal]: Listen! Hurry to Baron Castle![end]</sn:pointer>
 
 <sn:pointer id="296">[bold]Rosa[normal]: Cid![new]
 [bold]Rydia[normal]: Why is everyone...[new]
-[bold]Cain[normal]: Every last one of them, in
-such a hurry to die![end]</sn:pointer>
+[bold]Cain[normal]: Every last one of them, in such a hurry to die![end]</sn:pointer>
 
-<sn:pointer id="297">Mr.
-Cecil!
-Boss asked us to attach this hook to the
-Enterprise![new]
+<sn:pointer id="297">Mr. Cecil! Boss asked us to attach this hook to the Enterprise![new]
 Don't worry, it'll only take a sec![end]</sn:pointer>
 
 <sn:pointer id="298">'Now you can pick up the Hovercraft and move it!'[new]'While riding the Enterprise, press the action button above the Hovercraft to hook it up or set it down!'[new]'Now you can go to the Cave of Eblana, where the Tower of Babil stands! Set the Hovercraft down in the shallows of the continent and switch over!'[end]</sn:pointer>
 
-<sn:pointer id="299">[bold]Cecil[normal]: To tell the truth, Cid is...
-'He's a handful, isn't he?' 'You
-couldn't kill him if you tried!' 'Well, we've
-got a mountain of work!
-Good luck!'[end]</sn:pointer>
+<sn:pointer id="299">[bold]Cecil[normal]: To tell the truth, Cid is... 'He's a handful, isn't he?' 'You couldn't kill him if you tried!' 'Well, we've got a mountain of work! Good luck!'[end]</sn:pointer>
 
-<sn:pointer id="300">[bold]Man[normal]: I finally found you, Rubicante!
-I've been waiting for this day for a long
-time![new]
+<sn:pointer id="300">[bold]Man[normal]: I finally found you, Rubicante! I've been waiting for this day for a long time![new]
 [bold]Rubicante[normal]: Hmm...have I met you before?[new]
-[bold]Man[normal]: I'm the Prince of Eblana!
-The great Edge![new]
-[bold]Rubicante[normal]: Eblana?
-Whatever do you mean?[new]
-[bold]Edge[normal]: Ask your own heart,
-you bastard![end]</sn:pointer>
+[bold]Man[normal]: I'm the Prince of Eblana! The great Edge![new]
+[bold]Rubicante[normal]: Eblana? Whatever do you mean?[new]
+[bold]Edge[normal]: Ask your own heart, you bastard![end]</sn:pointer>
 
 <sn:pointer id="301">[bold]Cecil[normal]: Are you all right!?[new]
-[bold]Edge[normal]: P-pathetic...
-Me... losing like that![new]
-[bold]Rydia[normal]: We're also after the
-Crystal Rubicante has.[new]
-[bold]Edge[normal]: Stay out of this!
-I'll... take him down... with my own
-hands![new]
-[bold]Cain[normal]: He's one of the Elemental
-Lords, Your Highness.[new]
-[bold]Cecil[normal]: You've had a taste of his
-strength![new]
-[bold]Edge[normal]: Heh... Don't take me for
-some spoiled prince.
-The royal family of Eblana has handed
-down the secret ninja arts for
-generations...![force_new]
+[bold]Edge[normal]: P-pathetic... Me... losing like that![new]
+[bold]Rydia[normal]: We're also after the Crystal Rubicante has.[new]
+[bold]Edge[normal]: Stay out of this! I'll... take him down... with my own hands![new]
+[bold]Cain[normal]: He's one of the Elemental Lords, Your Highness.[new]
+[bold]Cecil[normal]: You've had a taste of his strength![new]
+[bold]Edge[normal]: Heh... Don't take me for some spoiled prince. The royal family of Eblana has handed down the secret ninja arts for generations...![force_new]
 I'm a cut or two above you lot...![new]
-[bold]Rydia[normal]: Stop it!
-I don't want anyone else to die![end]</sn:pointer>
+[bold]Rydia[normal]: Stop it! I don't want anyone else to die![end]</sn:pointer>
 
-<sn:pointer id="302">[bold]Rydia[normal]: Grandpa Tellah, Yang...
-and Uncle Cid too!
-All of them... all of them![new]
+<sn:pointer id="302">[bold]Rydia[normal]: Grandpa Tellah, Yang... and Uncle Cid too! All of them... all of them![new]
 [bold]Edge[normal]: H-hey now...[end]</sn:pointer>
 
-<sn:pointer id="303">[bold]Cecil[normal]: ...Rubicante is the most
-powerful of the Elemental Lords.
-We don't know whether or not we stand
-a chance![new]
-But we have to take the Crystals back
-from them![new]
-[bold]Edge[normal]: ...Okay, okay...
-I can't say no with a pretty girl like her
-crying.[new]
+<sn:pointer id="303">[bold]Cecil[normal]: ...Rubicante is the most powerful of the Elemental Lords. We don't know whether or not we stand a chance![new]
+But we have to take the Crystals back from them![new]
+[bold]Edge[normal]: ...Okay, okay... I can't say no with a pretty girl like her crying.[new]
 Let's team up, just this once.[new]
-[bold]Cain[normal]: Honestly, a prince in that
-state and still running his mouth.
-I can't bear to watch.
-Hey, Rosa.[end]</sn:pointer>
+[bold]Cain[normal]: Honestly, a prince in that state and still running his mouth. I can't bear to watch. Hey, Rosa.[end]</sn:pointer>
 
-<sn:pointer id="304">[bold]Cid[normal]: Blast!
-They're coming after us![end]</sn:pointer>
+<sn:pointer id="304">[bold]Cid[normal]: Blast! They're coming after us![end]</sn:pointer>
 
 <sn:pointer id="305">[bold]King Eblana[normal]: Edge...[new]
-[bold]Edge[normal]: Dad!
-Mom![end]</sn:pointer>
+[bold]Edge[normal]: Dad! Mom![end]</sn:pointer>
 
-<sn:pointer id="306">[bold]Queen Eblana[normal]: Thank goodness...
-you're safe too...[new]
+<sn:pointer id="306">[bold]Queen Eblana[normal]: Thank goodness... you're safe too...[new]
 [bold]Edge[normal]: You too, Mom![new]
 [bold]Queen Eblana[normal]: Edge... come...[new]
 [bold]King Eblana[normal]: Yes, come with us...[new]
@@ -1629,137 +1063,83 @@ you're safe too...[new]
 [bold]Queen[normal]: To Hell![new]
 [bold]Cecil[normal]: Look out![end]</sn:pointer>
 
-<sn:pointer id="307">[bold]Sylph[normal]: You're a Summoner.
-A Summoner can call on us![new]
-We will fight too!
-In place of Yang, who taught us the
-kindness and strength of humans![new]
-[bold]Rydia[normal]: Glad to have you, Sylphs! [force_bold]Rydia learned
-Sylph![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="307">[bold]Sylph[normal]: You're a Summoner. A Summoner can call on us![new]
+We will fight too! In place of Yang, who taught us the kindness and strength of humans![new]
+[bold]Rydia[normal]: Glad to have you, Sylphs! [force_bold]Rydia learned Sylph![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="308">[bold]Edge[normal]: Graaaaaaaaah![new]
 [bold]Rosa[normal]: How horrible...![end]</sn:pointer>
 
-<sn:pointer id="309">[bold]Rubicante[normal]: That fool Lugae!
-How dare he act on his own...![end]</sn:pointer>
+<sn:pointer id="309">[bold]Rubicante[normal]: That fool Lugae! How dare he act on his own...![end]</sn:pointer>
 
-<sn:pointer id="310">[bold]Edge[normal]: Rubicante!
-You're the one I'll never forgive!
-Never!![new]
-[bold]Rubicante[normal]: Lugae turned the King and
-Queen into monsters on his own.
-I apologize for that discourtesy.[new]
-Unlike the others, I want to fight fair
-and square.[new]
+<sn:pointer id="310">[bold]Edge[normal]: Rubicante! You're the one I'll never forgive! Never!![new]
+[bold]Rubicante[normal]: Lugae turned the King and Queen into monsters on his own. I apologize for that discourtesy.[new]
+Unlike the others, I want to fight fair and square.[new]
 [bold]Edge[normal]: Quit your yapping!![new]
-[bold]Rubicante[normal]: I like brave people like you.
-...But humans swayed by such emotions
-will never attain true strength.[new]
+[bold]Rubicante[normal]: I like brave people like you. ...But humans swayed by such emotions will never attain true strength.[new]
 Never...[new]
-[bold]Edge[normal]: Then I'll show you...
-what human... anger can do![music][0xb] Anger brought out Edge's
-hidden powers![new]
+[bold]Edge[normal]: Then I'll show you... what human... anger can do![music][0xb] Anger brought out Edge's hidden powers![new]
 [force_bold]Edge learned Flood and Blitz![force_normal][new]
-[bold]Rubicante[normal]: Oh...so anger gives humans
-strength...
-But not even ice can penetrate my cloak
-of flames![end]</sn:pointer>
+[bold]Rubicante[normal]: Oh...so anger gives humans strength... But not even ice can penetrate my cloak of flames![end]</sn:pointer>
 
-<sn:pointer id="311">[bold]Rubicante[normal]: Come, let me heal you!
-Fight me at full strength![end]</sn:pointer>
+<sn:pointer id="311">[bold]Rubicante[normal]: Come, let me heal you! Fight me at full strength![end]</sn:pointer>
 
 <sn:pointer id="312">[bold]Rubicante[normal]: I see... so that was your way... Even the weak... can join their strength... Splendid![new] No wonder Lord Golbez got his fingers burned... You were... fine warriors! Fare... well...[end]</sn:pointer>
 
 <sn:pointer id="313">'Young Master!'[end]</sn:pointer>
 
-<sn:pointer id="314">[bold]Edge[normal]: Gramps!
-All of you![new]
-[bold]Chamberlain[normal]: We will fight too!
-Where is Rubicante?![end]</sn:pointer>
+<sn:pointer id="314">[bold]Edge[normal]: Gramps! All of you![new]
+[bold]Chamberlain[normal]: We will fight too! Where is Rubicante?![end]</sn:pointer>
 
 <sn:pointer id="315">[bold]Edge[normal]: It's already over![new]
-[bold]Chamberlain[normal]: That's our Young
-Master![new]
+[bold]Chamberlain[normal]: That's our Young Master![new]
 [bold]Edge[normal]: It's thanks to these guys![new]
 [bold]Chamberlain[normal]: All of you did this![end]</sn:pointer>
 
 <sn:pointer id="316">[bold]Edge[normal]: But who's this Golbez?[new]
-[bold]Cain[normal]: The one who controls
-Rubicante...
-He's gathering the Crystals, scheming to
-go to the moon![new]
-[bold]Edge[normal]: The moon up there?
-What for?[new]
-[bold]Cecil[normal]: They say there's something
-on the moon with the power to destroy
-the world.[new]
+[bold]Cain[normal]: The one who controls Rubicante... He's gathering the Crystals, scheming to go to the moon![new]
+[bold]Edge[normal]: The moon up there? What for?[new]
+[bold]Cecil[normal]: They say there's something on the moon with the power to destroy the world.[new]
 [bold]Rydia[normal]: We're going to stop him![new]
-[bold]Edge[normal]: Golbez!
-So it's all because of him...
-I won't let him get away with it![new]
-[bold]Chamberlain[normal]: Young Master, the castle
-must be rebuilt![end]</sn:pointer>
+[bold]Edge[normal]: Golbez! So it's all because of him... I won't let him get away with it![new]
+[bold]Chamberlain[normal]: Young Master, the castle must be rebuilt![end]</sn:pointer>
 
-<sn:pointer id="317">[bold]Edge[normal]: It's not just Eblana!
-The whole world's in danger![new]
-I'm going to smash this Golbez guy with
-my own hands![new]
+<sn:pointer id="317">[bold]Edge[normal]: It's not just Eblana! The whole world's in danger![new]
+I'm going to smash this Golbez guy with my own hands![new]
 [bold]Chamberlain[normal]: Please, do be careful...![new]
-[bold]Edge[normal]: I know, I know!
-From here on, leave it to me![new]
-[bold]Chamberlain[normal]: Very well!
-Leave the home front to us![new]
-Everyone, please take care of the Young
-Master!
-Men! We're heading back![end]</sn:pointer>
+[bold]Edge[normal]: I know, I know! From here on, leave it to me![new]
+[bold]Chamberlain[normal]: Very well! Leave the home front to us![new]
+Everyone, please take care of the Young Master! Men! We're heading back![end]</sn:pointer>
 
-<sn:pointer id="318">[bold]Everyone[normal]: Young Master!
-Good luck![new]
+<sn:pointer id="318">[bold]Everyone[normal]: Young Master! Good luck![new]
 [bold]Edge[normal]: Don't worry 'bout it![end]</sn:pointer>
 
 <sn:pointer id="319">[bold]Edge[normal]: Ow![new]
-[bold]Cain[normal]: Looks like we fell all the way
-to the underworld...[end]</sn:pointer>
+[bold]Cain[normal]: Looks like we fell all the way to the underworld...[end]</sn:pointer>
 
-<sn:pointer id="320">[bold]Tellah[normal]: Indeed, I am Tellah!
-I was worried and on my way to
-Damcyan, but a giant monster in the
-underground lake ahead is giving me
-trouble.[new]
-It has tremendous power!
-I cannot defeat it with my magic alone,
-but with your Dark Sword...! !?[force_new]
+<sn:pointer id="320">[bold]Tellah[normal]: Indeed, I am Tellah! I was worried and on my way to Damcyan, but a giant monster in the underground lake ahead is giving me trouble.[new]
+It has tremendous power! I cannot defeat it with my magic alone, but with your Dark Sword...! !?[force_new]
 Oh![new]
-This girl is a Summoner, isn't she?
-Quite gifted, I sense.[new]
-[bold]Cecil[normal]: We also have to go to
-Damcyan![new]
-[bold]Tellah[normal]: Then it's decided!
-To Damcyan, without delay![end]</sn:pointer>
+This girl is a Summoner, isn't she? Quite gifted, I sense.[new]
+[bold]Cecil[normal]: We also have to go to Damcyan![new]
+[bold]Tellah[normal]: Then it's decided! To Damcyan, without delay![end]</sn:pointer>
 
 <sn:pointer id="321">[bold]Cecil[normal]: A pit!?[delay][0xc][close_window][end]</sn:pointer>
 
 <sn:pointer id="322">[bold]Cain[normal]: ...[end]</sn:pointer>
 
-<sn:pointer id="323">[bold]Cecil[normal]: The enemy's new model
-airship?[new]
+<sn:pointer id="323">[bold]Cecil[normal]: The enemy's new model airship?[new]
 [bold]Edge[normal]: Let's escape in this![new]
 [bold]Rydia[normal]: But it's the enemy's airship![new]
-[bold]Edge[normal]: Who cares!
-It's better off with us flying it![end]</sn:pointer>
+[bold]Edge[normal]: Who cares! It's better off with us flying it![end]</sn:pointer>
 
 <sn:pointer id="324">[bold]Rosa[normal]: Could this be a trap?[new]
-[bold]Edge[normal]: Don't worry!
-Y'know, I kinda like this airship.
-Hey, how about we call it the Falcon?[new]
+[bold]Edge[normal]: Don't worry! Y'know, I kinda like this airship. Hey, how about we call it the Falcon?[new]
 [bold]Rydia[normal]: Honestly![new]
-[bold]Cecil[normal]: Let's hurry and get out of
-here![new]
+[bold]Cecil[normal]: Let's hurry and get out of here![new]
 [bold]Edge[normal]: Falcon, take off![end]</sn:pointer>
 
-<sn:pointer id="325">[bold]Cid[normal]: What, chow time!?
-Honestly, the cooking here just isn't to
-my...[new]
+<sn:pointer id="325">[bold]Cid[normal]: What, chow time!? Honestly, the cooking here just isn't to my...[new]
 [bold]Cecil[normal]: Cid![end]</sn:pointer>
 
 <sn:pointer id="326">[bold]Rosa[normal]: You're all right![new]
@@ -1770,65 +1150,40 @@ my...[new]
 <sn:pointer id="327">[bold]Dwarf[normal]: Mister, you gotta stay in bed![new]
 [bold]Dwarf[normal]: Wait until you're better![end]</sn:pointer>
 
-<sn:pointer id="328">[bold]Rosa[normal]: Looks like we've got nothing to
-worry about.[new]
+<sn:pointer id="328">[bold]Rosa[normal]: Looks like we've got nothing to worry about.[new]
 [bold]Cecil[normal]: Yeah![end]</sn:pointer>
 
 <sn:pointer id="329">[bold]Palom[normal]: Long time no see, bro![new]
 [bold]Porom[normal]: The village elder restored us![new]
-[bold]Village Elder[normal]: This fight is not
-yours alone!
-It is a battle for the life of every living
-thing on this earth![end]</sn:pointer>
+[bold]Village Elder[normal]: This fight is not yours alone! It is a battle for the life of every living thing on this earth![end]</sn:pointer>
 
 <sn:pointer id="330">[bold]Rydia[normal]: Kyaa![new]
 [bold]Cecil[normal]: The Tower of Babil!?[end]</sn:pointer>
 
-<sn:pointer id="331">[bold]FuSoYa[normal]: No!
-Too late![end]</sn:pointer>
+<sn:pointer id="331">[bold]FuSoYa[normal]: No! Too late![end]</sn:pointer>
 
 <sn:pointer id="332">[bold]Edge[normal]: What!?[new]
 [bold]FuSoYa[normal]: The Giant of Babil is being born![end]</sn:pointer>
 
 <sn:pointer id="333">[bold]Edge[normal]: Cecil![end]</sn:pointer>
 
-<sn:pointer id="334">[bold]FuSoYa[normal]: Come!
-We must go.[end]</sn:pointer>
+<sn:pointer id="334">[bold]FuSoYa[normal]: Come! We must go.[end]</sn:pointer>
 
-<sn:pointer id="335">[bold]Rydia[normal]: When I came from the
-Land of Phantoms, I came through here!
-I know, let's ask Leviathan and the
-others to lend us their power![end]</sn:pointer>
+<sn:pointer id="335">[bold]Rydia[normal]: When I came from the Land of Phantoms, I came through here! I know, let's ask Leviathan and the others to lend us their power![end]</sn:pointer>
 
-<sn:pointer id="336">[bold]Rydia[normal]: This is where I lived...
-I wonder if there's anything here that we
-can use?[end]</sn:pointer>
+<sn:pointer id="336">[bold]Rydia[normal]: This is where I lived... I wonder if there's anything here that we can use?[end]</sn:pointer>
 
 <sn:pointer id="337">[bold]Rydia[normal]: Queen Asura![new]
-[bold]Asura[normal]: It's been quite a while,
-Rydia.[new]
+[bold]Asura[normal]: It's been quite a while, Rydia.[new]
 [bold]Rydia[normal]: We need your power![new]
-[bold]Asura[normal]: I would gladly help you...
-but first I must judge your strength.
-Such is the law of the Land of
-Phantoms.[new]
-Do you have the courage to challenge
-me, and the strength to defeat me?[end]</sn:pointer>
+[bold]Asura[normal]: I would gladly help you... but first I must judge your strength. Such is the law of the Land of Phantoms.[new]
+Do you have the courage to challenge me, and the strength to defeat me?[end]</sn:pointer>
 
-<sn:pointer id="338">Rydia...
-You are the first to defeat even Asura.
-But strength alone cannot overcome the
-powers of evil.[new]
-It takes a stronger spirit, one that can
-guide that strength the right way.
-Since ancient times, I have judged that
-spirit through battle...[new]
-What say you?
-Will you cross swords with me?[end]</sn:pointer>
+<sn:pointer id="338">Rydia... You are the first to defeat even Asura. But strength alone cannot overcome the powers of evil.[new]
+It takes a stronger spirit, one that can guide that strength the right way. Since ancient times, I have judged that spirit through battle...[new]
+What say you? Will you cross swords with me?[end]</sn:pointer>
 
-<sn:pointer id="339">'Cain...
-Come back, Cain...
-Bring me that Crystal...'
+<sn:pointer id="339">'Cain... Come back, Cain... Bring me that Crystal...'
 [bold]Cecil[normal]: Golbez![end]</sn:pointer>
 
 <sn:pointer id="340">[bold]Cecil[normal]: Ah![new]
@@ -1836,52 +1191,31 @@ Bring me that Crystal...'
 
 <sn:pointer id="341">[bold]Edge[normal]: You bastard![new]
 [bold]Rosa[normal]: Cain, what are you doing![new]
-[bold]Golbez[normal]: You should not have
-underestimated my spell.
-I was waiting for this moment![new]
-Now the Tower of Babil is complete!
-I can go to the moon![force_new]
+[bold]Golbez[normal]: You should not have underestimated my spell. I was waiting for this moment![new]
+Now the Tower of Babil is complete! I can go to the moon![force_new]
 Come, Cain![new]
-[bold]Cecil[normal]: Cain!
-Wake up![new]
+[bold]Cecil[normal]: Cain! Wake up![new]
 [bold]Cain[normal]: ...[new]
 [bold]Rosa[normal]: Cain![end]</sn:pointer>
 
-<sn:pointer id="342">[bold]Village Elder[normal]: We've been waiting for
-you!
-Come to the Tower of Prayer![end]</sn:pointer>
+<sn:pointer id="342">[bold]Village Elder[normal]: We've been waiting for you! Come to the Tower of Prayer![end]</sn:pointer>
 
-<sn:pointer id="343">[bold]Village Elder[normal]: Pray, everyone!
-If ever the legend is to become true
-light, the time is now![end]</sn:pointer>
+<sn:pointer id="343">[bold]Village Elder[normal]: Pray, everyone! If ever the legend is to become true light, the time is now![end]</sn:pointer>
 
-<sn:pointer id="344">[bold]Village Elder[normal]: Oh...
-Everyone!
-Our prayers...
-have been answered![end]</sn:pointer>
+<sn:pointer id="344">[bold]Village Elder[normal]: Oh... Everyone! Our prayers... have been answered![end]</sn:pointer>
 
-<sn:pointer id="345">[bold]Village Elder[normal]: That must be...
-The great, dazzling ship...
-The Magical Ship![music][0xe][end]</sn:pointer>
+<sn:pointer id="345">[bold]Village Elder[normal]: That must be... The great, dazzling ship... The Magical Ship![music][0xe][end]</sn:pointer>
 
-<sn:pointer id="346">[bold]Village Elder[normal]: While I was praying, I
-heard a warm voice.
-It said, 'Come to the moon...'[new]
-Someone is waiting for you on the
-moon![new]
+<sn:pointer id="346">[bold]Village Elder[normal]: While I was praying, I heard a warm voice. It said, 'Come to the moon...'[new]
+Someone is waiting for you on the moon![new]
 [bold]Cecil[normal]: But how!?[end]</sn:pointer>
 
-<sn:pointer id="347">'How dare you!' 'Ow!!' 'But we've already
-reported this place!' 'We'll be avenged!'
-'Lord Golbez!'[end]</sn:pointer>
+<sn:pointer id="347">'How dare you!' 'Ow!!' 'But we've already reported this place!' 'We'll be avenged!' 'Lord Golbez!'[end]</sn:pointer>
 
 <sn:pointer id="348">[bold]Edge[normal]: D-damn it...![end]</sn:pointer>
 
-<sn:pointer id="349">[bold]Rubicante[normal]: You are indeed strong
-enough to be confident...
-But you are still no match for me.[new]
-Hone your skills!
-I will face you anytime![end]</sn:pointer>
+<sn:pointer id="349">[bold]Rubicante[normal]: You are indeed strong enough to be confident... But you are still no match for me.[new]
+Hone your skills! I will face you anytime![end]</sn:pointer>
 
 <sn:pointer id="350">[bold]Edge[normal]: Get...back...here...![end]</sn:pointer>
 
@@ -1892,53 +1226,34 @@ I will face you anytime![end]</sn:pointer>
 
 <sn:pointer id="352">[bold]Rosa[normal]: Cure 2![end]</sn:pointer>
 
-<sn:pointer id="353">[bold]Edge[normal]: Thanks, sweetheart!
-You're pretty cute yourself![end]</sn:pointer>
+<sn:pointer id="353">[bold]Edge[normal]: Thanks, sweetheart! You're pretty cute yourself![end]</sn:pointer>
 
-<sn:pointer id="354">[bold]Edge[normal]: Awright!
-Let's go take Golbez down![new]
-[bold]Rydia[normal]: We're getting the Crystals
-back![new]
-[bold]Edge[normal]: I know, I know!
-Come on, let's go![end]</sn:pointer>
+<sn:pointer id="354">[bold]Edge[normal]: Awright! Let's go take Golbez down![new]
+[bold]Rydia[normal]: We're getting the Crystals back![new]
+[bold]Edge[normal]: I know, I know! Come on, let's go![end]</sn:pointer>
 
-<sn:pointer id="355">[bold]Edge[normal]: ...
-Dad...
-Mom...
-I avenged you![end]</sn:pointer>
+<sn:pointer id="355">[bold]Edge[normal]: ... Dad... Mom... I avenged you![end]</sn:pointer>
 
 <sn:pointer id="356">[bold]Giott[normal]: Oh, we've been waiting for you![end]</sn:pointer>
 
 <sn:pointer id="357">[bold]Giott[normal]: So, did you get the Crystals back?[new]
 [bold]Cecil[normal]: Well, the thing is...[new]
-[bold]Giott[normal]: I see...
-Golbez is trying to force open the
-Sealed Cave to get the last Crystal![new]
-At this point, it's only a matter of time.
-So I want you to get the Crystal first.
-Luca![end]</sn:pointer>
+[bold]Giott[normal]: I see... Golbez is trying to force open the Sealed Cave to get the last Crystal![new]
+At this point, it's only a matter of time. So I want you to get the Crystal first. Luca![end]</sn:pointer>
 
 <sn:pointer id="358">[bold]Cecil[normal]: Cid...[new]
-[bold]Rosa[normal]: You've really overdone it this
-time...[new]
-[bold]Cid[normal]: ...Looks like this is no place for the likes of me anymore... Not with my body like this.
-All I can do is fix up airships for you.[end]</sn:pointer>
+[bold]Rosa[normal]: You've really overdone it this time...[new]
+[bold]Cid[normal]: ...Looks like this is no place for the likes of me anymore... Not with my body like this. All I can do is fix up airships for you.[end]</sn:pointer>
 
-<sn:pointer id="359">[bold]Edge[normal]: Jeez...
-Old man, you win![new]
+<sn:pointer id="359">[bold]Edge[normal]: Jeez... Old man, you win![new]
 [bold]Rydia[normal]: Get well soon...[end]</sn:pointer>
 
-<sn:pointer id="360">[bold]Cid[normal]: Take care of Cecil and
-Rosa![new]
-[bold]Edge[normal]: Leave that to me!
-You just get some rest![end]</sn:pointer>
+<sn:pointer id="360">[bold]Cid[normal]: Take care of Cecil and Rosa![new]
+[bold]Edge[normal]: Leave that to me! You just get some rest![end]</sn:pointer>
 
-<sn:pointer id="361">[bold]Cid[normal]: Cecil...!
-Be careful...![new]
+<sn:pointer id="361">[bold]Cid[normal]: Cecil...! Be careful...![new]
 [bold]Rosa[normal]: You too, Cid...[new]
-[bold]Cid[normal]: Go on now...
-You've no time to waste on an old geezer
-like me![new]
+[bold]Cid[normal]: Go on now... You've no time to waste on an old geezer like me![new]
 [bold]Cecil[normal]: Thanks...Cid![end]</sn:pointer>
 
 <sn:pointer id="362">[center][force_book]One born from the mouth of a dragon shall soar high into the heavens,[force_new]
@@ -1946,98 +1261,52 @@ raise darkness and light, and bring a new promise to the sleeping land.[force_ne
 The moon, bathed in endless light, shall grant Mother Earth great bounty and mercy.[end]</sn:pointer>
 
 <sn:pointer id="363">[bold]Palom[normal]: This old guy learned Meteor![new]
-[bold]Village Elder[normal]: Meteor...!
-Is something so grave happening that
-even its seal has been broken...![new]
-[bold]Tellah[normal]: So it would seem.
-With it, I will avenge Anna![new]
+[bold]Village Elder[normal]: Meteor...! Is something so grave happening that even its seal has been broken...![new]
+[bold]Tellah[normal]: So it would seem. With it, I will avenge Anna![new]
 [bold]Village Elder[normal]: Anna?[new]
-[bold]Tellah[normal]: Golbez killed her!
-I will strike him down with Meteor
-myself![new]
-[bold]Village Elder[normal]: Tellah.
-Fighting out of hatred will destroy you!
-And as you are now, Meteor is far too
-dangerous![new]
-[bold]Tellah[normal]: Even if it destroys me!
-Him, I will never forgive!![new]
-[bold]Village Elder[normal]: I thought you would
-say that.
-You haven't changed a bit.[new]
+[bold]Tellah[normal]: Golbez killed her! I will strike him down with Meteor myself![new]
+[bold]Village Elder[normal]: Tellah. Fighting out of hatred will destroy you! And as you are now, Meteor is far too dangerous![new]
+[bold]Tellah[normal]: Even if it destroys me! Him, I will never forgive!![new]
+[bold]Village Elder[normal]: I thought you would say that. You haven't changed a bit.[new]
 [bold]Tellah[normal]: Nor have you...[new]
-[bold]Village Elder[normal]: But Sir Cecil has become
-a Paladin too.
-If the two of you join your strength...![new]
-[bold]Cecil[normal]: But to face Golbez, we must
-go back to Baron and get an airship...[new]
-[bold]Village Elder[normal]: I understand...
-I'll break the seal on the Devil Road!
-As a Paladin, you should be able to
-travel the Devil Road!
-Go to Baron![new]
-I will enter the Tower of Prayer and
-keep praying for you...
-I'm counting on you...!
-Paladin Cecil![new]
+[bold]Village Elder[normal]: But Sir Cecil has become a Paladin too. If the two of you join your strength...![new]
+[bold]Cecil[normal]: But to face Golbez, we must go back to Baron and get an airship...[new]
+[bold]Village Elder[normal]: I understand... I'll break the seal on the Devil Road! As a Paladin, you should be able to travel the Devil Road! Go to Baron![new]
+I will enter the Tower of Prayer and keep praying for you... I'm counting on you...! Paladin Cecil![new]
 [bold]Cecil[normal]: Yes![end]</sn:pointer>
 
 <sn:pointer id="364">[bold]Luca[normal]: What is it, Father?[new]
 [bold]Giott[normal]: Bring your necklace here.[new]
 [bold]Luca[normal]: This one?[new]
-[bold]Giott[normal]: Truth be told, this very
-necklace is the key that opens the
-entrance to the Sealed Cave!
-Without this, no one can enter the cave![new]
-You must protect the last Crystal at all
-costs![end]</sn:pointer>
+[bold]Giott[normal]: Truth be told, this very necklace is the key that opens the entrance to the Sealed Cave! Without this, no one can enter the cave![new]
+You must protect the last Crystal at all costs![end]</sn:pointer>
 
 <sn:pointer id="365">[bold]Cecil[normal]: We'll do our best![end]</sn:pointer>
 
-<sn:pointer id="366">[bold]Cid[normal]: Old fart!?
-Why, you insolent pup![new]
-[bold]Edge[normal]: You're the insolent one,
-old fart![new]
+<sn:pointer id="366">[bold]Cid[normal]: Old fart!? Why, you insolent pup![new]
+[bold]Edge[normal]: You're the insolent one, old fart![new]
 [bold]Cid[normal]: Who is this cheeky brat?[new]
-[bold]Edge[normal]: Heh heh!
-I'm the great Edge, Prince of Eblana!
-Nice to meet ya, old fart![new]
-[bold]Cain[normal]: He has a foul mouth, but he
-really is a prince.[new]
-[bold]Edge[normal]: Handsome, too!
-And skilled to boot![end]</sn:pointer>
+[bold]Edge[normal]: Heh heh! I'm the great Edge, Prince of Eblana! Nice to meet ya, old fart![new]
+[bold]Cain[normal]: He has a foul mouth, but he really is a prince.[new]
+[bold]Edge[normal]: Handsome, too! And skilled to boot![end]</sn:pointer>
 
 <sn:pointer id="367">[bold]Rydia[normal]: Uncle Cid's hurt, so don't get him so worked up![new]
-[bold]Cid[normal]: What's this?
-Is he under your thumb, Rydia?[new]
+[bold]Cid[normal]: What's this? Is he under your thumb, Rydia?[new]
 [bold]Edge[normal]: Sh-shut up![end]</sn:pointer>
 
-<sn:pointer id="368">[bold]Cid[normal]: More importantly, Cecil,
-what about Golbez!?[new]
-[bold]Cecil[normal]: We defeated the Elemental
-Lords, but he has gathered all the
-Crystals but the last one...[new]
-[bold]Rosa[normal]: We want to go get the last
-Crystal, but the Enterprise is on the
-surface.[new]
-[bold]Cain[normal]: The airship we took from the
-enemy can't fly over lava.[new]
-[bold]Cid[normal]: Heh heh!
-Looks like it's my turn!
-Honestly, can't you do anything without
-me...[music][0x24][end]</sn:pointer>
+<sn:pointer id="368">[bold]Cid[normal]: More importantly, Cecil, what about Golbez!?[new]
+[bold]Cecil[normal]: We defeated the Elemental Lords, but he has gathered all the Crystals but the last one...[new]
+[bold]Rosa[normal]: We want to go get the last Crystal, but the Enterprise is on the surface.[new]
+[bold]Cain[normal]: The airship we took from the enemy can't fly over lava.[new]
+[bold]Cid[normal]: Heh heh! Looks like it's my turn! Honestly, can't you do anything without me...[music][0x24][end]</sn:pointer>
 
-<sn:pointer id="369">[bold]Cid[normal]: You're no spring chickens yourselves!
-No time to dawdle!
-Give me a hand, you lot![end]</sn:pointer>
+<sn:pointer id="369">[bold]Cid[normal]: You're no spring chickens yourselves! No time to dawdle! Give me a hand, you lot![end]</sn:pointer>
 
 <sn:pointer id="370">[bold]Cecil[normal]: Cain![new]
 [bold]Rosa[normal]: Hang in there![new]
-[bold]Cain[normal]: I'm all right...
-I've come back to my senses![end]</sn:pointer>
+[bold]Cain[normal]: I'm all right... I've come back to my senses![end]</sn:pointer>
 
-<sn:pointer id="371">[bold]Cain[normal]: Now all the Crystals
-are gathered!
-The way to the moon will open![new]
+<sn:pointer id="371">[bold]Cain[normal]: Now all the Crystals are gathered! The way to the moon will open![new]
 [bold]Edge[normal]: Wait, damn you!![end]</sn:pointer>
 
 <sn:pointer id="372">[bold]Cecil[normal]: Cain...[new]
@@ -2047,10 +1316,7 @@ The way to the moon will open![new]
 
 <sn:pointer id="374">[bold]Cecil[normal]: The wall![new]
 [bold]Rydia[normal]: It's moving![new]
-[bold]Cain[normal]: This is the Sealed Cave,
-after all.
-Even with the Crystal in hand, we can't
-let our guard down![new]
+[bold]Cain[normal]: This is the Sealed Cave, after all. Even with the Crystal in hand, we can't let our guard down![new]
 [bold]Edge[normal]: Then we'll just smash it![end]</sn:pointer>
 
 <sn:pointer id="375">[bold]Rydia[normal]: We did it![new]
@@ -2058,157 +1324,97 @@ let our guard down![new]
 
 <sn:pointer id="376">[bold]Golbez[normal]: Fwa ha ha ha ha!![end]</sn:pointer>
 
-<sn:pointer id="377">[bold]Giott[normal]: Oh!
-You've returned!
-The last Crystal...[end]</sn:pointer>
+<sn:pointer id="377">[bold]Giott[normal]: Oh! You've returned! The last Crystal...[end]</sn:pointer>
 
 <sn:pointer id="378">[bold]Cecil[normal]: Well, the thing is...[new]
-[bold]Giott[normal]: What!?
-He has them all! There's nothing more we can do... unless the legend of the Magical Ship is true...[new]
+[bold]Giott[normal]: What!? He has them all! There's nothing more we can do... unless the legend of the Magical Ship is true...[new]
 [bold]Cecil[normal]: Magical Ship?[music][0x0][new]
-[bold]Giott[normal]: A giant ship said to have existed
-long, long ago.
-There's this legend... 'One Born from the
-Mouth of a Dragon'...[new]
-[bold]Cecil[normal]: !!
-That's Mysidia's legend![new]
+[bold]Giott[normal]: A giant ship said to have existed long, long ago. There's this legend... 'One Born from the Mouth of a Dragon'...[new]
+[bold]Cecil[normal]: !! That's Mysidia's legend![new]
 [bold]Giott[normal]: You know of Mysidia!?[new]
 [bold]Cecil[normal]: It's a village of mages on the surface![new]
 [bold]Giott[normal]: Mysidia actually exists![new]
-[bold]Cecil[normal]: The village elder has gone
-into the Tower of Prayer and keeps on
-praying.[new]
+[bold]Cecil[normal]: The village elder has gone into the Tower of Prayer and keeps on praying.[new]
 [bold]Giott[normal]: Could it be that he...[new]
 [bold]Cecil[normal]: ?[new]
-[bold]Giott[normal]: Means to revive the Magical Ship?
-Nay, we have no choice but to believe he does![force_new]
-Mysidia!
-You must hurry to Mysidia![new]
-[bold]Rosa[normal]: But the way to the surface is
-closed![new]
-[bold]Edge[normal]: And with all the Crystals
-gathered we can't get near the Tower of
-Babil![end]</sn:pointer>
+[bold]Giott[normal]: Means to revive the Magical Ship? Nay, we have no choice but to believe he does![force_new]
+Mysidia! You must hurry to Mysidia![new]
+[bold]Rosa[normal]: But the way to the surface is closed![new]
+[bold]Edge[normal]: And with all the Crystals gathered we can't get near the Tower of Babil![end]</sn:pointer>
 
 <sn:pointer id="379">'Leave it to me!'[end]</sn:pointer>
 
-<sn:pointer id="380">[bold]Cecil[normal]: ...That light called me its son.
-What was that light?[new]
-[bold]Village Elder[normal]: I don't know what the
-light on Mt. Ordeals was, nor do I know what the
-legend means.[new]
+<sn:pointer id="380">[bold]Cecil[normal]: ...That light called me its son. What was that light?[new]
+[bold]Village Elder[normal]: I don't know what the light on Mt. Ordeals was, nor do I know what the legend means.[new]
 But for generations, we Mysidians have been told to pray for this legend...[force_new] and to believe in the one who bears the holy light. Perhaps you are that one after all![end]</sn:pointer>
 
 <sn:pointer id="381">[bold]Cid[normal]: I'll fit a drill to the Falcon's nose and bore through the rock blocking the way to the surface![new]
 [bold]Rosa[normal]: Are you better yet?[new]
-[bold]Cid[normal]: This is no time to be worrying
-about an old man's injury![new]
+[bold]Cid[normal]: This is no time to be worrying about an old man's injury![new]
 [bold]Edge[normal]: Can you really do it?[new]
-[bold]Cid[normal]: There's no such word as
-impossible for Cid of the airships![end]</sn:pointer>
+[bold]Cid[normal]: There's no such word as impossible for Cid of the airships![end]</sn:pointer>
 
 <sn:pointer id="382">[bold]Palom[normal]: What a ham![new]
-[bold]Porom[normal]: If you're going to put on an
-act, you could at least do it better.[new]
+[bold]Porom[normal]: If you're going to put on an act, you could at least do it better.[new]
 [bold]Cecil[normal]: Golbez got to you too!?[new]
-[bold]Beigan[normal]: I would rather you not put it
-that way...
-He gave me something wonderful.
-Such marvelous power![end]</sn:pointer>
+[bold]Beigan[normal]: I would rather you not put it that way... He gave me something wonderful. Such marvelous power![end]</sn:pointer>
 
 <sn:pointer id="383">So you have won Leviathan to your side. But that much can be done even without the power of Light. Whether true Light dwells in you... the final judgment shall be passed by me, the Phantom God... Bahamut![end]</sn:pointer>
 
 <sn:pointer id="384">[force_bold]Rydia learned Bahamut![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="385">[bold]Beigan[normal]: Sir Cecil! You're safe![new]
-[bold]Cecil[normal]: Beigan!
-Don't tell me you're...[new]
+[bold]Cecil[normal]: Beigan! Don't tell me you're...[new]
 [bold]Beigan[normal]: I'm what, sir?[new]
-[bold]Cecil[normal]: ...being controlled by
-Golbez...[new]
-[bold]Beigan[normal]: Most certainly not!
-I am the Captain of the Guards!
-My loyalty to Baron is unwavering![new]
-[bold]Cecil[normal]: I heard that Cid was
-captured.
-Is this true?[new]
-[bold]Beigan[normal]: Some other guards and I tried
-to save him, but alas, I am the only
-survivor...[new]
-[bold]Cecil[normal]: I see. Come with us!
-It would be reassuring to have you![new]
+[bold]Cecil[normal]: ...being controlled by Golbez...[new]
+[bold]Beigan[normal]: Most certainly not! I am the Captain of the Guards! My loyalty to Baron is unwavering![new]
+[bold]Cecil[normal]: I heard that Cid was captured. Is this true?[new]
+[bold]Beigan[normal]: Some other guards and I tried to save him, but alas, I am the only survivor...[new]
+[bold]Cecil[normal]: I see. Come with us! It would be reassuring to have you![new]
 [bold]Beigan[normal]: Yes, sir!
-[force_bold]Captain of the Guards Beigan joined
-the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+[force_bold]Captain of the Guards Beigan joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="386">[bold]Cid[normal]: All right!
-Let's get to work![end]</sn:pointer>
+<sn:pointer id="386">[bold]Cid[normal]: All right! Let's get to work![end]</sn:pointer>
 
 <sn:pointer id="387">[bold]Cecil[normal]: My heart's pounding...![end]</sn:pointer>
 
-<sn:pointer id="388">[bold]Village Elder[normal]: Take the Devil Road on
-the right side of the village to Baron!
-I will be in the Tower of Prayer above,
-praying for you... no, for every living
-thing!
-I'm counting on you...![end]</sn:pointer>
+<sn:pointer id="388">[bold]Village Elder[normal]: Take the Devil Road on the right side of the village to Baron! I will be in the Tower of Prayer above, praying for you... no, for every living thing! I'm counting on you...![end]</sn:pointer>
 
-<sn:pointer id="389">[bold]Palom[normal]: Yeah!
-That's more like it![new]
+<sn:pointer id="389">[bold]Palom[normal]: Yeah! That's more like it![new]
 [bold]Porom[normal]: Calm down and let's go![end]</sn:pointer>
 
 <sn:pointer id="390">[bold]Edward[normal]: This is where the Antlion lays its eggs.[end]</sn:pointer>
 
 <sn:pointer id="391">[bold]Rydia[normal]: Kya![new]
-[bold]Edward[normal]: Don't worry.
-The Antlion is tame.
-He won't hurt a human.
-I'll go get it.[end]</sn:pointer>
+[bold]Edward[normal]: Don't worry. The Antlion is tame. He won't hurt a human. I'll go get it.[end]</sn:pointer>
 
 <sn:pointer id="392">[bold]Cecil[normal]: Let's go, Rydia![end]</sn:pointer>
 
 <sn:pointer id="393">You received the Desert Light![music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="394">[bold]Edward[normal]: It can't be!
-Why did the Antlion...[new]
-[bold]Cecil[normal]: The number of monsters has
-been increasing as of late.
-Even formerly tame animals have started
-to attack...[force_new]
+<sn:pointer id="394">[bold]Edward[normal]: It can't be! Why did the Antlion...[new]
+[bold]Cecil[normal]: The number of monsters has been increasing as of late. Even formerly tame animals have started to attack...[force_new]
 This must be an omen of something...[new]
 [bold]Rydia[normal]: Let's get to Rosa quickly![new]
 [bold]Cecil[normal]: Right, let's go![end]</sn:pointer>
 
 <sn:pointer id="395">[bold]Soldier[normal]: Yes sir![new]
-[bold]Soldier[normal]: The monsters have been
-increasing lately though...[new]
-[bold]Soldier[normal]: There's just too many of them
-nowadays.[new]
+[bold]Soldier[normal]: The monsters have been increasing lately though...[new]
+[bold]Soldier[normal]: There's just too many of them nowadays.[new]
 [bold]Cecil[normal]: Is something... about to happen?[end]</sn:pointer>
 
 <sn:pointer id="396">[bold]Cecil[normal]: Battle stations![end]</sn:pointer>
 
 <sn:pointer id="397">'You're from Baron, aren't you...'
-[bold]Cain[normal]: Who's there![music][0x2d] 'If you turn back now,
-no harm will come to you. Turn back at
-once.'[new]
-[bold]Cain[normal]: Show yourself! 'You still insist
-on proceeding?'[end]</sn:pointer>
+[bold]Cain[normal]: Who's there![music][0x2d] 'If you turn back now, no harm will come to you. Turn back at once.'[new]
+[bold]Cain[normal]: Show yourself! 'You still insist on proceeding?'[end]</sn:pointer>
 
-<sn:pointer id="398">[bold]Edward[normal]: Cecil...
-Rosa wants to be with you.[new]
-[bold]Cecil[normal]: ...All right, Rosa.
-Let's go together.
-It's night already...
-We'll leave tomorrow morning.[new]
-For the time being, just get some rest
-tonight.[new]
-[bold]Rosa[normal]: Cecil... All right. [force_bold]White
-Mage Rosa joined the party![force_normal][end]</sn:pointer>
+<sn:pointer id="398">[bold]Edward[normal]: Cecil... Rosa wants to be with you.[new]
+[bold]Cecil[normal]: ...All right, Rosa. Let's go together. It's night already... We'll leave tomorrow morning.[new]
+For the time being, just get some rest tonight.[new]
+[bold]Rosa[normal]: Cecil... All right. [force_bold]White Mage Rosa joined the party![force_normal][end]</sn:pointer>
 
-<sn:pointer id="399">[bold]Rosa[normal]: I'll be all right.
-And I'm a White Mage.
-I won't be a burden![new]
+<sn:pointer id="399">[bold]Rosa[normal]: I'll be all right. And I'm a White Mage. I won't be a burden![new]
 [bold]Cecil[normal]: ...[end]</sn:pointer>
 
 <sn:pointer id="400">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
@@ -2225,10 +1431,7 @@ I won't be a burden![new]
 [bold]Cecil[normal]: Stop it![new]
 [bold]Cain[normal]: Here I come![end]</sn:pointer>
 
-<sn:pointer id="404">[bold]Yang[normal]: Sir Cecil!
-Now it's our turn to help you.
-Rest your body, and let us think of a
-rescue plan.[new]
+<sn:pointer id="404">[bold]Yang[normal]: Sir Cecil! Now it's our turn to help you. Rest your body, and let us think of a rescue plan.[new]
 [bold]Cecil[normal]: Thank you, Yang...[end]</sn:pointer>
 
 <sn:pointer id="405">Bam![end]</sn:pointer>
@@ -2241,27 +1444,18 @@ rescue plan.[new]
 
 <sn:pointer id="409">Yes![delay][0x5][close_window][end]</sn:pointer>
 
-<sn:pointer id="410">[bold]King Fabul[normal]: I'm sorry!
-So it is the truth.
-But without our main force of monks...
-Will you lend us your strength as well?[end]</sn:pointer>
+<sn:pointer id="410">[bold]King Fabul[normal]: I'm sorry! So it is the truth. But without our main force of monks... Will you lend us your strength as well?[end]</sn:pointer>
 
-<sn:pointer id="411">[bold]King Fabul[normal]: I can't force you...
-What a predicament...[end]</sn:pointer>
+<sn:pointer id="411">[bold]King Fabul[normal]: I can't force you... What a predicament...[end]</sn:pointer>
 
-<sn:pointer id="412">[bold]Yang[normal]: Take care of things while I'm
-gone![new]
+<sn:pointer id="412">[bold]Yang[normal]: Take care of things while I'm gone![new]
 [bold]Yang's wife[normal]: Leave it to me![end]</sn:pointer>
 
-<sn:pointer id="413">[bold]Cecil[normal]: Let's first meet the Airship
-Engineer Cid.
-He knows airships inside out.
-He should be able to help us.[new]
+<sn:pointer id="413">[bold]Cecil[normal]: Let's first meet the Airship Engineer Cid. He knows airships inside out. He should be able to help us.[new]
 [bold]Yang[normal]: I hope he's safe.[new]
 [bold]Edward[normal]: ...[end]</sn:pointer>
 
-<sn:pointer id="414">[bold]Rydia[normal]: Are you cold?
-You're shivering.[new]
+<sn:pointer id="414">[bold]Rydia[normal]: Are you cold? You're shivering.[new]
 [bold]Edward[normal]: No, it's nothing...[end]</sn:pointer>
 
 <sn:pointer id="415">[bold]Sailor[normal]: So it's real![end]</sn:pointer>
@@ -2272,30 +1466,20 @@ You're shivering.[new]
 
 <sn:pointer id="418">[bold]Captain[normal]: Leviathan!![end]</sn:pointer>
 
-<sn:pointer id="419">Look!
-Watch me dance![end]</sn:pointer>
+<sn:pointer id="419">Look! Watch me dance![end]</sn:pointer>
 
 <sn:pointer id="420">[bold]Cecil[normal]: I feel kind of sleepy...[end]</sn:pointer>
 
-<sn:pointer id="421">'Ho ho ho...
-You need more training.'[end]</sn:pointer>
+<sn:pointer id="421">'Ho ho ho... You need more training.'[end]</sn:pointer>
 
-<sn:pointer id="422">[bold]Palom[normal]: I know, you don't have to
-tell me![end]</sn:pointer>
+<sn:pointer id="422">[bold]Palom[normal]: I know, you don't have to tell me![end]</sn:pointer>
 
-<sn:pointer id="423">[bold]Porom[normal]: Palom!
-Our elder taught us to be humble![end]</sn:pointer>
+<sn:pointer id="423">[bold]Porom[normal]: Palom! Our elder taught us to be humble![end]</sn:pointer>
 
-<sn:pointer id="424">[bold]Porom[normal]: Anyway, let's go, Mr.
-Cecil![end]</sn:pointer>
+<sn:pointer id="424">[bold]Porom[normal]: Anyway, let's go, Mr. Cecil![end]</sn:pointer>
 
-<sn:pointer id="425">[bold]Golbez[normal]: I understand your respect for
-your former friend...
-That is exactly why I sent Scarmiglione
-after him.[new]
-He too is one of the Elemental Lords.
-He should put on a good show.
-Isn't that right, Rosa?[end]</sn:pointer>
+<sn:pointer id="425">[bold]Golbez[normal]: I understand your respect for your former friend... That is exactly why I sent Scarmiglione after him.[new]
+He too is one of the Elemental Lords. He should put on a good show. Isn't that right, Rosa?[end]</sn:pointer>
 
 <sn:pointer id="426">[bold]Cain[normal]: Yes, sir...![new]
 [bold]Rosa[normal]: Cecil, please be careful![end]</sn:pointer>
@@ -2306,77 +1490,53 @@ Isn't that right, Rosa?[end]</sn:pointer>
 
 <sn:pointer id="429">[bold]Porom[normal]: Children should keep quiet![new]
 [bold]Tellah[normal]: Cecil, why are you here?[new]
-[bold]Cecil[normal]: I'm here to become a Paladin.
-It seems the Dark Sword can't defeat
-Golbez...
-And I want to be free of this cursed
-Dark Sword...![end]</sn:pointer>
+[bold]Cecil[normal]: I'm here to become a Paladin. It seems the Dark Sword can't defeat Golbez... And I want to be free of this cursed Dark Sword...![end]</sn:pointer>
 
 <sn:pointer id="430">[bold]Tellah[normal]: Golbez is the root of all evil![end]</sn:pointer>
 
-<sn:pointer id="431">[bold]Tellah[normal]: A Paladin...?
-Just as I suspected, this mountain hides
-something!
-Let us go together.
-...Just you wait, Golbez![new]
+<sn:pointer id="431">[bold]Tellah[normal]: A Paladin...? Just as I suspected, this mountain hides something! Let us go together. ...Just you wait, Golbez![new]
 [force_bold]Sage Tellah joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="432">[bold]Scarmiglione[normal]: [italic]Gr...Argh[/italic]![end]</sn:pointer>
 
 <sn:pointer id="433">'My son...'
-[bold]Cecil[normal]: Son?
-Who are you?[end]</sn:pointer>
+[bold]Cecil[normal]: Son? Who are you?[end]</sn:pointer>
 
 <sn:pointer id="434">[bold]Tellah[normal]: Cecil![end]</sn:pointer>
 
 <sn:pointer id="435">[bold]Palom[normal]: Bro![new]
 [bold]Porom[normal]: Look out![end]</sn:pointer>
 
-<sn:pointer id="436">[bold]Tellah[normal]: !?
-Me...teor?
-Did that light grant it to me...?[new]The sealed, ultimate black magic... Meteor! [force_bold]Tellah learned Meteor![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="436">[bold]Tellah[normal]: !? Me...teor? Did that light grant it to me...?[new]The sealed, ultimate black magic... Meteor! [force_bold]Tellah learned Meteor![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="437">[bold]Palom[normal]: Hey!
-Hold on![end]</sn:pointer>
+<sn:pointer id="437">[bold]Palom[normal]: Hey! Hold on![end]</sn:pointer>
 
-<sn:pointer id="438">[bold]Porom[normal]: Let's go, Mr.
-Cecil![new]
+<sn:pointer id="438">[bold]Porom[normal]: Let's go, Mr. Cecil![new]
 [bold]Cecil[normal]: Y-yeah![end]</sn:pointer>
 
-<sn:pointer id="439">[bold]Cecil[normal]: What happened to Rydia
-and Edward!?[end]</sn:pointer>
+<sn:pointer id="439">[bold]Cecil[normal]: What happened to Rydia and Edward!?[end]</sn:pointer>
 
-<sn:pointer id="440">[bold]Yang[normal]: Hm?
-What's this?[end]</sn:pointer>
+<sn:pointer id="440">[bold]Yang[normal]: Hm? What's this?[end]</sn:pointer>
 
 <sn:pointer id="441">[bold]Soldier[normal]: We of the Red Wings are a proud airship corps! And here we are, robbing the defenseless![end]</sn:pointer>
 
 <sn:pointer id="442">You received the Earth Crystal![music][0x29][delay][0x28][end]</sn:pointer>
 
-<sn:pointer id="443">[bold]Cid[normal]: It's okay...
-They've got me and the Enterprise!
-I hear you did a lot for Cecil and
-Rosa.[new]
+<sn:pointer id="443">[bold]Cid[normal]: It's okay... They've got me and the Enterprise! I hear you did a lot for Cecil and Rosa.[new]
 Just leave it to me![end]</sn:pointer>
 
-<sn:pointer id="444">[bold]Edward[normal]: Cecil!
-Where's Rosa?[new]
-[bold]Cecil[normal]: We have to trade Troia's
-Earth Crystal for her...[new]
-But the Crystal was stolen by the Dark
-Elf...[end]</sn:pointer>
+<sn:pointer id="444">[bold]Edward[normal]: Cecil! Where's Rosa?[new]
+[bold]Cecil[normal]: We have to trade Troia's Earth Crystal for her...[new]
+But the Crystal was stolen by the Dark Elf...[end]</sn:pointer>
 
 <sn:pointer id="445">[bold]Edward[normal]: Cecil, take this...[new]
 [bold]Cecil[normal]: What's this?[new]
-[bold]Edward[normal]: In my place...
-Please take it...[end]</sn:pointer>
+[bold]Edward[normal]: In my place... Please take it...[end]</sn:pointer>
 
 <sn:pointer id="446">You received the Whisperweed![end]</sn:pointer>
 
-<sn:pointer id="447">[bold]Cecil[normal]: I have it here!
-Where's Rosa!?[new]
-[bold]Cain[normal]: Heh. Not so fast.
-Follow my airship.[end]</sn:pointer>
+<sn:pointer id="447">[bold]Cecil[normal]: I have it here! Where's Rosa!?[new]
+[bold]Cain[normal]: Heh. Not so fast. Follow my airship.[end]</sn:pointer>
 
 <sn:pointer id="448">[bold]Cecil[normal]: This is it![end]</sn:pointer>
 
@@ -2386,150 +1546,90 @@ Follow my airship.[end]</sn:pointer>
 
 <sn:pointer id="451">[bold]Golbez[normal]: ...!?[end]</sn:pointer>
 
-<sn:pointer id="452">[bold]Cid[normal]: Open your eyes!
-C'mon, you damn old geezer!![new]
+<sn:pointer id="452">[bold]Cid[normal]: Open your eyes! C'mon, you damn old geezer!![new]
 [bold]Tellah[normal]: ...[new]
 [bold]Yang[normal]: Master Tellah...[new]
-[bold]Cid[normal]: ...Rest in peace... with your
-daughter...[end]</sn:pointer>
+[bold]Cid[normal]: ...Rest in peace... with your daughter...[end]</sn:pointer>
 
-<sn:pointer id="453">[bold]Cain[normal]: ...Cecil!
-I-I'm sorry... What have I done...[new]
-[bold]Cecil[normal]: You were being controlled.
-What could you do?[new]
-[bold]Cain[normal]: But... I was aware of it all.
-I...
-Rosa...[end]</sn:pointer>
+<sn:pointer id="453">[bold]Cain[normal]: ...Cecil! I-I'm sorry... What have I done...[new]
+[bold]Cecil[normal]: You were being controlled. What could you do?[new]
+[bold]Cain[normal]: But... I was aware of it all. I... Rosa...[end]</sn:pointer>
 
-<sn:pointer id="454">[bold]Cain[normal]: She's up there!
-No time to lose![end]</sn:pointer>
+<sn:pointer id="454">[bold]Cain[normal]: She's up there! No time to lose![end]</sn:pointer>
 
-<sn:pointer id="455">[bold]Cecil[normal]: Tellah...
-We'll be the ones to avenge Anna![end]</sn:pointer>
+<sn:pointer id="455">[bold]Cecil[normal]: Tellah... We'll be the ones to avenge Anna![end]</sn:pointer>
 
 <sn:pointer id="456">[bold]Cain[normal]: Cecil...[new]
-[bold]Cecil[normal]: We need your power as a
-Dragon Knight!
-You'll fight Golbez with us, won't you?[new]
-[bold]Cain[normal]: ...Forgive me, Cecil...
-Rosa...![end]</sn:pointer>
+[bold]Cecil[normal]: We need your power as a Dragon Knight! You'll fight Golbez with us, won't you?[new]
+[bold]Cain[normal]: ...Forgive me, Cecil... Rosa...![end]</sn:pointer>
 
-<sn:pointer id="457">[force_bold]White Mage Rosa and
-Dragon Knight Cain joined the
-party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="457">[force_bold]White Mage Rosa and Dragon Knight Cain joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="458">'Ho ho ho ho ho...'[end]</sn:pointer>
 
 <sn:pointer id="459">[bold]Rosa[normal]: Hold on to me![end]</sn:pointer>
 
-<sn:pointer id="460">[bold]Cid[normal]: What are you worrying about?
-We've got the Enterprise!
-We can fly round the whole world in no time![end]</sn:pointer>
+<sn:pointer id="460">[bold]Cid[normal]: What are you worrying about? We've got the Enterprise! We can fly round the whole world in no time![end]</sn:pointer>
 
-<sn:pointer id="461">[bold]Cecil[normal]: But it was left at the Tower of
-Zot?[new]
-[bold]Cid[normal]: Don't underestimate me!
-I told you it was the latest model![force_new]
-I flew it back to Baron by remote
-control, safe and sound![new]
+<sn:pointer id="461">[bold]Cecil[normal]: But it was left at the Tower of Zot?[new]
+[bold]Cid[normal]: Don't underestimate me! I told you it was the latest model![force_new]
+I flew it back to Baron by remote control, safe and sound![new]
 [bold]Yang[normal]: Then it's decided![new]
 [bold]Rosa[normal]: Cid, we're counting on you![new]
-[bold]Cid[normal]: Aren't I something?
-Then we'll leave tomorrow morning![new]
-We'll head for the entrance to the
-underworld, after some sleep![end]</sn:pointer>
+[bold]Cid[normal]: Aren't I something? Then we'll leave tomorrow morning![new]
+We'll head for the entrance to the underworld, after some sleep![end]</sn:pointer>
 
-<sn:pointer id="462">[bold]Cecil[normal]: But...why didn't Golbez kill
-me back there...?[end]</sn:pointer>
+<sn:pointer id="462">[bold]Cecil[normal]: But...why didn't Golbez kill me back there...?[end]</sn:pointer>
 
 <sn:pointer id="463">[bold]Rosa[normal]: What's wrong?[end]</sn:pointer>
 
-<sn:pointer id="464">[center][force_book]Thus, the Dark Knight Cecil was
-stripped of his command of the
-Red Wings.[force_new] With Cain, captain of the Dragon Knights, he left Baron
-for Mist,[force_new] a remote village in a valley
-shrouded in deep fog...[force_new] Airships... Flight long had been
-an unattainable dream of
-mankind.[force_new] These vessels gave men
-the power to soar through the heavens.[force_new]
-But more than a dream come true, they
-became a means to feed greed.[force_new] The country of
-Baron became the world's strongest
-military power through its squadron, the Red Wings...[force_new] But why would
-such a powerful country seek
-out the Crystals?[force_new] And why
-had so many monsters begun to appear in broad
-daylight?[force_new] The Crystals shed their
-light silently...[end]</sn:pointer>
+<sn:pointer id="464">[center][force_book]Thus, the Dark Knight Cecil was stripped of his command of the Red Wings.[force_new] With Cain, captain of the Dragon Knights, he left Baron for Mist,[force_new] a remote village in a valley shrouded in deep fog...[force_new] Airships... Flight long had been an unattainable dream of mankind.[force_new] These vessels gave men the power to soar through the heavens.[force_new]
+But more than a dream come true, they became a means to feed greed.[force_new] The country of Baron became the world's strongest military power through its squadron, the Red Wings...[force_new] But why would such a powerful country seek out the Crystals?[force_new] And why had so many monsters begun to appear in broad daylight?[force_new] The Crystals shed their light silently...[end]</sn:pointer>
 
 <sn:pointer id="465">[bold]Cecil[normal]: Rosa![end]</sn:pointer>
 
 <sn:pointer id="466">[bold]Giott[normal]: What do you need to fix it?[new]
-[bold]Cid[normal]: I can make some temporary
-fixes with materials down here... but the
-body of the ship won't stand up to the
-heat of the underworld for long.[new]
-I need to return to the surface to plate
-the hull with Mithril...
-All righty then, I'll get going![end]</sn:pointer>
+[bold]Cid[normal]: I can make some temporary fixes with materials down here... but the body of the ship won't stand up to the heat of the underworld for long.[new]
+I need to return to the surface to plate the hull with Mithril... All righty then, I'll get going![end]</sn:pointer>
 
 <sn:pointer id="467">You received the Dark Crystal![music][0x29][delay][0x24][end]</sn:pointer>
 
 <sn:pointer id="468">[bold]Cecil[normal]: But...[new]
-[bold]Palom[normal]: You should know our power
-by now![new]
+[bold]Palom[normal]: You should know our power by now![new]
 [bold]Porom[normal]: Right![new]
-[bold]Tellah[normal]: Don't worry.
-I'll be with them![new]
-[bold]Cecil[normal]: All right.
-I'm counting on you![end]</sn:pointer>
+[bold]Tellah[normal]: Don't worry. I'll be with them![new]
+[bold]Cecil[normal]: All right. I'm counting on you![end]</sn:pointer>
 
-<sn:pointer id="469">[bold]Palom[normal]: We're not done!
-You told us to help him, right?[new]
+<sn:pointer id="469">[bold]Palom[normal]: We're not done! You told us to help him, right?[new]
 [bold]Porom[normal]: Forgive us![new]
-[bold]Village Elder[normal]: You two...
-If Mt. Ordeals accepted you, perhaps
-this is your destiny as well...[new]
+[bold]Village Elder[normal]: You two... If Mt. Ordeals accepted you, perhaps this is your destiny as well...[new]
 I cannot leave Mysidia.[new]
-Sir Cecil!
-Tellah!
-Take care of them for me![end]</sn:pointer>
+Sir Cecil! Tellah! Take care of them for me![end]</sn:pointer>
 
-<sn:pointer id="470">[bold]Village Elder[normal]: Palom!
-Porom!
-Your duty is finished![end]</sn:pointer>
+<sn:pointer id="470">[bold]Village Elder[normal]: Palom! Porom! Your duty is finished![end]</sn:pointer>
 
 <sn:pointer id="471">[center]That night...[end]</sn:pointer>
 
-<sn:pointer id="472">This is an important room!
-You can't enter![end]</sn:pointer>
+<sn:pointer id="472">This is an important room! You can't enter![end]</sn:pointer>
 
 <sn:pointer id="473">[bold]Porom[normal]: We met him on Mt. Ordeals.[end]</sn:pointer>
 
 <sn:pointer id="474">[bold]Rosa[normal]: Rydia...[new]
 [bold]Rydia[normal]: [italic]sniff[/italic]...[end]</sn:pointer>
 
-<sn:pointer id="475">[bold]Tellah[normal]: Quickly!
-We must defeat Golbez![new]
+<sn:pointer id="475">[bold]Tellah[normal]: Quickly! We must defeat Golbez![new]
 [bold]Village Elder[normal]: Oh, Tellah![new]
 [bold]Tellah[normal]: It's been a while.[end]</sn:pointer>
 
 <sn:pointer id="476">[bold]Cain[normal]: Can't you lose them!?[new]
-[bold]Cid[normal]: Damn!
-This airship should be faster than theirs!
-It looks like they also modified the Red
-Wings![end]</sn:pointer>
+[bold]Cid[normal]: Damn! This airship should be faster than theirs! It looks like they also modified the Red Wings![end]</sn:pointer>
 
 <sn:pointer id="477">[bold]Rydia[normal]: They're gaining![new]
 [bold]Cid[normal]: Hang in there, Enterprise![end]</sn:pointer>
 
 <sn:pointer id="478">[bold]Rosa[normal]: Cid, not you too![new]
-[bold]Cid[normal]: Heh...
-I wanted to see Rosa and Cecil's
-child...[new]
-But Yang might get lonely.
-Head to Baron Castle and find my
-apprentices![end]</sn:pointer>
+[bold]Cid[normal]: Heh... I wanted to see Rosa and Cecil's child...[new]
+But Yang might get lonely. Head to Baron Castle and find my apprentices![end]</sn:pointer>
 
 <sn:pointer id="479">[bold]Cecil[normal]: Cid![new]
 [bold]Rydia[normal]: Grandpa![end]</sn:pointer>
@@ -2539,12 +1639,10 @@ apprentices![end]</sn:pointer>
 <sn:pointer id="481">[bold]Cecil[normal]: ...Let's head towards Baron![end]</sn:pointer>
 
 <sn:pointer id="482">[bold]Cecil[normal]: Yang![new]
-[bold]Yang[normal]: Tell my wife... to live on for the
-both of us![new]
+[bold]Yang[normal]: Tell my wife... to live on for the both of us![new]
 [bold]Cain[normal]: Open the door, Yang![new]
 [bold]Rydia[normal]: Yang![new]
-[bold]Rosa[normal]: Please!
-Don't do anything foolish![new]
+[bold]Rosa[normal]: Please! Don't do anything foolish![new]
 [bold]Cecil[normal]: Yang![new]
 [bold]Yang[normal]: It was a good journey![new]
 [bold]Cecil[normal]: Open the door, Yang![new]
@@ -2553,10 +1651,7 @@ Don't do anything foolish![new]
 <sn:pointer id="483">[bold]Porom[normal]: He's a Paladin, all right![new]
 [bold]Palom[normal]: Never thought he'd pull it off, though![new]
 [bold]Cecil[normal]: What do you mean?[new]
-[bold]Village Elder[normal]: Forgive me...
-I had these two keep watch over you.
-But it looks like that was unnecessary
-after all.[new]
+[bold]Village Elder[normal]: Forgive me... I had these two keep watch over you. But it looks like that was unnecessary after all.[new]
 Well done, Palom, Porom![end]</sn:pointer>
 
 <sn:pointer id="484">[force_bold]Rydia learned Asura![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
@@ -2566,22 +1661,18 @@ Well done, Palom, Porom![end]</sn:pointer>
 <sn:pointer id="486">[bold]Village Elder[normal]: My, look at you now!![end]</sn:pointer>
 
 <sn:pointer id="487">[bold]Edward[normal]: Anna![new]
-[bold]Tellah[normal]: Anna!
-Anna![delay][0x2b][end]</sn:pointer>
+[bold]Tellah[normal]: Anna! Anna![delay][0x2b][end]</sn:pointer>
 
 <sn:pointer id="488">[bold]Tellah[normal]: He means that much to you...?[new]
-[bold]Anna[normal]: Father, please forgive me...
-Edward... I... love... you![end]</sn:pointer>
+[bold]Anna[normal]: Father, please forgive me... Edward... I... love... you![end]</sn:pointer>
 
 <sn:pointer id="489">[bold]Edward[normal]: Farewell...Anna![end]</sn:pointer>
 
-<sn:pointer id="490">[bold]Edward[normal]: Come on, let's hurry! [force_bold]Prince
-Edward joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
+<sn:pointer id="490">[bold]Edward[normal]: Come on, let's hurry! [force_bold]Prince Edward joined the party![force_normal][music][0x29][delay][0x28][end]</sn:pointer>
 
 <sn:pointer id="491">[bold]Tellah[normal]: He's down below![end]</sn:pointer>
 
-<sn:pointer id="492">[bold]Cecil[normal]: The current's too strong to
-get in![end]</sn:pointer>
+<sn:pointer id="492">[bold]Cecil[normal]: The current's too strong to get in![end]</sn:pointer>
 
 <sn:pointer id="493">Do you have a Membership Card?[end]</sn:pointer>
 
@@ -2593,37 +1684,19 @@ get in![end]</sn:pointer>
 
 <sn:pointer id="497">You found a Naughty Book![delay][0x30][end]</sn:pointer>
 
-<sn:pointer id="498">[bold]King Baron[normal]: Baron?
-Ku ka ka ka... Who's that?
-Oh yeah, I remember.[force_new]
-That foolish human who said he would
-never hand over his country, or some
-such.
-I was posing as him, wasn't I...
-Hya hya hya![new]
-[bold]Cecil[normal]: You! What have you done
-with His Majesty!?[new]
-[bold]King Baron[normal]: Want to meet him?
-Want to see the King?
-I won't make a fool of myself like
-Scarmiglione.[force_new]
-He was so weak, it's a wonder he ever
-became an Elemental Lord.
-Gu he he he he![new]
+<sn:pointer id="498">[bold]King Baron[normal]: Baron? Ku ka ka ka... Who's that? Oh yeah, I remember.[force_new]
+That foolish human who said he would never hand over his country, or some such. I was posing as him, wasn't I... Hya hya hya![new]
+[bold]Cecil[normal]: You! What have you done with His Majesty!?[new]
+[bold]King Baron[normal]: Want to meet him? Want to see the King? I won't make a fool of myself like Scarmiglione.[force_new]
+He was so weak, it's a wonder he ever became an Elemental Lord. Gu he he he he![new]
 [bold]Cecil[normal]: Then you're one of them too...![end]</sn:pointer>
 
 <sn:pointer id="499">[bold]Golbez[normal]: Cecil...![end]</sn:pointer>
 
-<sn:pointer id="500">[bold]Old man[normal]: Hm, you!
-Now I see, you wield the Dark Sword!
-Please, lend me a hand![new]
+<sn:pointer id="500">[bold]Old man[normal]: Hm, you! Now I see, you wield the Dark Sword! Please, lend me a hand![new]
 [bold]Cecil[normal]: What's the problem?[new]
-[bold]Old man[normal]: My daughter Anna was
-led astray by a bard and went off to
-Damcyan!
-An ominous air hangs over Damcyan![new]
-[bold]Cecil[normal]: Then you are the Sage
-Tellah![end]</sn:pointer>
+[bold]Old man[normal]: My daughter Anna was led astray by a bard and went off to Damcyan! An ominous air hangs over Damcyan![new]
+[bold]Cecil[normal]: Then you are the Sage Tellah![end]</sn:pointer>
 
 <sn:pointer id="501">[bold]Golbez[normal]: Yes.[end]</sn:pointer>
 
@@ -2634,45 +1707,26 @@ Tellah![end]</sn:pointer>
 <sn:pointer id="504">You received Luca's Necklace![end]</sn:pointer>
 
 <sn:pointer id="505">[bold]Yang[normal]: We're too late![new]
-[bold]Cecil[normal]: But who is it that's fighting
-the Red Wings?[new]
-[bold]Cid[normal]: Blast!
-We'll force our way through!
-Hold on tight![end]</sn:pointer>
+[bold]Cecil[normal]: But who is it that's fighting the Red Wings?[new]
+[bold]Cid[normal]: Blast! We'll force our way through! Hold on tight![end]</sn:pointer>
 
 <sn:pointer id="506">'Death to all who seek this holy spear!'[end]</sn:pointer>
 
-<sn:pointer id="507">'These Ribbons, guarded by holy power...
-they shall never fall into your hands!'[end]</sn:pointer>
+<sn:pointer id="507">'These Ribbons, guarded by holy power... they shall never fall into your hands!'[end]</sn:pointer>
 
-<sn:pointer id="508">'Lord Zemus hates the power of this
-sword.
-It shall not be released!'[end]</sn:pointer>
+<sn:pointer id="508">'Lord Zemus hates the power of this sword. It shall not be released!'[end]</sn:pointer>
 
-<sn:pointer id="509">[bold]Dr. Lugae[normal]: Hya hya hya...
-This Tower of Babil pierces the earth,
-linking the surface and the
-underworld...[new]
-Rubicante has already moved the
-Crystals to the surface![new]
-The Dwarves will be wiped out by the
-Giant Cannon I built...
-Hya hya hyaaa![end]</sn:pointer>
+<sn:pointer id="509">[bold]Dr. Lugae[normal]: Hya hya hya... This Tower of Babil pierces the earth, linking the surface and the underworld...[new]
+Rubicante has already moved the Crystals to the surface![new]
+The Dwarves will be wiped out by the Giant Cannon I built... Hya hya hyaaa![end]</sn:pointer>
 
-<sn:pointer id="510">'Before you lay a hand on this katana,
-go... to hell...!'[end]</sn:pointer>
+<sn:pointer id="510">'Before you lay a hand on this katana, go... to hell...!'[end]</sn:pointer>
 
-<sn:pointer id="511">[bold]Yang[normal]: Then they will be coming after
-Fabul's Wind Crystal![new]
-[bold]Edward[normal]: Yes...
-Damcyan's Crystal has already been
-stolen.[new]
-[bold]Cecil[normal]: And Fabul is their next
-target.[new]
-[bold]Yang[normal]: !...How could this be!
-Our main force was all killed![force_new]
-Those in the castle have only just begun
-their training![new]
+<sn:pointer id="511">[bold]Yang[normal]: Then they will be coming after Fabul's Wind Crystal![new]
+[bold]Edward[normal]: Yes... Damcyan's Crystal has already been stolen.[new]
+[bold]Cecil[normal]: And Fabul is their next target.[new]
+[bold]Yang[normal]: !...How could this be! Our main force was all killed![force_new]
+Those in the castle have only just begun their training![new]
 If we're attacked now...[end]</sn:pointer>
 
 </sn:script>
