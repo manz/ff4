@@ -10,9 +10,12 @@ from __future__ import annotations
 
 import pytest
 from _ff4kintsuki import frame_picture, kss_path, load_emu_from_kss, tap
+from _rolling_state import addr
 from kintsuki import Button
 
 PICKER_OPEN = 0x7E06DA
+SLIDE_OPEN = 8  # PICKER_OPEN once the window is fully open
+MENU_ID_KEY_ITEM = 3  # ROLLING_MENU_ID_KEY_ITEM
 WINDOW_SCROLL = 0x7E06BB  # vanilla's $BB: the window's BG3 scroll, +2 px a frame while it slides
 CURSOR_ROW = 0x7E068C  # the cursor's row on screen (0-3)
 VISIBLE_ROWS = 4
@@ -74,6 +77,26 @@ def test_a_second_opening_lists_the_items() -> None:
         tap(emu, Button.A, gap=90)  # the smell again
         tap(emu, Button.A, gap=90)
         assert emu.read(PICKER_OPEN)
+        assert _lit(emu)[BODY, NAMES].any()
+    finally:
+        emu.close()
+
+
+def test_an_opening_trusts_nothing_left_in_ram() -> None:
+    """A savestate from an older build: the slide marker says open, the last scroll differs, and the ring's hooks
+    point into code that moved. Opening the picker jumped through them into a BRK."""
+    emu = load_emu_from_kss(kss_path("ff4-chocobo-smell.kss"))
+    try:
+        brk_handler = emu.lookup_symbol_addr("brk_handler")
+        crashes = []
+        emu.add_exec_callback(brk_handler, brk_handler, lambda pc, _: crashes.append(pc))
+        emu.write(addr("key_item_picker", "open_slide_seen"), SLIDE_OPEN)
+        emu.write(addr("key_item_picker", "last_scroll"), 1)
+        emu.write(addr("key_item_rolling", "menu_id"), MENU_ID_KEY_ITEM)
+        for hook in ("fn_render_slot", "fn_update_hdma", "fn_draw_window"):
+            emu.write_range(addr("key_item_rolling", hook), brk_handler.to_bytes(3, "little"))
+        _open_picker(emu)
+        assert not crashes
         assert _lit(emu)[BODY, NAMES].any()
     finally:
         emu.close()

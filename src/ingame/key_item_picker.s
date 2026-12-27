@@ -559,6 +559,20 @@ Filters the list, fills `key_item_rolling` ($7E:9C60) and inits the engine.
     plp
     rtl
 
+key_item_open_impl:
+"""
+Forgets the slide counter seen, so this opening reaches the open edge and rebuilds `key_item_rolling`, hook
+pointers included. Done here, not at the close: a savestate from an older build can hold any marker, and the
+refresh path would jump through that build's pointers. Hooked over `lda #$01 / sta $da` ($00:AF51).
+"""
+
+
+    lda #0x00
+    sta.l key_item_picker.open_slide_seen
+    lda #0x01
+    sta.b 0xDA  ; the store this hook displaced
+    rtl
+
 key_item_after_open_impl:
 """
 Per-frame picker hook over `lda #$01 / sta $7D` at $00:AF7E (top of the input loop). Must stay cheap.
@@ -594,20 +608,9 @@ _check_scroll:
     beq _after_open_done
     sta.l key_item_picker.last_scroll
     sta.l key_item_picker.scroll_pos
-; Refresh only if init ran (menu_id matches): the slide marker survives a close, so a later open can reach
-; this edge with stale hook far-pointers.
-    lda.l key_item_rolling.menu_id
-    cmp.b #ROLLING_MENU_ID_KEY_ITEM
-    bne _render_from_scratch
     jsr.w _key_item_enter_render
     rep #0x30
     jsr.l _key_item_refresh_slots_impl
-    bra _finish_render
-
-_render_from_scratch:
-    jsr.w _key_item_enter_render
-    rep #0x30
-    jsr.l _key_item_init_impl
 
 _finish_render:
     sep #0x20
@@ -860,8 +863,7 @@ _key_item_save_vram:
 
 key_item_close_impl:
 """
-Restores the saved CHR on close and forgets the slide counter seen. Hooked over `lda #$01 / sta $ec` at the end
-of the close animation ($00:B05D).
+Restores the saved CHR on close. Hooked over `lda #$01 / sta $ec` at the end of the close animation ($00:B05D).
 """
 
 
@@ -877,9 +879,6 @@ of the close animation ($00:B05D).
     jsr.w _key_item_sram_to_vram
     jsr.w _key_item_restore_dma
     sep #0x20
-; The next open's slide must reach the open edge again, or the picker shows vanilla's empty window body.
-    lda #0x00
-    sta.l key_item_picker.open_slide_seen
     lda #0x01
     sta.b 0xEC  ; the store this hook displaced
     plp
