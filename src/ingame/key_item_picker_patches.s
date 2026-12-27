@@ -54,6 +54,12 @@ Bank $00 addresses here are 2 bytes past the ff4decomp notes from $00:89ED on.
 }
 
 
+; Start of an opening, once per window: replaces `lda #$01 / sta $da`.
+.alloc at 0x00AF51 {
+    jsr.l key_item_open_impl
+}
+
+
 ; Per-frame render hook over `lda #$01 / sta $7D`. The `jsr $912F` frame wait above it must stay.
 .alloc at 0x00AF7E {
     jsr.l key_item_after_open_impl
