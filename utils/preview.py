@@ -4,9 +4,9 @@
         bosozoku utils.preview:game   # then http://127.0.0.1:8732 (needs build/gen fonts: katsuji build)
 
 The script side is Bōsōzoku's `ScriptGame`: the `sn:script` files of `text/fr` (originals in `text/jp`), keyed
-`file:id`; saving writes the message's file. A dialog message (bank1) is laid out by `utils.dialog_layout`, as the
-build lays it out, into windows of 4 lines (`[new]` turns one); a battle message is its line, in the battle window's
-menu font (sumi/8); any other message its line, in a window of one.
+`file:id` (a map's message `bank2:area.index`); saving writes the message's file. A dialog message (bank1, bank2) is
+laid out by `utils.dialog_layout`, as the build lays it out, into windows of 4 lines (`[new]` turns one); a battle
+message is its line, in the battle window's menu font (sumi/8); any other message its line, in a window of one.
 Each line is drawn in the fonts the game switches through (`FE n`), a character's name at its default spelling.
 """
 
@@ -46,7 +46,7 @@ LOADERS = {  # the patch's loader per script bank (src/dialog/patches.s): the fi
 }
 PAGE = (0x7E0000, 0x2000)  # the low WRAM the direct page sits in
 MESSAGE = 0xB2  # direct page: the message's number
-DIALOG = ("bank1-1", "bank1-2")  # the files laid out into dialog windows
+DIALOG = ("bank1-1", "bank1-2", "bank2")  # the files laid out into dialog windows
 LINE = Window(WINDOW.width, 1)  # a message outside the dialog banks: one line
 BATTLE = (
     "battle_messages",
@@ -194,7 +194,7 @@ class Battle:
 
 class Played(ScriptGame):
     """The script, followed in the game as it plays (`bosozoku.Playable`): a bank1 loader's message is its number
-    on the direct page. bank2's (the maps') are not edited here."""
+    on the direct page. bank2's (the maps') are edited, not followed."""
 
     def probe(self) -> Probe:
         return Probe(tuple(LOADERS), ("d",), (PAGE,))

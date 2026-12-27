@@ -42,10 +42,14 @@ def test_a_battle_message_is_judged_on_the_battle_window_s_line(dialog: Dialog) 
     assert dialog.frame(BATTLE).judge.window == BATTLE_LINE
 
 
+def test_a_map_message_is_judged_in_the_dialog_window(dialog: Dialog) -> None:
+    assert dialog.frame(Message("bank2", "38.0", "", {})).judge.window == WINDOW
+
+
 def test_a_message_outside_dialog_and_battle_is_judged_on_one_line(
     dialog: Dialog,
 ) -> None:
-    assert dialog.frame(Message("bank2", "1", "", {})).judge.window == LINE
+    assert dialog.frame(Message("credits", "1", "", {})).judge.window == LINE
 
 
 menu_font = pytest.mark.skipif(
