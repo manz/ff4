@@ -131,3 +131,26 @@ def test_down_from_the_lower_hand_goes_back_to_the_list(popup) -> None:
     tap(popup, Button.DOWN, gap=16)
     tap(popup, Button.DOWN, gap=30)
     assert (popup.read(CURSOR_TYPE), popup.read(WINDOWS_OPEN) & 0x08, popup.read(HAND)) == (5, 0, 0)
+
+
+TEXT_PALETTE = 0x7EEF55  # DrawText's attribute byte: whatever vanilla drew last leaves its colour there
+POPUP_LABELS, POPUP_ITEMS = 0x7ED1EE, 0x7ED1FE  # the window's label and item columns, 32 cells a row
+
+
+def test_the_first_transfer_shows_the_hands_after_coloured_text() -> None:
+    """The transfer's 16-bit X took the text colour as its high byte: garbage until the next transfer, 15 frames on."""
+    emu = fresh_late_battle()
+    try:
+        choose_command(emu, ITEM)
+        assert _wait(emu, lambda: emu.read(CURSOR_TYPE) == 5)
+        emu.write(TEXT_PALETTE, 0x04)  # grey
+        for _ in range(4):
+            if emu.read(WINDOWS_OPEN) & 0x08:
+                break
+            tap(emu, Button.UP, hold=4, gap=4)
+        labels = emu.read(HAND_LABEL_TEXT) | emu.read(HAND_LABEL_TEXT + 1) << 8
+        items = emu.read(EQUIP_TEXT) | emu.read(EQUIP_TEXT + 1) << 8
+        shown = _cells(emu, POPUP_LABELS + 0x40, 8) + _cells(emu, POPUP_ITEMS + 0x40, 15)
+        assert shown == _cells(emu, 0x7E0000 + labels, 8) + _cells(emu, 0x7E0000 + items + 30, 15)
+    finally:
+        emu.close()

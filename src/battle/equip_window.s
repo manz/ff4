@@ -388,10 +388,11 @@ two labels into the left column, the two items' top/bottom halves into the right
         stx 0x00
         ldx.w #0xD1FE
         stx 0x02
+        rep #0x20
         lda.w battle_selected_char
+        and.w #0x00FF  ; A's high byte was the last text's palette: X took it
         asl
         tax
-        rep #0x20
         lda 0x16FEC1, x  ; EquipTextBufPtrs
         pha
         lda 0x16FF25, x  ; RLHandTextBufPtrs
