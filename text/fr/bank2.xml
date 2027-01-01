@@ -45,7 +45,7 @@ Ce monde se trouverait dans les profondeurs de la terre.[end]</sn:string>
 [force_bold]Crapaud[force_normal]![end]</sn:string>
 <sn:string index="1">Toi, devenir paladin? Et puis quoi, encore?[end]</sn:string>
 <sn:string index="2">T[end]</sn:string>
-<sn:string index="3">Dire que quelqu'un a pu devenir paladin...[end]</sn:string>
+<sn:string index="3">Dire que vous avez réussi à devenir paladin...[end]</sn:string>
 <sn:string index="4">Si vous saviez combien nous avons souffert à cause de vous...[end]</sn:string>
 <sn:string index="5">Oh, bonjour, Palom et Porom. Le mont de l'Épreuve, c'est à l'est.[end]</sn:string>
 <sn:string index="6">Vous aussi, vous avez souffert... Moi aussi, je vais prier pour vous.[end]</sn:string>
@@ -267,7 +267,7 @@ Je compte sur vous![end]</sn:string>
 <sn:string index="0">Le destin est entre vos mains. Tout ce que je peux faire à présent, c'est prier...[new]
 Palom, Porom, ne soyez pas un poids pour messire Cecil.[end]</sn:string>
 <sn:string index="1">Palom et Porom...! Je vois... Ces deux-là ont fini par me surpasser...[end]</sn:string>
-<sn:string index="2">L'Ancien prie dans la tour des Prières depuis ce jour-là.[end]</sn:string>
+<sn:string index="2">L'Ancien prie dans la tour des Prières depuis votre départ.[end]</sn:string>
 <sn:string index="3">Nous aussi, nous prierons pour tous les êtres vivants...[end]</sn:string>
 <sn:string index="4">Tella aussi?! Je lui avais pourtant dit de ne pas se battre par haine... Pauvre fou...[end]</sn:string>
 <sn:string index="5">Nous continuons de prier![end]</sn:string>
@@ -1252,7 +1252,7 @@ Au sous-sol, il y a la salle d'entraînement.[end]</sn:string>
 <sn:string index="3">[bold]Golbez[normal]: Je vois... Excellente idée. Et nous pourrons nous débarrasser de lui à ce moment-là...[new]
 [bold]Caïn[normal]: Je vais donc aller le prévenir.[end]</sn:string>
 <sn:string index="4">[bold]Rosa[normal]: Caïn![end]</sn:string>
-<sn:string index="5">[bold]Caïn[normal]: Je vais te montrer que je vaux bien mieux que ce Cecil.[end]</sn:string>
+<sn:string index="5">[bold]Caïn[normal]: Je vais te montrer que je vaux bien mieux que ton Cecil.[end]</sn:string>
 <sn:string index="6">[bold]Cecil[normal]: À une seconde près, cette guillotine... Rosa...[end]</sn:string>
 </sn:area>
 
@@ -1423,7 +1423,7 @@ Allez, je vais vous soigner![end]</sn:string>
 </sn:area>
 
 <sn:area id="195">
-<sn:string index="0">[bold]Yang[normal]: Et dire qu'elle était cachée ici...[new]
+<sn:string index="0">[bold]Yang[normal]: Et dire qu'un aéronef était caché ici...[new]
 [bold]Tella[normal]: Prodigieux![new]
 [bold]Cid[normal]: Désolé de t'avoir fait attendre, Enterprise! Allons-y![end]</sn:string>
 <sn:string index="1">[bold]Cecil[normal]: C'est...![end]</sn:string>
