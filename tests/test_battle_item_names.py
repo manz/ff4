@@ -20,7 +20,7 @@ PHOENIX_DOWN_ROW = 4  # in the late save's battle inventory
 ITEM_NAME_WINDOW = 0x02CB6F  # vanilla's item-name branch of the attack-name window
 DRAW_NAME_WINDOW = 0x02BCA2  # picks the left ($02:9304) or right ($02:9360) message window from $6CC0
 LEFT_SIDE = 0x7E6CC0  # non-zero on surprise and back attacks
-NAME_WINDOW = (0, 0, 256, 40)
+NAME_WINDOW = (0, 0, 256, 32)  # above the party: a head bobs into the rows below
 
 
 @pytest.mark.parametrize("golden", ["phoenix_down.png", "phoenix_down_left.png"])

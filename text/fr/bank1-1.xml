@@ -928,10 +928,10 @@ Ancien: Tella! Se battre par haine, c'est courir à sa perte! Et dans ton état,
 Tella: Même si je dois courir à ma perte! Lui, je ne lui pardonnerai jamais![new]
 Ancien: Je m'en doutais. Tu n'as pas changé.[new]
 Tella: Toi non plus...[new]
-Ancien: Mais messire Cecil est devenu paladin, lui aussi. Si vous unissez vos forces...![new]
+Ancien: Mais messire Cecil, lui, est devenu paladin. Si vous unissez vos forces...![new]
 Cecil: Mais pour affronter Golbez, nous devons retourner à Baron et prendre un aéronef...[new]
 Ancien: Bien... Je vais briser le sceau de la Route du Démon![new]
-Maintenant que tu es paladin, tu devrais pouvoir l'emprunter! Va à Baron![new]
+Maintenant que tu es paladin, tu devrais pouvoir l'emprunter. Va à Baron![new]
 J'entrerai dans la tour des Prières et prierai pour vous... Je compte sur toi... paladin Cecil![new]
 Cecil: Oui![end]</sn:pointer>
     <sn:pointer id="364">[bold]Luca[normal]: Père, qu'y a-t-il?[new]
@@ -1003,7 +1003,7 @@ C'est peut-être bien toi![end]</sn:pointer>
     <sn:pointer id="382">Palom: Ça pue l'arnaque![new]
 Porom: Quitte à jouer la comédie, soyez au moins plus convaincant![new]
 Cecil: Toi aussi, Golbez t'a...[new]
-Beigan: Je vous prierais de ne pas parler ainsi... Il m'a fait un don merveilleux.[new]
+Beigan: Je vous prierai de ne pas parler ainsi... Il m'a fait un don merveilleux.[new]
 Un pouvoir si magnifique![end]</sn:pointer>
     <sn:pointer id="383">Vous avez fait de Léviathan votre allié. Mais pour cela, nul besoin du pouvoir de la lumière.[new]
 Quant à savoir si la vraie lumière réside en vous... c'est moi, le dieu des Chimères... Bahamut, qui en jugerai![end]</sn:pointer>
